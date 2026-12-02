@@ -1,4 +1,4 @@
-import { DEFAULT_SHIRT_STYLE, DEFAULT_PANTS_STYLE } from "./shop-catalog.js?v=20261202a";
+import { DEFAULT_SHIRT_STYLE, DEFAULT_PANTS_STYLE } from "./shop-catalog.js?v=20261202b";
 
 export const SKIN_TONES = [
   { id: "porcelain", label: "白皙暖調", labelEn: "Warm Fair", hex: "#f9dcc4" },

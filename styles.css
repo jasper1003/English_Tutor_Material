@@ -912,6 +912,24 @@ main {
   align-self: stretch;
 }
 
+.quiz-subgroup-heading {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0 0.15rem;
+}
+
+.quiz-subgroup-heading.is-map-group {
+  margin-top: 0.6rem;
+  padding-top: 1.1rem;
+  border-top: 2px dashed var(--border-strong);
+  color: var(--text);
+}
+
 @media (max-width: 960px) {
   .listening-pane {
     position: static;

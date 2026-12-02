@@ -47,7 +47,7 @@ import {
   HAIR_COLORS,
   OUTFIT_COLORS,
   DEFAULT_AVATAR
-} from "./avatar-presets.js?v=20261202a";
+} from "./avatar-presets.js?v=20261202b";
 import {
   SHOP_CATEGORIES,
   SHOP_CATALOG,
@@ -72,7 +72,7 @@ import {
   isSellableShopItem,
   getBlockingDependentOwnedItems,
   normalizeOwnedItems
-} from "./shop-catalog.js?v=20261202a";
+} from "./shop-catalog.js?v=20261202b";
 import {
   PLACEABLE_FURNITURE_META,
   getCompanionPlaceableIds,
@@ -80,7 +80,7 @@ import {
   computeRoomGridStats,
   checkShopItemGridAvailability,
   normalizePendingParcels
-} from "./room-grid.js?v=20261202a";
+} from "./room-grid.js?v=20261202b";
 import {
   DEFAULT_TV_CHANNEL_VIDEOS,
   XP_RANK_LADDER,
@@ -112,16 +112,16 @@ import {
   normalizeEmailSearchPrefix,
   mergeStudentRecordsByUid,
   buildMergedPendingReviewItems
-} from "./app-helpers.js?v=20261202a";
-import { createPosterCustomizer } from "./poster-editor.js?v=20261202a";
-import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261202a";
+} from "./app-helpers.js?v=20261202b";
+import { createPosterCustomizer } from "./poster-editor.js?v=20261202b";
+import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261202b";
 import {
   isEn,
   bi,
   getUiLanguage,
   setUiLanguage,
   applyStaticDomTranslations
-} from "./i18n.js?v=20261202a";
+} from "./i18n.js?v=20261202b";
 
 applyStaticDomTranslations();
 
@@ -169,7 +169,7 @@ let roomSceneModulePromise = null;
 async function getRoomSceneModule() {
   if (roomSceneModuleCache) return roomSceneModuleCache;
   if (roomSceneModulePromise) return roomSceneModulePromise;
-  roomSceneModulePromise = import("./room-scene.js?v=20261202a")
+  roomSceneModulePromise = import("./room-scene.js?v=20261202b")
     .then(mod => {
       roomSceneModuleCache = mod;
       return mod;
@@ -227,7 +227,7 @@ let authSessionNonce = 0;
 
 const LIVE_SHEETS_MODE_STORAGE_KEY = "studio_admin_live_sheets_v1";
 let curriculumSourceKind = "cdn"; // "cdn" | "live_sheets"
-let curriculumManifestHash = "20261202a";
+let curriculumManifestHash = "20261202b";
 const studentLessonDetailCache = new Map();
 const studentLessonDetailPromiseCache = new Map();
 
@@ -326,7 +326,7 @@ function setIeltsTestSyncStatus(testId, status) {
 
 async function getIeltsModule() {
   if (!ieltsModuleCache) {
-    ieltsModuleCache = await import("./ielts-exam.js?v=20261202a");
+    ieltsModuleCache = await import("./ielts-exam.js?v=20261202b");
   }
   return ieltsModuleCache;
 }
@@ -2508,7 +2508,7 @@ function updateLiveSheetsToggleButton() {
 
 function applyCurriculumManifest(manifestData) {
   const rawLessons = Array.isArray(manifestData?.lessons) ? manifestData.lessons : [];
-  curriculumManifestHash = String(manifestData?.hash || "20261202a");
+  curriculumManifestHash = String(manifestData?.hash || "20261202b");
   db.lessons = [...rawLessons].sort((a, b) => String(a.Date || "").localeCompare(String(b.Date || "")));
 }
 
@@ -2581,7 +2581,7 @@ export async function ensureStudentLessonDetailLoaded(dateStr, { force = false }
   }
 
   const unitMeta = db.lessons.find(l => l.Date === cleanDate);
-  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261202a");
+  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261202b");
   const p = (async () => {
     const unitUrl = new URL(
       `./data/curriculum/units/${encodeURIComponent(cleanDate)}.json?v=${encodeURIComponent(unitHash)}`,
@@ -4017,21 +4017,65 @@ async function renderLesson(dateStr) {
 
       const quizPane = document.createElement("div");
       quizPane.className = "quiz-pane";
-      if (sec.audioSrc) {
+      const hasInlineListeningWarmup = Boolean(
+        sec.audioSrc
+        && sec.items.length > 1
+        && String(sec.items[0]?.q?.Question || "").includes("(Listening)")
+      );
+      if (hasInlineListeningWarmup) {
+        const firstEntry = sec.items[0];
+        const listenQNum = firstEntry.idx + 1;
+        const listenHeading = document.createElement("h4");
+        listenHeading.className = "quiz-subgroup-heading";
+        listenHeading.textContent = bi(
+          `🎧 第 ${listenQNum} 題｜聽力測驗`,
+          `🎧 Question ${listenQNum} | Listening`
+        );
+        quizPane.appendChild(listenHeading);
+
         const inlineAudioCard = renderListeningSectionCard(
           {
             ...sec,
-            title: bi("🎧 獨立聽力暖身題音檔（與下方地圖題無關）", "🎧 Independent Listening Audio (Warm-Up)"),
+            title: bi(`第 ${listenQNum} 題音檔`, `Audio for Question ${listenQNum}`),
             body: ""
           },
           { lazy: secIdx > 0 }
         );
         inlineAudioCard.classList.add("quiz-inline-listening-card");
         quizPane.appendChild(inlineAudioCard);
+        quizPane.appendChild(createLessonQuestionCard(firstEntry.q, firstEntry.idx, dateStr, lessonQuiz));
+
+        const mapItems = sec.items.slice(1);
+        const startNum = mapItems[0].idx + 1;
+        const endNum = mapItems[mapItems.length - 1].idx + 1;
+        const rangeLabel = startNum === endNum ? String(startNum) : `${startNum}–${endNum}`;
+        const mapHeading = document.createElement("h4");
+        mapHeading.className = "quiz-subgroup-heading is-map-group";
+        mapHeading.textContent = bi(
+          `🗺️ 第 ${rangeLabel} 題｜看地圖作答`,
+          `🗺️ Questions ${rangeLabel} | Map Questions`
+        );
+        quizPane.appendChild(mapHeading);
+        mapItems.forEach(({ q, idx }) => {
+          quizPane.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
+        });
+      } else {
+        if (sec.audioSrc) {
+          const inlineAudioCard = renderListeningSectionCard(
+            {
+              ...sec,
+              title: bi("🎧 聽力音檔", "🎧 Listening Audio"),
+              body: ""
+            },
+            { lazy: secIdx > 0 }
+          );
+          inlineAudioCard.classList.add("quiz-inline-listening-card");
+          quizPane.appendChild(inlineAudioCard);
+        }
+        sec.items.forEach(({ q, idx }) => {
+          quizPane.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
+        });
       }
-      sec.items.forEach(({ q, idx }) => {
-        quizPane.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
-      });
 
       split.append(readingPane, quizPane);
       secBlock.appendChild(split);
@@ -5822,7 +5866,7 @@ function createShopItemCard(item, ctx) {
   previewBox.className = "shop-item-preview";
   if (item.previewImage) {
     const img = document.createElement("img");
-    img.src = `${item.previewImage}?v=20261202a`;
+    img.src = `${item.previewImage}?v=20261202b`;
     img.alt = getShopItemName(item);
     img.width = 240;
     img.height = 180;
@@ -9377,7 +9421,7 @@ initNetworkStatusMonitor();
 
 if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
   const registerSw = () => {
-    navigator.serviceWorker.register("./sw.js?v=20261202a").catch(err => {
+    navigator.serviceWorker.register("./sw.js?v=20261202b").catch(err => {
       console.warn("Service worker registration skipped:", err?.message || err);
     });
   };
