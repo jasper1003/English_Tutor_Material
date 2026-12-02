@@ -107,6 +107,14 @@ for (const entry of curriculumIndex.lessons) {
         checkedAudioCount += 1;
       }
     }
+    const imgM = line.trim().match(/^IMAGE:\s*(.+)$/i);
+    if (imgM) {
+      const imgRel = imgM[1].split("|")[0].trim();
+      if (imgRel && !imgRel.startsWith("http")) {
+        const imgDiskPath = path.resolve(ROOT_DIR, imgRel);
+        assert.ok(imgDiskPath.startsWith(ROOT_DIR) && fs.existsSync(imgDiskPath), `Missing lesson image for ${entry.Date}: ${imgRel}`);
+      }
+    }
   }
 }
 

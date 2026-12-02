@@ -4696,6 +4696,21 @@ dialog.track-chooser-dialog {
   margin: 1.5rem 0 1.25rem;
 }
 
+.reading-figure {
+  margin: 0.75rem 0 1rem;
+  text-align: center;
+}
+
+.reading-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
 .reading-part-heading {
   font-weight: 800;
   color: var(--text);

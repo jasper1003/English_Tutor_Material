@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-11-28T06:22:04.176373+00:00",
-  "totalLessons": 28,
-  "totalVocab": 351,
+  "exportedAt": "2026-12-02T07:43:36.744516+00:00",
+  "totalLessons": 29,
+  "totalVocab": 387,
   "lessons": [
     {
       "date": "2026-06-30",
@@ -576,6 +576,50 @@
         "common",
         "compare",
         "whole"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "問路與地圖位置練習",
+      "grammar": "1. 詢問與表達交通方式 (How... go to / by + 交通工具 / take, ride, drive + a/the + 交通工具)；2. 位置介系詞與問路指路 (between... and... / across from / on the corner of... and... / next to / Go straight for... blocks / Turn left/right on/at...)；3. 休閒活動 (go + V-ing)",
+      "readingTitle": "Unit 5 Map Reading & Directions",
+      "words": [
+        "metro",
+        "lost",
+        "map",
+        "ask",
+        "Excuse me.",
+        "straight",
+        "turn left",
+        "along",
+        "block",
+        "corner",
+        "across from",
+        "ground",
+        "sir",
+        "on foot",
+        "by",
+        "get off",
+        "ship",
+        "bike",
+        "fire station",
+        "post office",
+        "pool",
+        "go jogging",
+        "go sailing",
+        "go surfing",
+        "fly",
+        "bus stop",
+        "go biking",
+        "go shopping",
+        "hit",
+        "sound",
+        "bell",
+        "experience",
+        "wonderful",
+        "play",
+        "around",
+        "go sightseeing"
       ]
     }
   ],
@@ -2685,6 +2729,222 @@
       "pos": "adj.",
       "meaning": "全部的；整體的",
       "date": "2026-11-24"
+    },
+    {
+      "word": "metro",
+      "pos": "n.",
+      "meaning": "捷運",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "lost",
+      "pos": "adj.",
+      "meaning": "迷路的",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "map",
+      "pos": "n.",
+      "meaning": "地圖",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "ask",
+      "pos": "v.",
+      "meaning": "請求；詢問",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "Excuse me.",
+      "pos": "phr.",
+      "meaning": "（對不起）請問…。",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "straight",
+      "pos": "adv./adj.",
+      "meaning": "直地；直的",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "turn left",
+      "pos": "phr.",
+      "meaning": "向左轉",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "along",
+      "pos": "prep.",
+      "meaning": "沿著",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "block",
+      "pos": "n.",
+      "meaning": "街區",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "corner",
+      "pos": "n.",
+      "meaning": "轉角；角落",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "across from",
+      "pos": "phr.",
+      "meaning": "在…的對面",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "ground",
+      "pos": "n.",
+      "meaning": "地面",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "sir",
+      "pos": "n.",
+      "meaning": "先生",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "on foot",
+      "pos": "phr.",
+      "meaning": "步行",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "by",
+      "pos": "prep.",
+      "meaning": "搭乘；藉由…方式",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "get off",
+      "pos": "phr.",
+      "meaning": "下（車、飛機等）",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "ship",
+      "pos": "n.",
+      "meaning": "輪船",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "bike",
+      "pos": "n.",
+      "meaning": "單車",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "fire station",
+      "pos": "n.",
+      "meaning": "消防局",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "post office",
+      "pos": "n.",
+      "meaning": "郵局",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "pool",
+      "pos": "n.",
+      "meaning": "水池",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go jogging",
+      "pos": "phr.",
+      "meaning": "慢跑",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go sailing",
+      "pos": "phr.",
+      "meaning": "玩帆船",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go surfing",
+      "pos": "phr.",
+      "meaning": "衝浪",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "fly",
+      "pos": "v.",
+      "meaning": "飛行；駕駛（飛機）",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "bus stop",
+      "pos": "n.",
+      "meaning": "公車站",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go biking",
+      "pos": "phr.",
+      "meaning": "騎單車",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go shopping",
+      "pos": "phr.",
+      "meaning": "購物",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "hit",
+      "pos": "v./n.",
+      "meaning": "碰撞；打擊",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "sound",
+      "pos": "n.",
+      "meaning": "聲音",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "bell",
+      "pos": "n.",
+      "meaning": "鐘；鈴",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "experience",
+      "pos": "n./v.",
+      "meaning": "經歷；經驗",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "wonderful",
+      "pos": "adj.",
+      "meaning": "美好的",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "play",
+      "pos": "n.",
+      "meaning": "戲劇",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "around",
+      "pos": "adv.",
+      "meaning": "大約",
+      "date": "2026-12-02"
+    },
+    {
+      "word": "go sightseeing",
+      "pos": "phr.",
+      "meaning": "觀光；遊覽",
+      "date": "2026-12-02"
     }
   ]
 }

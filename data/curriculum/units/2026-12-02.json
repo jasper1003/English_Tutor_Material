@@ -1,0 +1,415 @@
+{
+  "exportedAt": "2026-12-02T07:43:36.744516+00:00",
+  "hash": "5bc9d1d87c",
+  "date": "2026-12-02",
+  "lesson": {
+    "Date": "2026-12-02",
+    "Title": "問路與地圖位置練習",
+    "Grammar_Focus": "1. 詢問與表達交通方式 (How... go to / by + 交通工具 / take, ride, drive + a/the + 交通工具)；2. 位置介系詞與問路指路 (between... and... / across from / on the corner of... and... / next to / Go straight for... blocks / Turn left/right on/at...)；3. 休閒活動 (go + V-ing)",
+    "Reading_Title": "Unit 5 Map Reading & Directions",
+    "Reading_Passage": "【地圖練習 A】<br><br>IMAGE: images/lessons/2026-12-02/map1_park_road.png | Map 1 Park Road and First Street<br><br>Look at Map 1 carefully. Find the letter (A, B, C, or D) for each building on Park Road and First Street, or answer where each place is.<br><br>【地圖練習 B】<br><br>IMAGE: images/lessons/2026-12-02/map2_directions.png | Map 2 Directions from Bus Stop<br><br>You are standing at ★ (near the bus stop), facing north ↑. Follow the directions on Map 2 carefully to find each letter (A, B, C, or D) or the correct way to get there.",
+    "XP": "40"
+  },
+  "vocab": [
+    {
+      "Date": "2026-12-02",
+      "Word": "metro",
+      "POS": "n.",
+      "Meaning": "捷運",
+      "Example": "My brother is an engineer, and he goes to work by metro because it is faster than driving.",
+      "Image_URL": "images/vocab/2026-12-02/metro.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "lost",
+      "POS": "adj.",
+      "Meaning": "迷路的",
+      "Example": "We got lost in London, so we asked a police officer to give us a hand.",
+      "Image_URL": "images/vocab/2026-12-02/lost.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "map",
+      "POS": "n.",
+      "Meaning": "地圖",
+      "Example": "This paper map is not as useful as the app on my phone.",
+      "Image_URL": "images/vocab/2026-12-02/map.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "ask",
+      "POS": "v.",
+      "Meaning": "請求；詢問",
+      "Example": "A stranger asked me for help while I was waiting at the bus stop.",
+      "Image_URL": "images/vocab/2026-12-02/ask.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "Excuse me.",
+      "POS": "phr.",
+      "Meaning": "（對不起）請問…。",
+      "Example": "Excuse me, sir. How do I get to the post office?",
+      "Image_URL": "images/vocab/2026-12-02/excuse_me.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "straight",
+      "POS": "adv./adj.",
+      "Meaning": "直地；直的",
+      "Example": "Go straight for two blocks after you leave the metro station.",
+      "Image_URL": "images/vocab/2026-12-02/straight.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "turn left",
+      "POS": "phr.",
+      "Meaning": "向左轉",
+      "Example": "Remember to turn left at the corner, or you will miss the bookstore.",
+      "Image_URL": "images/vocab/2026-12-02/turn_left.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "along",
+      "POS": "prep.",
+      "Meaning": "沿著",
+      "Example": "She was walking along the street when it started to rain.",
+      "Image_URL": "images/vocab/2026-12-02/along.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "block",
+      "POS": "n.",
+      "Meaning": "街區",
+      "Example": "The supermarket is only one block away from my house, so walking there is a piece of cake.",
+      "Image_URL": "images/vocab/2026-12-02/block.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "corner",
+      "POS": "n.",
+      "Meaning": "轉角；角落",
+      "Example": "There is a small coffee shop on the corner of First Street and Park Road.",
+      "Image_URL": "images/vocab/2026-12-02/corner.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "across from",
+      "POS": "phr.",
+      "Meaning": "在…的對面",
+      "Example": "The bank is across from the hospital, and both buildings look very historic.",
+      "Image_URL": "images/vocab/2026-12-02/across_from.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "ground",
+      "POS": "n.",
+      "Meaning": "地面",
+      "Example": "During the earthquake, the ground shook, and a cup fell onto the floor.",
+      "Image_URL": "images/vocab/2026-12-02/ground.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "sir",
+      "POS": "n.",
+      "Meaning": "先生",
+      "Example": "Excuse me, sir. Could you lend me a pen for a minute?",
+      "Image_URL": "images/vocab/2026-12-02/sir.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "on foot",
+      "POS": "phr.",
+      "Meaning": "步行",
+      "Example": "It is cool and cloudy today, so let's go to the park on foot.",
+      "Image_URL": "images/vocab/2026-12-02/on_foot.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "by",
+      "POS": "prep.",
+      "Meaning": "搭乘；藉由…方式",
+      "Example": "Going to Japan by plane is much faster than going by ship.",
+      "Image_URL": "images/vocab/2026-12-02/by.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "get off",
+      "POS": "phr.",
+      "Meaning": "下（車、飛機等）",
+      "Example": "Don't forget to take your luggage when you get off the bus.",
+      "Image_URL": "images/vocab/2026-12-02/get_off.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "ship",
+      "POS": "n.",
+      "Meaning": "輪船",
+      "Example": "The fisherman saw a huge ship while he was working near the coast.",
+      "Image_URL": "images/vocab/2026-12-02/ship.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "bike",
+      "POS": "n.",
+      "Meaning": "單車",
+      "Example": "My brother rode his bike to school, and I rode mine too.",
+      "Image_URL": "images/vocab/2026-12-02/bike.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "fire station",
+      "POS": "n.",
+      "Meaning": "消防局",
+      "Example": "The firefighters ran out of the fire station when the bell rang.",
+      "Image_URL": "images/vocab/2026-12-02/fire_station.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "post office",
+      "POS": "n.",
+      "Meaning": "郵局",
+      "Example": "The postman works at the post office and delivers letters every morning.",
+      "Image_URL": "images/vocab/2026-12-02/post_office.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "pool",
+      "POS": "n.",
+      "Meaning": "水池",
+      "Example": "The swimming pool is one of the cleanest places in our town.",
+      "Image_URL": "images/vocab/2026-12-02/pool.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go jogging",
+      "POS": "phr.",
+      "Meaning": "慢跑",
+      "Example": "My father likes to go jogging in the park at half past six every morning.",
+      "Image_URL": "images/vocab/2026-12-02/go_jogging.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go sailing",
+      "POS": "phr.",
+      "Meaning": "玩帆船",
+      "Example": "It is windy today, so it is a good idea to go sailing on the lake.",
+      "Image_URL": "images/vocab/2026-12-02/go_sailing.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go surfing",
+      "POS": "phr.",
+      "Meaning": "衝浪",
+      "Example": "Going surfing in Australia is one of the most exciting experiences for me.",
+      "Image_URL": "images/vocab/2026-12-02/go_surfing.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "fly",
+      "POS": "v.",
+      "Meaning": "飛行；駕駛（飛機）",
+      "Example": "The pilot flew a plane to Canada safely even in freezing weather.",
+      "Image_URL": "images/vocab/2026-12-02/fly.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "bus stop",
+      "POS": "n.",
+      "Meaning": "公車站",
+      "Example": "Excuse me. Is the bus stop across from the supermarket?",
+      "Image_URL": "images/vocab/2026-12-02/bus_stop.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go biking",
+      "POS": "phr.",
+      "Meaning": "騎單車",
+      "Example": "We went biking along the river bank last weekend, and everyone felt happy.",
+      "Image_URL": "images/vocab/2026-12-02/go_biking.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go shopping",
+      "POS": "phr.",
+      "Meaning": "購物",
+      "Example": "My sister and I are going to go shopping after we finish doing the dishes.",
+      "Image_URL": "images/vocab/2026-12-02/go_shopping.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "hit",
+      "POS": "v./n.",
+      "Meaning": "碰撞；打擊",
+      "Example": "A falling tree hit the car when the typhoon arrived.",
+      "Image_URL": "images/vocab/2026-12-02/hit.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "sound",
+      "POS": "n.",
+      "Meaning": "聲音",
+      "Example": "The loud sound made my cat nervous, so it hid under the bed.",
+      "Image_URL": "images/vocab/2026-12-02/sound.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "bell",
+      "POS": "n.",
+      "Meaning": "鐘；鈴",
+      "Example": "Remember to turn off your phone before the school bell rings.",
+      "Image_URL": "images/vocab/2026-12-02/bell.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "experience",
+      "POS": "n./v.",
+      "Meaning": "經歷；經驗",
+      "Example": "Working as a helper was a very special experience for the students.",
+      "Image_URL": "images/vocab/2026-12-02/experience.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "wonderful",
+      "POS": "adj.",
+      "Meaning": "美好的",
+      "Example": "We had a wonderful vacation in France last summer.",
+      "Image_URL": "images/vocab/2026-12-02/wonderful.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "play",
+      "POS": "n.",
+      "Meaning": "戲劇",
+      "Example": "He practiced every day because he wanted to act in the school play.",
+      "Image_URL": "images/vocab/2026-12-02/play.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "around",
+      "POS": "adv.",
+      "Meaning": "大約",
+      "Example": "There are around twenty students waiting at the museum door.",
+      "Image_URL": "images/vocab/2026-12-02/around.webp"
+    },
+    {
+      "Date": "2026-12-02",
+      "Word": "go sightseeing",
+      "POS": "phr.",
+      "Meaning": "觀光；遊覽",
+      "Example": "When we visit Paris next month, we will go sightseeing and take many photos.",
+      "Image_URL": "images/vocab/2026-12-02/go_sightseeing.webp"
+    }
+  ],
+  "quiz": [
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 A-1] Excuse me. Where is the police station? Look at Map 1: it is between the post office and the bank. Which letter is it?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "A",
+      "Explanation": "從 Map 1 上方左側可以看到，A 剛好位在 Post Office 與 Bank 之間（between the post office and the bank）。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 A-2] Where is the bookstore? It is across from the hospital, right next to the factory. Which letter is it?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "B",
+      "Explanation": "從 Map 1 右側可以看到，B 位在 Hospital 的對面（across from the hospital），且緊鄰 Factory 旁邊。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 A-3] Where is the coffee shop? It is on the corner of Park Road and First Street, across from the bank. Which letter is it?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "C",
+      "Explanation": "從 Map 1 中間偏左下角可以看到，C 位在 Park Road 與 First Street 的轉角處，且在 Bank 的對面。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 A-4] Look at Map 1. Where is the supermarket?",
+      "Option_A": "It is right next to the bank.",
+      "Option_B": "It is across from the metro station.",
+      "Option_C": "It is between the post office and the pool.",
+      "Option_D": "It is across from the hospital.",
+      "Answer": "B",
+      "Explanation": "在 Map 1 中，Supermarket 位在 Park Road 北側，正對面（across from）就是 Metro Station。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 A-5] Look at Map 1. Where is building D?",
+      "Option_A": "It is across from the fire station.",
+      "Option_B": "It is on the corner of Park Road and First Street.",
+      "Option_C": "It is right next to the pool.",
+      "Option_D": "It is between the factory and the hospital.",
+      "Answer": "C",
+      "Explanation": "在 Map 1 左下方可以看到，D 緊鄰在 Pool 旁邊（right next to the pool），並且在 Pool 和 C 之間。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-1] Start at ★ (facing north ↑). Walk straight along First Street for one block, and turn right on Market Road. It is on your left, right next to the bank. What letter is this place?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "A",
+      "Explanation": "從 ★ 沿 First Street 往北走一個街區後右轉 Market Road，左手邊緊鄰 Bank 的建築物就是 A。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-2] Start at ★ (facing north ↑). Go straight along First Street for two blocks, and turn left on Hill Road. You will see it on your right, on the corner of Hill Road and First Street. What letter is it?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "B",
+      "Explanation": "沿 First Street 往北直走兩個街區到 Hill Road 左轉，右手邊在 Hill Road 與 First Street 轉角處的就是 B。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-3] Start at ★ (facing north ↑). Go straight along First Street and turn right on Hill Road. Walk past the factory, and it is across from the supermarket. What letter is it?",
+      "Option_A": "A",
+      "Option_B": "B",
+      "Option_C": "C",
+      "Option_D": "D",
+      "Answer": "D",
+      "Explanation": "沿 First Street 往北到 Hill Road 右轉、經過 Factory 後，與 Supermarket 隔著 Second Street 相對的就是 D。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-4] Look at Map 2. Where is building C?",
+      "Option_A": "It is right next to the pool.",
+      "Option_B": "It is across from the supermarket.",
+      "Option_C": "It is between the factory and the bank.",
+      "Option_D": "It is on Hill Road.",
+      "Answer": "A",
+      "Explanation": "從 Map 2 左下方可以看到，C 緊鄰 Pool（right next to the pool），位在 Market Road 與 First Street 的轉角。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-5] Look at Map 2. Excuse me. How do I get to the supermarket from ★?",
+      "Option_A": "Turn left on Market Road, and it is next to the pool.",
+      "Option_B": "Walk along First Street for one block, and turn right at the hospital.",
+      "Option_C": "Go straight along First Street for two blocks, turn right on Hill Road, and walk for one block. It is on your left.",
+      "Option_D": "Go straight on Second Street, and it is across from the pool.",
+      "Answer": "C",
+      "Explanation": "從 ★ 沿 First Street 往北直走兩個街區，在 Hill Road 右轉後再走一個街區（經過 Factory 與 D），Supermarket 就在左手邊（Metro Station 對面）。"
+    }
+  ]
+}

@@ -3380,7 +3380,7 @@ function createLessonQuestionCard(q, idx, dateStr, lessonQuiz) {
     });
   }
 
-  const displayQuestionText = String(q.Question || "").replace(/^\[(?:單字|文法)[^\]]*\]\s*/, "");
+  const displayQuestionText = String(q.Question || "").replace(/^\[(?:單字|文法|地圖\s*[AB])[^\]]*\]\s*/, "");
 
   qCard.innerHTML = `
     <div class="question-type-badge">Question ${idx + 1} · ${typeLabel}</div>
@@ -3471,6 +3471,16 @@ export function buildSectionedExamBlocks(passageText, lessonQuiz) {
       sectionKey = "reading_c";
       headingZh = `第${partBase + 6}部分：閱讀測驗 C（公告型文章）`;
       headingEn = `Part ${partBase + 6}: Reading C — Public Notice`;
+    } else if (title.includes("地圖練習 A")) {
+      prefix = "[地圖 A";
+      sectionKey = "map_a";
+      headingZh = "第一部分：地圖位置辨識（Map 1）";
+      headingEn = "Part 1: Map Location Quiz (Map 1)";
+    } else if (title.includes("地圖練習 B")) {
+      prefix = "[地圖 B";
+      sectionKey = "map_b";
+      headingZh = "第二部分：問路與路線追蹤（Map 2）";
+      headingEn = "Part 2: Map Directions Quiz (Map 2)";
     }
     return { title, body, audioSrc, isListening, prefix, sectionKey, headingZh, headingEn, items: [] };
   });

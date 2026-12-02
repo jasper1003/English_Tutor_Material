@@ -321,6 +321,23 @@ export function renderInteractiveReadingPassage({
       return;
     }
 
+    const imageMatch = paraText.match(/^IMAGE:\s*(.+)$/i);
+    if (imageMatch) {
+      const [rawSrc, rawAlt] = imageMatch[1].split("|").map(s => s.trim());
+      if (rawSrc && !/^(?:javascript|data|vbscript):/i.test(rawSrc) && !rawSrc.includes("..")) {
+        const fig = document.createElement("figure");
+        fig.className = "reading-figure";
+        const img = document.createElement("img");
+        img.src = rawSrc;
+        img.alt = rawAlt || bi("課程練習圖片", "Lesson exercise illustration");
+        img.loading = "lazy";
+        img.decoding = "async";
+        fig.appendChild(img);
+        bodyEl.appendChild(fig);
+      }
+      return;
+    }
+
     const isPartHeading = /^(?:Part\s+\d+\s*:|Section\s+[A-Z0-9]+(?:\s|$))/.test(paraText)
       || /^(?:List of (?:Headings|People|Book Titles)|Possible Endings|Summaries)\b/i.test(paraText);
     const pEl = document.createElement("p");

@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-11-28T06:22:04.176373+00:00",
-  "hash": "292f6915d1",
-  "lessonCount": 28,
+  "exportedAt": "2026-12-02T07:43:36.744516+00:00",
+  "hash": "d236427c60",
+  "lessonCount": 29,
   "lessons": [
     {
       "Date": "2026-06-30",
@@ -282,6 +282,16 @@
       "vocabCount": 44,
       "quizCount": 48,
       "hash": "03b5d6e2ae"
+    },
+    {
+      "Date": "2026-12-02",
+      "Title": "問路與地圖位置練習",
+      "Grammar_Focus": "1. 詢問與表達交通方式 (How... go to / by + 交通工具 / take, ride, drive + a/the + 交通工具)；2. 位置介系詞與問路指路 (between... and... / across from / on the corner of... and... / next to / Go straight for... blocks / Turn left/right on/at...)；3. 休閒活動 (go + V-ing)",
+      "Reading_Title": "Unit 5 Map Reading & Directions",
+      "XP": "40",
+      "vocabCount": 36,
+      "quizCount": 10,
+      "hash": "5bc9d1d87c"
     }
   ]
 }
