@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
-import { bi, isEn } from "./i18n.js?v=20261128b";
+import { bi, isEn } from "./i18n.js?v=20261202a";
 import {
   DEFAULT_FLOOR_STYLE,
   DEFAULT_DESK_STYLE,
@@ -16,13 +16,13 @@ import {
   resolvePantsStyle,
   SOFA_ITEM_IDS,
   hasOwnedSofa
-} from "./shop-catalog.js?v=20261128b";
+} from "./shop-catalog.js?v=20261202a";
 import {
   sampleDayNightCycle,
   buildCharacterPersona,
   pickPersonaWeightedActivity,
   createSeededRng
-} from "./app-helpers.js?v=20261128b";
+} from "./app-helpers.js?v=20261202a";
 import {
   GRID_STEP,
   GRID_CELLS,
@@ -44,7 +44,7 @@ import {
   getRotatedDims,
   getFloorWalkBlockers,
   findShortestWalkPath
-} from "./room-grid.js?v=20261128b";
+} from "./room-grid.js?v=20261202a";
 
 const DAY_CYCLE_MS = 30 * 60 * 1000; // Real 30 minutes = 24 game hours (15 min day + 15 min night)
 const POST_WORK_COOLDOWN_SEC = 13;
@@ -277,7 +277,7 @@ import {
   HAIR_COLORS,
   OUTFIT_COLORS,
   DEFAULT_AVATAR
-} from "./avatar-presets.js?v=20261128b";
+} from "./avatar-presets.js?v=20261202a";
 export {
   SKIN_TONES,
   BODY_BUILDS,

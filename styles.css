@@ -907,6 +907,11 @@ main {
   align-self: start;
 }
 
+.quiz-inline-listening-card {
+  position: static;
+  align-self: stretch;
+}
+
 @media (max-width: 960px) {
   .listening-pane {
     position: static;
