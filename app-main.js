@@ -3987,7 +3987,7 @@ async function renderLesson(dateStr) {
     });
 
     // 2. Paired Reading / Cloze blocks (each passage appears ONLY alongside its own questions!)
-    sectionedExam.passageSections.forEach(sec => {
+    sectionedExam.passageSections.forEach((sec, secIdx) => {
       const secBlock = document.createElement("section");
       secBlock.className = "quiz-section-block";
 
@@ -4017,6 +4017,18 @@ async function renderLesson(dateStr) {
 
       const quizPane = document.createElement("div");
       quizPane.className = "quiz-pane";
+      if (sec.audioSrc) {
+        const inlineAudioCard = renderListeningSectionCard(
+          {
+            ...sec,
+            title: bi("🎧 獨立聽力暖身題音檔（與下方地圖題無關）", "🎧 Independent Listening Audio (Warm-Up)"),
+            body: ""
+          },
+          { lazy: secIdx > 0 }
+        );
+        inlineAudioCard.classList.add("quiz-inline-listening-card");
+        quizPane.appendChild(inlineAudioCard);
+      }
       sec.items.forEach(({ q, idx }) => {
         quizPane.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
       });

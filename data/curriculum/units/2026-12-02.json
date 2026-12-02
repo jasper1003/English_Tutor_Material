@@ -1,13 +1,13 @@
 {
-  "exportedAt": "2026-12-02T07:43:36.744516+00:00",
-  "hash": "5bc9d1d87c",
+  "exportedAt": "2026-12-02T09:16:05.773853+00:00",
+  "hash": "b2d12572ad",
   "date": "2026-12-02",
   "lesson": {
     "Date": "2026-12-02",
     "Title": "問路與地圖位置練習",
     "Grammar_Focus": "1. 詢問與表達交通方式 (How... go to / by + 交通工具 / take, ride, drive + a/the + 交通工具)；2. 位置介系詞與問路指路 (between... and... / across from / on the corner of... and... / next to / Go straight for... blocks / Turn left/right on/at...)；3. 休閒活動 (go + V-ing)",
     "Reading_Title": "Unit 5 Map Reading & Directions",
-    "Reading_Passage": "【地圖練習 A】<br><br>IMAGE: images/lessons/2026-12-02/map1_park_road.png | Map 1 Park Road and First Street<br><br>Look at Map 1 carefully. Find the letter (A, B, C, or D) for each building on Park Road and First Street, or answer where each place is.<br><br>【地圖練習 B】<br><br>IMAGE: images/lessons/2026-12-02/map2_directions.png | Map 2 Directions from Bus Stop<br><br>You are standing at ★ (near the bus stop), facing north ↑. Follow the directions on Map 2 carefully to find each letter (A, B, C, or D) or the correct way to get there.",
+    "Reading_Passage": "【地圖練習 A】<br>AUDIO: audio/listening_2026-12-02_map1.m4a<br><br>IMAGE: images/lessons/2026-12-02/map1_park_road.png | Map 1 Park Road and First Street<br><br>Look at Map 1 carefully. First, listen to the independent listening warm-up question above, then find the letter (A, B, C, or D) for each building on Park Road and First Street.<br><br>【地圖練習 B】<br>AUDIO: audio/listening_2026-12-02_map2.m4a<br><br>IMAGE: images/lessons/2026-12-02/map2_directions.png | Map 2 Directions from Bus Stop<br><br>You are standing at ★ (near the bus stop), facing north ↑. First, listen to the independent listening warm-up question above, then follow the directions on Map 2 carefully.",
     "XP": "40"
   },
   "vocab": [
@@ -304,6 +304,17 @@
     {
       "Date": "2026-12-02",
       "Type": "MC",
+      "Question": "[地圖 A-0] (Listening) Listen to the audio. How does the woman usually go to work?",
+      "Option_A": "She takes a taxi.",
+      "Option_B": "She goes to work by metro.",
+      "Option_C": "She rides a scooter.",
+      "Option_D": "She goes to work on foot.",
+      "Answer": "B",
+      "Explanation": "【聽力原文】Man: \"Excuse me, how do you usually go to your office? Do you take a taxi?\" / Woman: \"No, taking a taxi costs an arm and a leg. I usually go to work by metro, and I ride my bike along the river bank to go jogging on weekends.\"｜對話中女生表示搭計程車太貴，平常都是搭捷運（by metro）去上班，因此選 (B)。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
       "Question": "[地圖 A-1] Excuse me. Where is the police station? Look at Map 1: it is between the post office and the bank. Which letter is it?",
       "Option_A": "A",
       "Option_B": "B",
@@ -355,6 +366,17 @@
       "Option_D": "It is between the factory and the hospital.",
       "Answer": "C",
       "Explanation": "在 Map 1 左下方可以看到，D 緊鄰在 Pool 旁邊（right next to the pool），並且在 Pool 和 C 之間。"
+    },
+    {
+      "Date": "2026-12-02",
+      "Type": "MC",
+      "Question": "[地圖 B-0] (Listening) Listen to the audio. What should passengers do if they want to go to the train station?",
+      "Option_A": "Get off at the next stop, turn left, and walk straight for one block.",
+      "Option_B": "Stay on the bus until the airport.",
+      "Option_C": "Turn right at the fire station and go across the street.",
+      "Option_D": "Leave their luggage on the bus and walk on foot.",
+      "Answer": "A",
+      "Explanation": "【聽力原文】\"Attention, please. Our bus will arrive at Green Park in five minutes. If you want to go to the train station, please get off at the next stop, turn left, and walk straight for one block. Don't forget to take your luggage with you!\"｜廣播指示前往火車站的乘客要在下一站下車（get off at the next stop）、左轉並直走一個街區（turn left, and walk straight for one block），因此選 (A)。"
     },
     {
       "Date": "2026-12-02",

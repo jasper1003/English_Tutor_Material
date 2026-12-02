@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-02T07:43:36.744516+00:00",
-  "hash": "d236427c60",
+  "exportedAt": "2026-12-02T09:16:05.773853+00:00",
+  "hash": "3830e76aea",
   "lessonCount": 29,
   "lessons": [
     {
@@ -290,8 +290,8 @@
       "Reading_Title": "Unit 5 Map Reading & Directions",
       "XP": "40",
       "vocabCount": 36,
-      "quizCount": 10,
-      "hash": "5bc9d1d87c"
+      "quizCount": 12,
+      "hash": "b2d12572ad"
     }
   ]
 }
