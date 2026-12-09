@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-02T09:57:11.394481+00:00",
-  "hash": "bc8d9dcde1",
-  "lessonCount": 29,
+  "exportedAt": "2026-12-09T07:19:51.696491+00:00",
+  "hash": "10f29cbeaf",
+  "lessonCount": 30,
   "lessons": [
     {
       "Date": "2026-06-30",
@@ -292,6 +292,16 @@
       "vocabCount": 36,
       "quizCount": 12,
       "hash": "5b2901f84d"
+    },
+    {
+      "Date": "2026-12-09",
+      "Title": "倫敦地鐵與樓層對話閱讀",
+      "Grammar_Focus": "1. the + 姓氏-s 表一家人（複數動詞）與 the sound of the bells 主詞單複數一致；2. 上下交通工具 get on / get off vs. get in / get out of；3. 美式 vs. 英式樓層 (the ground floor / on the + 序數 + floor) 與左／右側介系詞 (on/to the left/right of)；4. be busy + V-ing、stop + to V / V-ing、順序轉折詞 (First/Then/After that/Finally) 與 What / How 感嘆句",
+      "Reading_Title": "A Busy Saturday in London",
+      "XP": "40",
+      "vocabCount": 13,
+      "quizCount": 10,
+      "hash": "c711b28dc1"
     }
   ]
 }

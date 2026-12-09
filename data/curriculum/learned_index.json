@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-02T09:57:11.394481+00:00",
-  "totalLessons": 29,
-  "totalVocab": 387,
+  "exportedAt": "2026-12-09T07:19:51.696491+00:00",
+  "totalLessons": 30,
+  "totalVocab": 400,
   "lessons": [
     {
       "date": "2026-06-30",
@@ -620,6 +620,27 @@
         "play",
         "around",
         "go sightseeing"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "倫敦地鐵與樓層對話閱讀",
+      "grammar": "1. the + 姓氏-s 表一家人（複數動詞）與 the sound of the bells 主詞單複數一致；2. 上下交通工具 get on / get off vs. get in / get out of；3. 美式 vs. 英式樓層 (the ground floor / on the + 序數 + floor) 與左／右側介系詞 (on/to the left/right of)；4. be busy + V-ing、stop + to V / V-ing、順序轉折詞 (First/Then/After that/Finally) 與 What / How 感嘆句",
+      "readingTitle": "A Busy Saturday in London",
+      "words": [
+        "the Katos / the Browns",
+        "the Tube",
+        "get on",
+        "get in",
+        "get out of",
+        "stairs",
+        "floor",
+        "be different from",
+        "go picnicking",
+        "along the way",
+        "be busy V-ing",
+        "ride",
+        "afternoon tea"
       ]
     }
   ],
@@ -2945,6 +2966,84 @@
       "pos": "phr.",
       "meaning": "觀光；遊覽",
       "date": "2026-12-02"
+    },
+    {
+      "word": "the Katos / the Browns",
+      "pos": "phr.",
+      "meaning": "某姓氏的一家人（the + 姓氏-s，視為複數名詞）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "the Tube",
+      "pos": "n.",
+      "meaning": "（倫敦的）地鐵",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "get on",
+      "pos": "phr.",
+      "meaning": "上（公車、火車、船、捷運、單車等）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "get in",
+      "pos": "phr.",
+      "meaning": "上（汽車、計程車等小型車輛）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "get out of",
+      "pos": "phr.",
+      "meaning": "下（汽車、計程車等小型車輛）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "stairs",
+      "pos": "n.",
+      "meaning": "樓梯（常用複數；go up/down the stairs）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "floor",
+      "pos": "n.",
+      "meaning": "樓層（搭配介系詞 on；第二義）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "be different from",
+      "pos": "phr.",
+      "meaning": "與…不同",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "go picnicking",
+      "pos": "phr.",
+      "meaning": "去野餐（注意動詞拼字 picnic → picnicking / picnicked）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "along the way",
+      "pos": "phr.",
+      "meaning": "沿路上；沿途",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "be busy V-ing",
+      "pos": "phr.",
+      "meaning": "忙著做某事（後接動名詞 V-ing，不接 to V）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "ride",
+      "pos": "n.",
+      "meaning": "（搭乘交通工具的）一趟行程（如 go on a boat ride）",
+      "date": "2026-12-09"
+    },
+    {
+      "word": "afternoon tea",
+      "pos": "n.",
+      "meaning": "下午茶",
+      "date": "2026-12-09"
     }
   ]
 }
