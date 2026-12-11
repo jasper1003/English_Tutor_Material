@@ -87,6 +87,25 @@ for (const entry of curriculumIndex.lessons) {
   totalVocabCount += unitData.vocab.length;
   totalQuizCount += unitData.quiz.length;
 
+  for (let qi = 0; qi < unitData.quiz.length; qi++) {
+    const q = unitData.quiz[qi];
+    const qType = String(q.Type || "").trim().toUpperCase();
+    const qAns = String(q.Answer || "").trim().toUpperCase();
+    assert.ok(String(q.Question || "").trim(), `Empty quiz question in ${entry.Date} #${qi + 1}`);
+    assert.ok(String(q.Explanation || "").trim(), `Empty quiz explanation in ${entry.Date} #${qi + 1}`);
+    if (qType === "MC") {
+      const opts = [q.Option_A, q.Option_B, q.Option_C, q.Option_D].map((o) => String(o || "").trim());
+      assert.ok(opts.every(Boolean), `MC question missing option in ${entry.Date} #${qi + 1}`);
+      const normSet = new Set(opts.map((o) => o.toLowerCase()));
+      assert.equal(normSet.size, 4, `Duplicate MC option text in ${entry.Date} #${qi + 1}: ${JSON.stringify(opts)}`);
+      assert.ok(["A", "B", "C", "D"].includes(qAns), `Invalid MC answer ${qAns} in ${entry.Date} #${qi + 1}`);
+    } else if (qType === "TFNG") {
+      assert.ok(["TRUE", "FALSE", "NOT GIVEN"].includes(qAns), `Invalid TFNG answer ${qAns} in ${entry.Date} #${qi + 1}`);
+    } else {
+      assert.fail(`Unsupported student quiz Type ${qType} in ${entry.Date} #${qi + 1}`);
+    }
+  }
+
   for (const v of unitData.vocab) {
     const imgRel = String(v.Image_URL || "").trim();
     if (imgRel && !imgRel.startsWith("http")) {
@@ -133,7 +152,39 @@ assert.ok(Array.isArray(appConfig.settingRows) && appConfig.settingRows.length >
 assert.ok(Array.isArray(appConfig.tvRows) && appConfig.tvRows.length >= 10, "app-config.json missing tvRows");
 assert.ok(Array.isArray(appConfig.thoughtRows) && appConfig.thoughtRows.length >= 100, "app-config.json missing thoughtRows");
 
+const helpers = await import(path.join(ROOT_DIR, "app-helpers.js"));
+
+function parseIeltsWordLimit(groupPrompt) {
+  const u = String(groupPrompt || "").toUpperCase();
+  if (!u) return null;
+  const allowNum = u.includes("AND/OR A NUMBER") || u.includes("YEAR/DATE") || u.includes("A NUMBER");
+  if (u.includes("ONE WORD ONLY")) return { maxWords: 1, allowNum };
+  if (u.includes("ONE OR TWO WORDS") || u.includes("NO MORE THAN TWO WORDS")) return { maxWords: 2, allowNum };
+  if (u.includes("NO MORE THAN THREE WORDS")) return { maxWords: 3, allowNum };
+  if (u.includes("NO MORE THAN FOUR WORDS")) return { maxWords: 4, allowNum };
+  if (u.includes("YEAR/DATE") || u.includes("WITH A NAME")) return { maxWords: 3, allowNum: true };
+  return null;
+}
+
+function checkIeltsWordLimit(candidate, limit) {
+  const tokens = String(candidate || "").trim().split(/\s+/).filter(Boolean);
+  let words = 0;
+  let nums = 0;
+  for (const tok of tokens) {
+    const clean = tok.replace(/^[.,;:!?"'()]+|[.,;:!?"'()]+$/g, "");
+    if (!clean) continue;
+    if (/^[$£€]?\d[\d,./\-–]*(?:st|nd|rd|th|s|%)?$/i.test(clean)) nums += 1;
+    else words += 1;
+  }
+  if (limit.allowNum) {
+    if (words <= limit.maxWords && nums <= 1) return true;
+    return (words + nums) <= limit.maxWords;
+  }
+  return (words + nums) <= limit.maxWords;
+}
+
 assert.ok(Array.isArray(ieltsIndex.tests) && ieltsIndex.tests.length >= 10, "IELTS index missing tests");
+let verifiedIeltsVariants = 0;
 for (const testMeta of ieltsIndex.tests) {
   if (String(testMeta.Ready || "").toUpperCase() !== "TRUE") continue;
   const slug = String(testMeta.Test_ID || "").replace(/^ielts:/i, "");
@@ -141,20 +192,116 @@ for (const testMeta of ieltsIndex.tests) {
   assert.ok(fs.existsSync(chunkPath), `Missing ready IELTS chunk: ${chunkPath}`);
   const chunk = JSON.parse(fs.readFileSync(chunkPath, "utf8"));
   assert.equal(chunk.questions?.length, 40, `Expected 40 questions in ${slug}.json`);
-  for (const secKey of ["Section_1_Image", "Section_2_Image", "Section_3_Image"]) {
-    const rel = String(chunk.testMeta?.[secKey] || "").trim();
+
+  for (const secNum of [1, 2, 3]) {
+    const body = String(chunk.testMeta?.[`Section_${secNum}_Body`] || "").trim();
+    assert.ok(body.length >= 120, `Section_${secNum}_Body empty or truncated in ${slug}.json`);
+    const rel = String(chunk.testMeta?.[`Section_${secNum}_Image`] || "").trim();
     if (rel && !rel.startsWith("http")) {
       assert.ok(fs.existsSync(path.resolve(ROOT_DIR, rel)), `Missing IELTS section image: ${rel}`);
     }
   }
+
+  let activeGroupPrompt = "";
+  let activeSec = 0;
+  const orderGroupCursor = new Map();
+  const primaryAnswersMap = {};
+  const reversedAnswersMap = {};
+  const wrongAnswersMap = {};
+
+  chunk.questions.forEach((q, idx) => {
+    assert.equal(q.Q_Num, idx + 1, `${slug} Q_Num sequence mismatch at index ${idx}`);
+    if (q.Section !== activeSec) {
+      activeSec = q.Section;
+      activeGroupPrompt = "";
+    }
+    if (q.Group_Prompt) activeGroupPrompt = String(q.Group_Prompt);
+
+    const qType = String(q.Type || "").trim().toUpperCase();
+    const cands = String(q.Answer || "").split("|").map((s) => s.trim()).filter(Boolean);
+    assert.ok(cands.length >= 1, `${slug} Q${q.Q_Num} has empty Answer`);
+    const gpUpper = activeGroupPrompt.toUpperCase();
+
+    if (qType === "TFNG") {
+      for (const c of cands) assert.ok(["TRUE", "FALSE", "NOT GIVEN"].includes(c.toUpperCase()), `${slug} Q${q.Q_Num} invalid TFNG answer ${c}`);
+      assert.ok(!((gpUpper.includes("YES") || gpUpper.includes("NO")) && !gpUpper.includes("TRUE")), `${slug} Q${q.Q_Num} TFNG prompt mentions YES/NO`);
+    } else if (qType === "YNNG") {
+      for (const c of cands) assert.ok(["YES", "NO", "NOT GIVEN"].includes(c.toUpperCase()), `${slug} Q${q.Q_Num} invalid YNNG answer ${c}`);
+      assert.ok(!((gpUpper.includes("TRUE") || gpUpper.includes("FALSE")) && !gpUpper.includes("YES")), `${slug} Q${q.Q_Num} YNNG prompt mentions TRUE/FALSE`);
+    } else if (qType === "MC") {
+      const pairs = String(q.Options || "").split("|").map((s) => s.trim()).filter(Boolean);
+      const keys = new Set();
+      const texts = new Set();
+      for (const p of pairs) {
+        const [k, txt] = p.split("::");
+        assert.ok(k && txt, `${slug} Q${q.Q_Num} malformed MC option ${p}`);
+        assert.ok(!keys.has(k.trim().toUpperCase()), `${slug} Q${q.Q_Num} duplicate MC key ${k}`);
+        assert.ok(!texts.has(txt.trim().toLowerCase()), `${slug} Q${q.Q_Num} duplicate MC text ${txt}`);
+        keys.add(k.trim().toUpperCase());
+        texts.add(txt.trim().toLowerCase());
+      }
+      for (const c of cands) assert.ok(keys.has(c.toUpperCase()), `${slug} Q${q.Q_Num} MC answer ${c} not in options`);
+    } else if (qType === "MULTI2") {
+      const validKeys = new Set(String(q.Options || "").split("|").map((s) => s.split("::")[0].trim().toUpperCase()).filter(Boolean));
+      for (const c of cands) {
+        const parts = c.split(",").map((p) => p.trim().toUpperCase()).filter(Boolean);
+        assert.equal(parts.length, 2, `${slug} Q${q.Q_Num} MULTI2 must have 2 letters: ${c}`);
+        assert.notEqual(parts[0], parts[1], `${slug} Q${q.Q_Num} MULTI2 duplicate letter: ${c}`);
+        for (const pt of parts) assert.ok(validKeys.has(pt), `${slug} Q${q.Q_Num} MULTI2 key ${pt} not in options`);
+      }
+    } else if (qType === "FILL" || qType === "SHORT") {
+      const lim = parseIeltsWordLimit(activeGroupPrompt);
+      if (lim && !String(q.Audit_Note || "").trim()) {
+        for (const c of cands) {
+          assert.ok(checkIeltsWordLimit(c, lim), `${slug} Q${q.Q_Num} answer '${c}' exceeds word limit (${activeGroupPrompt})`);
+        }
+      }
+    }
+
+    const og = String(q.Order_Group || "").trim();
+    if (og) {
+      const pos = orderGroupCursor.get(og) || 0;
+      orderGroupCursor.set(og, pos + 1);
+      primaryAnswersMap[String(idx)] = cands[pos % cands.length];
+      reversedAnswersMap[String(idx)] = cands[(cands.length - 1 - pos) % cands.length];
+    } else if (qType === "MULTI2") {
+      primaryAnswersMap[String(idx)] = cands[0];
+      reversedAnswersMap[String(idx)] = cands[0].split(",").reverse().join(",");
+    } else {
+      primaryAnswersMap[String(idx)] = cands[0];
+      reversedAnswersMap[String(idx)] = cands[cands.length - 1];
+    }
+    wrongAnswersMap[String(idx)] = "__WRONG_SENTINEL_999__";
+  });
+
+  // Round-trip self-test through live gradeIeltsExam()
+  const primaryGraded = helpers.gradeIeltsExam(chunk.questions, primaryAnswersMap);
+  assert.equal(primaryGraded.correctCount, 40, `${slug} primary answers failed gradeIeltsExam round-trip (${primaryGraded.correctCount}/40)`);
+
+  const reverseGraded = helpers.gradeIeltsExam(chunk.questions, reversedAnswersMap);
+  assert.equal(reverseGraded.correctCount, 40, `${slug} reversed/last-variant answers failed gradeIeltsExam round-trip (${reverseGraded.correctCount}/40)`);
+
+  const wrongGraded = helpers.gradeIeltsExam(chunk.questions, wrongAnswersMap);
+  assert.equal(wrongGraded.correctCount, 0, `${slug} wrong sentinel answers unexpectedly scored > 0`);
+
+  // Test every intermediate pipe-separated variant individually
+  chunk.questions.forEach((q, idx) => {
+    if (q.Order_Group) return;
+    const cands = String(q.Answer || "").split("|").map((s) => s.trim()).filter(Boolean);
+    for (const cand of cands) {
+      const singleAttempt = { ...wrongAnswersMap, [String(idx)]: cand };
+      const res = helpers.gradeIeltsExam(chunk.questions, singleAttempt);
+      assert.equal(res.results[idx].isCorrect, true, `${slug} Q${q.Q_Num} variant '${cand}' rejected by gradeIeltsExam`);
+      verifiedIeltsVariants += 1;
+    }
+  });
 }
 console.log(
   `[PASS] Verified ${curriculumIndex.lessons.length} student units (${totalVocabCount} vocab, ${totalQuizCount} quiz, `
-  + `${checkedVocabImgCount} images, ${checkedAudioCount} audio tracks), config, and IELTS chunks`
+  + `${checkedVocabImgCount} images, ${checkedAudioCount} audio tracks), config, and IELTS chunks (${verifiedIeltsVariants} answer variants round-tripped)`
 );
 
 // 4. Core pure module logic checks
-const helpers = await import(path.join(ROOT_DIR, "app-helpers.js"));
 const shop = await import(path.join(ROOT_DIR, "shop-catalog.js"));
 const grid = await import(path.join(ROOT_DIR, "room-grid.js"));
 const presets = await import(path.join(ROOT_DIR, "avatar-presets.js"));
