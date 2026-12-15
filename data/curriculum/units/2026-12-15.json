@@ -1,0 +1,412 @@
+{
+  "exportedAt": "2026-12-15T08:13:02.456569+00:00",
+  "hash": "3855820374",
+  "date": "2026-12-15",
+  "lesson": {
+    "Date": "2026-12-15",
+    "Title": "未來式與花費動詞 shopping 實戰",
+    "Grammar_Focus": "1. 未來式 will（臨時決定、意願、預測）與 be going to（事先計畫、眼前徵兆），及時間副詞子句 after/before/when 用現在式代替未來式；2. There will be / There is going to be（不可寫 will have）；3. 花費金錢：cost（物/It 當主詞 + to V）、spend（人 + 金額 + on N / V-ing）、pay（人 + 金額 + for 物品）；4. 花費時間：take（It/事 + 時間 + to V）、spend（人 + 時間 + V-ing / on N）",
+    "Reading_Title": "Winter Sale at City Department Store",
+    "Reading_Passage": "Tomorrow will be the first day of the big winter sale at City Department Store. It is across from the metro station. Most coats, sweaters, and pants will be on sale for three days. My sister Amy and I are going to take the metro there early in the morning. It usually takes us fifteen minutes to walk from our house to the station, so we will leave at a quarter to eight.<br><br>Last winter, Amy saw an ugly green coat at a small shop. The price was two thousand NT dollars! She didn't buy it because it was too expensive. Tomorrow, she would like to buy a warm sweater and a pair of cheap jeans instead.<br><br>After we finish shopping at noon, we are going to meet Dad at the coffee shop on the ground floor. He will pay for our lunch. What's more, if we save enough money, we won't take a taxi home—we'll go home by bus!",
+    "XP": "40"
+  },
+  "vocab": [
+    {
+      "Date": "2026-12-15",
+      "Word": "will",
+      "POS": "aux.",
+      "Meaning": "將；將會（未來式助動詞，後接原形動詞）",
+      "Example": "The manager will check the resume in ten minutes.",
+      "Image_URL": "images/vocab/2026-12-15/will.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "sweater",
+      "POS": "n.",
+      "Meaning": "毛衣",
+      "Example": "My mom bought a warm sweater for the cool autumn weather.",
+      "Image_URL": "images/vocab/2026-12-15/sweater.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "cost",
+      "POS": "v./n.",
+      "Meaning": "價錢為；花費（僅用於金錢，主詞為物或 It）",
+      "Example": "A good camera costs a lot, so remember to save money.",
+      "Image_URL": "images/vocab/2026-12-15/cost.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "price",
+      "POS": "n.",
+      "Meaning": "價格",
+      "Example": "The price of this bookstore's map is better than the other one's.",
+      "Image_URL": "images/vocab/2026-12-15/price.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "spend",
+      "POS": "v.",
+      "Meaning": "花費（時間或金錢；主詞為人，後接 on N 或 V-ing）",
+      "Example": "I spent half an hour doing the dishes before my club met.",
+      "Image_URL": "images/vocab/2026-12-15/spend.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "expensive",
+      "POS": "adj.",
+      "Meaning": "昂貴的",
+      "Example": "That hotel near the airport is too expensive; it costs an arm and a leg.",
+      "Image_URL": "images/vocab/2026-12-15/expensive.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "on sale",
+      "POS": "phr.",
+      "Meaning": "特價中；打折出售",
+      "Example": "Many books at the bookstore across from the bank are on sale this week.",
+      "Image_URL": "images/vocab/2026-12-15/on_sale.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "pair",
+      "POS": "n.",
+      "Meaning": "（一）雙；（一）對",
+      "Example": "My boss gave me a new pair of glasses as a gift.",
+      "Image_URL": "images/vocab/2026-12-15/pair.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "total",
+      "POS": "n./adj.",
+      "Meaning": "總計（的）；全部（的）",
+      "Example": "The total price of the cake and tea was three hundred NT dollars.",
+      "Image_URL": "images/vocab/2026-12-15/total.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "would like",
+      "POS": "phr.",
+      "Meaning": "想要（禮貌表達）",
+      "Example": "Excuse me. I would like a cup of hot tea, please.",
+      "Image_URL": "images/vocab/2026-12-15/would_like.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "change",
+      "POS": "n.",
+      "Meaning": "找零；零錢（第二義）",
+      "Example": "The clerk gave the salesman his change and said, \"Thank you, sir.\"",
+      "Image_URL": "images/vocab/2026-12-15/change.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "dress",
+      "POS": "v./n.",
+      "Meaning": "打扮；洋裝",
+      "Example": "My sister is going to wear a bright red dress to the party tonight.",
+      "Image_URL": "images/vocab/2026-12-15/dress.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "cap",
+      "POS": "n.",
+      "Meaning": "（前有遮簷的）帽子；鴨舌帽",
+      "Example": "That baseball cap is on the left of the map on my desk.",
+      "Image_URL": "images/vocab/2026-12-15/cap.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "belt",
+      "POS": "n.",
+      "Meaning": "腰帶；皮帶",
+      "Example": "This brown belt is different from the one I bought last spring.",
+      "Image_URL": "images/vocab/2026-12-15/belt.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "jeans",
+      "POS": "n.",
+      "Meaning": "牛仔褲（常用複數）",
+      "Example": "Wearing jeans to go picnicking at Green Park is comfortable.",
+      "Image_URL": "images/vocab/2026-12-15/jeans.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "sock",
+      "POS": "n.",
+      "Meaning": "襪子",
+      "Example": "I need a clean pair of socks before we go biking along the river.",
+      "Image_URL": "images/vocab/2026-12-15/sock.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "tie",
+      "POS": "n.",
+      "Meaning": "領帶",
+      "Example": "The lawyer put on a dark blue tie and got in his car.",
+      "Image_URL": "images/vocab/2026-12-15/tie.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "shoe",
+      "POS": "n.",
+      "Meaning": "鞋子",
+      "Example": "Remember to put on your running shoes before P.E. class.",
+      "Image_URL": "images/vocab/2026-12-15/shoe.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "T-shirt",
+      "POS": "n.",
+      "Meaning": "T恤",
+      "Example": "It is sunny and warm today, so a T-shirt is enough.",
+      "Image_URL": "images/vocab/2026-12-15/t_shirt.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "shorts",
+      "POS": "n.",
+      "Meaning": "短褲（常用複數）",
+      "Example": "Many students wear shorts when they play soccer in summer.",
+      "Image_URL": "images/vocab/2026-12-15/shorts.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "hat",
+      "POS": "n.",
+      "Meaning": "帽子（有帽簷的圓帽等）",
+      "Example": "It cost me one hundred dollars to buy this hat at the department store.",
+      "Image_URL": "images/vocab/2026-12-15/hat.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "coat",
+      "POS": "n.",
+      "Meaning": "外套；大衣",
+      "Example": "It is windy outside; put on your coat so you won't catch a cold.",
+      "Image_URL": "images/vocab/2026-12-15/coat.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "skirt",
+      "POS": "n.",
+      "Meaning": "裙子",
+      "Example": "How pretty that skirt is! It is on sale at the department store!",
+      "Image_URL": "images/vocab/2026-12-15/skirt.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "glasses",
+      "POS": "n.",
+      "Meaning": "眼鏡（常用複數）",
+      "Example": "My aunt was looking for her glasses while my uncle was reading the article.",
+      "Image_URL": "images/vocab/2026-12-15/glasses.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "ring",
+      "POS": "n.",
+      "Meaning": "戒指；環（狀物）",
+      "Example": "How much money did Gary spend on that gold ring?",
+      "Image_URL": "images/vocab/2026-12-15/ring.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "take off",
+      "POS": "phr.",
+      "Meaning": "脫下（衣物、鞋帽等；第二義）",
+      "Example": "Please take off your wet shoes on the ground floor before entering.",
+      "Image_URL": "images/vocab/2026-12-15/take_off.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "low",
+      "POS": "adj.",
+      "Meaning": "低的",
+      "Example": "The price of the old scooter is low, however, it still works well.",
+      "Image_URL": "images/vocab/2026-12-15/low.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "cheap",
+      "POS": "adj.",
+      "Meaning": "便宜的",
+      "Example": "Riding a bike is cheaper than taking a taxi every day.",
+      "Image_URL": "images/vocab/2026-12-15/cheap.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "what's more",
+      "POS": "phr.",
+      "Meaning": "而且；更重要的是",
+      "Example": "That bookstore has great books; what's more, it is next to the metro.",
+      "Image_URL": "images/vocab/2026-12-15/what_s_more.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "most",
+      "POS": "adj.",
+      "Meaning": "大部分的",
+      "Example": "Most workers get on the bus at half past seven in the morning.",
+      "Image_URL": "images/vocab/2026-12-15/most.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "hurt",
+      "POS": "v.",
+      "Meaning": "傷害；受傷",
+      "Example": "Be careful when you get off the motorcycle; don't hurt yourself.",
+      "Image_URL": "images/vocab/2026-12-15/hurt.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "come off",
+      "POS": "phr.",
+      "Meaning": "從…脫落；掉下來",
+      "Example": "Oh no! A button came off my coat when I got on the crowded bus.",
+      "Image_URL": ""
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "checkout",
+      "POS": "n.",
+      "Meaning": "結帳處",
+      "Example": "People are waiting in line at the checkout of the supermarket.",
+      "Image_URL": "images/vocab/2026-12-15/checkout.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "cash",
+      "POS": "n.",
+      "Meaning": "現金",
+      "Example": "Do you pay by card or with cash at that restaurant?",
+      "Image_URL": "images/vocab/2026-12-15/cash.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "truth",
+      "POS": "n.",
+      "Meaning": "真相；事實",
+      "Example": "The reporter is going to interview the police officer to find the truth.",
+      "Image_URL": "images/vocab/2026-12-15/truth.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "fashion",
+      "POS": "n.",
+      "Meaning": "時尚",
+      "Example": "Paris and London are famous for fashion around the world.",
+      "Image_URL": "images/vocab/2026-12-15/fashion.webp"
+    },
+    {
+      "Date": "2026-12-15",
+      "Word": "environment",
+      "POS": "n.",
+      "Meaning": "環境",
+      "Example": "Plastic waste is terrible for our environment; we should protect the earth.",
+      "Image_URL": "images/vocab/2026-12-15/environment.webp"
+    }
+  ],
+  "quiz": [
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "There _______ a big music festival at Green Park next Sunday.",
+      "Option_A": "will have",
+      "Option_B": "is going to have",
+      "Option_C": "will be",
+      "Option_D": "are going to be",
+      "Answer": "C",
+      "Explanation": "There be 句型的未來式為 There will be 或 There is/are going to be，不可與 have 混用；主詞 a big music festival 為單數，故選 (C)。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "My brother will call me when he _______ at the airport tonight.",
+      "Option_A": "arrives",
+      "Option_B": "arrived",
+      "Option_C": "is going to arrive",
+      "Option_D": "will arrive",
+      "Answer": "A",
+      "Explanation": "主句用未來式 will call，但 when 引導的時間副詞子句須用現在簡單式代替未來式；主詞 he 為第三人稱單數，故選 arrives。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "It _______ Meg five hundred NT dollars _______ that pair of jeans yesterday.",
+      "Option_A": "spent; buying",
+      "Option_B": "cost; to buy",
+      "Option_C": "paid; for buying",
+      "Option_D": "took; to buy",
+      "Answer": "B",
+      "Explanation": "虛主詞 It 搭配花費金錢用 cost，後方接不定詞 to V（to buy）。spend 與 pay 主詞必須是人，take 用於花費時間，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "Alex spent two thousand dollars _______ the new coat, and his sister paid five hundred dollars _______ a warm sweater.",
+      "Option_A": "for; on",
+      "Option_B": "on; for",
+      "Option_C": "to; for",
+      "Option_D": "on; to",
+      "Answer": "B",
+      "Explanation": "spend + 金額 + on + 名詞；pay + 金額 + for + 名詞。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "Writing this English article _______ Andy two hours, so he only spent twenty minutes _______ his math homework.",
+      "Option_A": "took; doing",
+      "Option_B": "spent; to do",
+      "Option_C": "cost; doing",
+      "Option_D": "took; to do",
+      "Answer": "A",
+      "Explanation": "第一格主詞為動名詞短語（事情）Writing this English article，花費時間用 took；第二格主詞為人 he，搭配 spent + 時間 + V-ing（doing）。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "MC",
+      "Question": "Where is City Department Store?",
+      "Option_A": "Next to Amy's house.",
+      "Option_B": "Across from the metro station.",
+      "Option_C": "On the ground floor of the coffee shop.",
+      "Option_D": "Inside a small ugly shop.",
+      "Answer": "B",
+      "Explanation": "文章第一段明確寫出 City Department Store. It is across from the metro station.，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "TFNG",
+      "Question": "Amy bought an ugly green coat for two thousand NT dollars last winter.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "FALSE",
+      "Explanation": "文章第二段明確寫出 She didn't buy it because it was too expensive.，與題幹說她買了相矛盾，故為 FALSE。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "TFNG",
+      "Question": "Amy and the writer are going to meet their father at the coffee shop on the ground floor.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "TRUE",
+      "Explanation": "文章第三段明確寫出 we are going to meet Dad at the coffee shop on the ground floor.，故為 TRUE。"
+    },
+    {
+      "Date": "2026-12-15",
+      "Type": "TFNG",
+      "Question": "Amy's father is going to buy a new pair of glasses after lunch.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "NOT GIVEN",
+      "Explanation": "文章僅提到爸爸會在咖啡廳請吃午餐，並未提及他午餐後是否要買眼鏡，故為 NOT GIVEN。"
+    }
+  ]
+}

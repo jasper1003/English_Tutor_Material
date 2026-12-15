@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-09T07:19:51.696491+00:00",
-  "totalLessons": 30,
-  "totalVocab": 400,
+  "exportedAt": "2026-12-15T08:13:02.456569+00:00",
+  "totalLessons": 31,
+  "totalVocab": 437,
   "lessons": [
     {
       "date": "2026-06-30",
@@ -641,6 +641,51 @@
         "be busy V-ing",
         "ride",
         "afternoon tea"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "未來式與花費動詞 shopping 實戰",
+      "grammar": "1. 未來式 will（臨時決定、意願、預測）與 be going to（事先計畫、眼前徵兆），及時間副詞子句 after/before/when 用現在式代替未來式；2. There will be / There is going to be（不可寫 will have）；3. 花費金錢：cost（物/It 當主詞 + to V）、spend（人 + 金額 + on N / V-ing）、pay（人 + 金額 + for 物品）；4. 花費時間：take（It/事 + 時間 + to V）、spend（人 + 時間 + V-ing / on N）",
+      "readingTitle": "Winter Sale at City Department Store",
+      "words": [
+        "will",
+        "sweater",
+        "cost",
+        "price",
+        "spend",
+        "expensive",
+        "on sale",
+        "pair",
+        "total",
+        "would like",
+        "change",
+        "dress",
+        "cap",
+        "belt",
+        "jeans",
+        "sock",
+        "tie",
+        "shoe",
+        "T-shirt",
+        "shorts",
+        "hat",
+        "coat",
+        "skirt",
+        "glasses",
+        "ring",
+        "take off",
+        "low",
+        "cheap",
+        "what's more",
+        "most",
+        "hurt",
+        "come off",
+        "checkout",
+        "cash",
+        "truth",
+        "fashion",
+        "environment"
       ]
     }
   ],
@@ -3044,6 +3089,228 @@
       "pos": "n.",
       "meaning": "下午茶",
       "date": "2026-12-09"
+    },
+    {
+      "word": "will",
+      "pos": "aux.",
+      "meaning": "將；將會（未來式助動詞，後接原形動詞）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "sweater",
+      "pos": "n.",
+      "meaning": "毛衣",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "cost",
+      "pos": "v./n.",
+      "meaning": "價錢為；花費（僅用於金錢，主詞為物或 It）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "price",
+      "pos": "n.",
+      "meaning": "價格",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "spend",
+      "pos": "v.",
+      "meaning": "花費（時間或金錢；主詞為人，後接 on N 或 V-ing）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "expensive",
+      "pos": "adj.",
+      "meaning": "昂貴的",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "on sale",
+      "pos": "phr.",
+      "meaning": "特價中；打折出售",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "pair",
+      "pos": "n.",
+      "meaning": "（一）雙；（一）對",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "total",
+      "pos": "n./adj.",
+      "meaning": "總計（的）；全部（的）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "would like",
+      "pos": "phr.",
+      "meaning": "想要（禮貌表達）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "change",
+      "pos": "n.",
+      "meaning": "找零；零錢（第二義）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "dress",
+      "pos": "v./n.",
+      "meaning": "打扮；洋裝",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "cap",
+      "pos": "n.",
+      "meaning": "（前有遮簷的）帽子；鴨舌帽",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "belt",
+      "pos": "n.",
+      "meaning": "腰帶；皮帶",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "jeans",
+      "pos": "n.",
+      "meaning": "牛仔褲（常用複數）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "sock",
+      "pos": "n.",
+      "meaning": "襪子",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "tie",
+      "pos": "n.",
+      "meaning": "領帶",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "shoe",
+      "pos": "n.",
+      "meaning": "鞋子",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "T-shirt",
+      "pos": "n.",
+      "meaning": "T恤",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "shorts",
+      "pos": "n.",
+      "meaning": "短褲（常用複數）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "hat",
+      "pos": "n.",
+      "meaning": "帽子（有帽簷的圓帽等）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "coat",
+      "pos": "n.",
+      "meaning": "外套；大衣",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "skirt",
+      "pos": "n.",
+      "meaning": "裙子",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "glasses",
+      "pos": "n.",
+      "meaning": "眼鏡（常用複數）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "ring",
+      "pos": "n.",
+      "meaning": "戒指；環（狀物）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "take off",
+      "pos": "phr.",
+      "meaning": "脫下（衣物、鞋帽等；第二義）",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "low",
+      "pos": "adj.",
+      "meaning": "低的",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "cheap",
+      "pos": "adj.",
+      "meaning": "便宜的",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "what's more",
+      "pos": "phr.",
+      "meaning": "而且；更重要的是",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "most",
+      "pos": "adj.",
+      "meaning": "大部分的",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "hurt",
+      "pos": "v.",
+      "meaning": "傷害；受傷",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "come off",
+      "pos": "phr.",
+      "meaning": "從…脫落；掉下來",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "checkout",
+      "pos": "n.",
+      "meaning": "結帳處",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "cash",
+      "pos": "n.",
+      "meaning": "現金",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "truth",
+      "pos": "n.",
+      "meaning": "真相；事實",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "fashion",
+      "pos": "n.",
+      "meaning": "時尚",
+      "date": "2026-12-15"
+    },
+    {
+      "word": "environment",
+      "pos": "n.",
+      "meaning": "環境",
+      "date": "2026-12-15"
     }
   ]
 }
