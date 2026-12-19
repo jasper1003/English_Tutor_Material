@@ -5560,6 +5560,16 @@ dialog.track-chooser-dialog {
   flex-wrap: wrap;
 }
 
+.ielts-nav-pills[hidden],
+.ielts-nav-bar.is-collapsed .ielts-nav-pills {
+  display: none;
+}
+
+.ielts-nav-bar.is-collapsed {
+  gap: 0;
+  padding: 0.55rem 0.9rem;
+}
+
 .ielts-nav-sec-group {
   display: inline-flex;
   align-items: center;

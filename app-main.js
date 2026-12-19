@@ -47,7 +47,7 @@ import {
   HAIR_COLORS,
   OUTFIT_COLORS,
   DEFAULT_AVATAR
-} from "./avatar-presets.js?v=20261219a";
+} from "./avatar-presets.js?v=20261219b";
 import {
   SHOP_CATEGORIES,
   SHOP_CATALOG,
@@ -72,7 +72,7 @@ import {
   isSellableShopItem,
   getBlockingDependentOwnedItems,
   normalizeOwnedItems
-} from "./shop-catalog.js?v=20261219a";
+} from "./shop-catalog.js?v=20261219b";
 import {
   PLACEABLE_FURNITURE_META,
   getCompanionPlaceableIds,
@@ -80,7 +80,7 @@ import {
   computeRoomGridStats,
   checkShopItemGridAvailability,
   normalizePendingParcels
-} from "./room-grid.js?v=20261219a";
+} from "./room-grid.js?v=20261219b";
 import {
   DEFAULT_TV_CHANNEL_VIDEOS,
   XP_RANK_LADDER,
@@ -112,16 +112,16 @@ import {
   normalizeEmailSearchPrefix,
   mergeStudentRecordsByUid,
   buildMergedPendingReviewItems
-} from "./app-helpers.js?v=20261219a";
-import { createPosterCustomizer } from "./poster-editor.js?v=20261219a";
-import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261219a";
+} from "./app-helpers.js?v=20261219b";
+import { createPosterCustomizer } from "./poster-editor.js?v=20261219b";
+import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261219b";
 import {
   isEn,
   bi,
   getUiLanguage,
   setUiLanguage,
   applyStaticDomTranslations
-} from "./i18n.js?v=20261219a";
+} from "./i18n.js?v=20261219b";
 
 applyStaticDomTranslations();
 
@@ -169,7 +169,7 @@ let roomSceneModulePromise = null;
 async function getRoomSceneModule() {
   if (roomSceneModuleCache) return roomSceneModuleCache;
   if (roomSceneModulePromise) return roomSceneModulePromise;
-  roomSceneModulePromise = import("./room-scene.js?v=20261219a")
+  roomSceneModulePromise = import("./room-scene.js?v=20261219b")
     .then(mod => {
       roomSceneModuleCache = mod;
       return mod;
@@ -227,7 +227,7 @@ let authSessionNonce = 0;
 
 const LIVE_SHEETS_MODE_STORAGE_KEY = "studio_admin_live_sheets_v1";
 let curriculumSourceKind = "cdn"; // "cdn" | "live_sheets"
-let curriculumManifestHash = "20261219a";
+let curriculumManifestHash = "20261219b";
 const studentLessonDetailCache = new Map();
 const studentLessonDetailPromiseCache = new Map();
 
@@ -326,7 +326,7 @@ function setIeltsTestSyncStatus(testId, status) {
 
 async function getIeltsModule() {
   if (!ieltsModuleCache) {
-    ieltsModuleCache = await import("./ielts-exam.js?v=20261219a");
+    ieltsModuleCache = await import("./ielts-exam.js?v=20261219b");
   }
   return ieltsModuleCache;
 }
@@ -2508,7 +2508,7 @@ function updateLiveSheetsToggleButton() {
 
 function applyCurriculumManifest(manifestData) {
   const rawLessons = Array.isArray(manifestData?.lessons) ? manifestData.lessons : [];
-  curriculumManifestHash = String(manifestData?.hash || "20261219a");
+  curriculumManifestHash = String(manifestData?.hash || "20261219b");
   db.lessons = [...rawLessons].sort((a, b) => String(a.Date || "").localeCompare(String(b.Date || "")));
 }
 
@@ -2581,7 +2581,7 @@ export async function ensureStudentLessonDetailLoaded(dateStr, { force = false }
   }
 
   const unitMeta = db.lessons.find(l => l.Date === cleanDate);
-  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261219a");
+  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261219b");
   const p = (async () => {
     const unitUrl = new URL(
       `./data/curriculum/units/${encodeURIComponent(cleanDate)}.json?v=${encodeURIComponent(unitHash)}`,
@@ -5906,7 +5906,7 @@ function createShopItemCard(item, ctx) {
   previewBox.className = "shop-item-preview";
   if (item.previewImage) {
     const img = document.createElement("img");
-    img.src = `${item.previewImage}?v=20261219a`;
+    img.src = `${item.previewImage}?v=20261219b`;
     img.alt = getShopItemName(item);
     img.width = 240;
     img.height = 180;
@@ -9461,7 +9461,7 @@ initNetworkStatusMonitor();
 
 if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
   const registerSw = () => {
-    navigator.serviceWorker.register("./sw.js?v=20261219a").catch(err => {
+    navigator.serviceWorker.register("./sw.js?v=20261219b").catch(err => {
       console.warn("Service worker registration skipped:", err?.message || err);
     });
   };
