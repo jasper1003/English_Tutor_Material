@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-19T09:32:13.888868+00:00",
-  "hash": "27b7974e46",
+  "exportedAt": "2026-12-19T09:40:10.873313+00:00",
+  "hash": "e2f985c09c",
   "date": "2026-12-15",
   "lesson": {
     "Date": "2026-12-15",
@@ -422,13 +422,13 @@
     {
       "Date": "2026-12-15",
       "Type": "MC",
-      "Question": "【道地慣用語 2/10】Ben: \"I'm sorry I broke your favorite glasses last spring. Will you ever forgive me?\" / Lily: \"It's okay, Ben, but I'm over you. Tomorrow I _______ the train to London and start my new job as a reporter.\"",
-      "Option_A": "will take",
-      "Option_B": "takes",
-      "Option_C": "took",
-      "Option_D": "to take",
+      "Question": "【道地慣用語 2/10】Ben: \"It's going to take me a long time to forget our trip to London last spring. Do you still miss me?\" / Lily: \"Not really, Ben. ______ Tomorrow I will take the train and start my new job as a reporter.\"",
+      "Option_A": "I'm over you.",
+      "Option_B": "Don't rain on my parade.",
+      "Option_C": "Where are you off to?",
+      "Option_D": "What's the catch?",
       "Answer": "A",
-      "Explanation": "句中有未來時間副詞 Tomorrow，主詞 I 搭配未來式 will take（複習 glasses、spring、London、reporter 與慣用語 I'm over you.）。"
+      "Explanation": "I'm over you. 意為「我已經放下你／對你沒感覺了」，符合 Lily 不再留戀過去、明天要搭火車去倫敦展開新工作的語境（複習 take time、London、spring、will take、reporter）。"
     },
     {
       "Date": "2026-12-15",
@@ -444,13 +444,13 @@
     {
       "Date": "2026-12-15",
       "Type": "MC",
-      "Question": "【道地慣用語 4/10】Clerk: \"Sir, if you buy this cheap T-shirt, our department store will give you a free hotel room tonight!\" / Dad: \"Hmm... What's the catch? Does it _______ me extra money to stay there?\"",
-      "Option_A": "spend",
-      "Option_B": "pay",
-      "Option_C": "take",
-      "Option_D": "cost",
+      "Question": "【道地慣用語 4/10】Clerk: \"Sir, if you spend NT$100 on this cheap T-shirt, our department store will give you a free hotel room tonight!\" / Dad: \"______ Does it cost me extra money to stay there?\"",
+      "Option_A": "Pull yourself together.",
+      "Option_B": "I'm over you.",
+      "Option_C": "Where are you off to?",
+      "Option_D": "What's the catch?",
       "Answer": "D",
-      "Explanation": "虛主詞 it 搭配花費金錢且後接不定詞 to stay 時，必須用 cost；spend 與 pay 主詞須為人，take 用於花費時間（複習 clerk、sir、department store、hotel、cheap、T-shirt）。"
+      "Explanation": "What's the catch? 意為「有什麼陷阱／附帶條件嗎？」，符合爸爸懷疑買便宜 T 恤就送飯店房間是否會額外花錢（cost me extra money）的語氣（複習 clerk、sir、spend ... on、cheap、department store、hotel）。"
     },
     {
       "Date": "2026-12-15",
@@ -466,13 +466,13 @@
     {
       "Date": "2026-12-15",
       "Type": "MC",
-      "Question": "【道地慣用語 6/10】Lucy: \"Where are you off to so early, Dad?\" / Dad: \"I'm going to the airport by taxi. I will call you when I _______ there.\"",
-      "Option_A": "will get",
-      "Option_B": "got",
-      "Option_C": "get",
-      "Option_D": "getting",
+      "Question": "【道地慣用語 6/10】Lucy: \"Dad, you're wearing your coat and calling a taxi at five in the morning! ______\" / Dad: \"I'm going to the airport. I will call you when I get there.\"",
+      "Option_A": "What's the catch?",
+      "Option_B": "Don't rain on my parade.",
+      "Option_C": "Where are you off to?",
+      "Option_D": "I'm over you.",
       "Answer": "C",
-      "Explanation": "主要子句用未來式 will call，when 引導的時間副詞子句須用現在簡單式代替未來式，主詞 I 故選 get（複習 airport、taxi 與 Where are you off to?）。"
+      "Explanation": "Where are you off to? 意為「你要去哪裡？」，回應回答正要去機場、到了之後會打電話（when 引導時間子句用現在式 get 代替未來式；複習 coat、taxi、airport）。"
     },
     {
       "Date": "2026-12-15",
@@ -488,13 +488,13 @@
     {
       "Date": "2026-12-15",
       "Type": "MC",
-      "Question": "【道地慣用語 8/10】Emma: \"Don't rain on my parade! Even if it is windy, _______ a great music festival at the park tomorrow!\" / Sam: \"Alright, alright. Have fun!\"",
-      "Option_A": "there will have",
-      "Option_B": "there is going to have",
-      "Option_C": "there will be",
-      "Option_D": "there are going to be",
+      "Question": "【道地慣用語 8/10】Emma: \"There will be a great music festival at the park tomorrow! I'm going to wear my favorite dress.\" / Sam: \"It will probably be windy and cost a lot of money.\" / Emma: \"Oh, Sam! ______\"",
+      "Option_A": "Pull yourself together.",
+      "Option_B": "Where are you off to?",
+      "Option_C": "Don't rain on my parade.",
+      "Option_D": "What's the catch?",
       "Answer": "C",
-      "Explanation": "There be 的未來式為 there will be 或 there is/are going to be，不可與 have 混用；主詞 a great music festival 為單數，故選 (C)（複習 windy、festival）。"
+      "Explanation": "Don't rain on my parade. 意為「別潑我冷水／別掃我的興」，呼應 Sam 在旁唱衰會刮風又花大錢的語氣（複習 There will be、festival、dress、windy、cost）。"
     },
     {
       "Date": "2026-12-15",
@@ -510,13 +510,13 @@
     {
       "Date": "2026-12-15",
       "Type": "MC",
-      "Question": "【道地慣用語 10/10】Amy: \"Oh no, I got lost and my phone is dead! What should I do?\" / Mom: \"Pull yourself together, Amy. It will only _______ you ten minutes to walk straight to the metro station.\"",
-      "Option_A": "spend",
-      "Option_B": "take",
-      "Option_C": "cost",
-      "Option_D": "pay",
+      "Question": "【道地慣用語 10/10】Amy: \"Oh no, I got lost and my phone is dead! I'll never get home!\" / Mom: \"______ It will only take you ten minutes to walk straight to the metro station.\"",
+      "Option_A": "Where are you off to?",
+      "Option_B": "Pull yourself together.",
+      "Option_C": "What's the catch?",
+      "Option_D": "Don't rain on my parade.",
       "Answer": "B",
-      "Explanation": "虛主詞 It 搭配花費時間（ten minutes to walk）必須用 take；cost 用於花錢，spend 與 pay 主詞須為人（複習 got lost、straight、metro 與 Pull yourself together.）。"
+      "Explanation": "Pull yourself together. 意為「冷靜下來／振作起來」，適合安撫迷路又手機沒電而慌張的 Amy（複習 got lost、It will take ... to V、straight、metro）。"
     }
   ]
 }
