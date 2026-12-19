@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-16T02:53:33.235723+00:00",
-  "hash": "9beafa0da1",
+  "exportedAt": "2026-12-19T09:32:13.888868+00:00",
+  "hash": "fe9e67925d",
   "lessonCount": 31,
   "lessons": [
     {
@@ -310,8 +310,8 @@
       "Reading_Title": "Winter Sale at City Department Store",
       "XP": "40",
       "vocabCount": 37,
-      "quizCount": 9,
-      "hash": "7e30c60043"
+      "quizCount": 19,
+      "hash": "27b7974e46"
     }
   ]
 }
