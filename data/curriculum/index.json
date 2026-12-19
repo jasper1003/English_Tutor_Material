@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-19T09:40:10.873313+00:00",
-  "hash": "cd03b35eea",
+  "exportedAt": "2026-12-19T09:44:20.527652+00:00",
+  "hash": "fdc3add10a",
   "lessonCount": 31,
   "lessons": [
     {
@@ -311,7 +311,7 @@
       "XP": "40",
       "vocabCount": 37,
       "quizCount": 19,
-      "hash": "e2f985c09c"
+      "hash": "2e67cb28f3"
     }
   ]
 }

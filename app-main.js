@@ -47,7 +47,7 @@ import {
   HAIR_COLORS,
   OUTFIT_COLORS,
   DEFAULT_AVATAR
-} from "./avatar-presets.js?v=20261216a";
+} from "./avatar-presets.js?v=20261219a";
 import {
   SHOP_CATEGORIES,
   SHOP_CATALOG,
@@ -72,7 +72,7 @@ import {
   isSellableShopItem,
   getBlockingDependentOwnedItems,
   normalizeOwnedItems
-} from "./shop-catalog.js?v=20261216a";
+} from "./shop-catalog.js?v=20261219a";
 import {
   PLACEABLE_FURNITURE_META,
   getCompanionPlaceableIds,
@@ -80,7 +80,7 @@ import {
   computeRoomGridStats,
   checkShopItemGridAvailability,
   normalizePendingParcels
-} from "./room-grid.js?v=20261216a";
+} from "./room-grid.js?v=20261219a";
 import {
   DEFAULT_TV_CHANNEL_VIDEOS,
   XP_RANK_LADDER,
@@ -112,16 +112,16 @@ import {
   normalizeEmailSearchPrefix,
   mergeStudentRecordsByUid,
   buildMergedPendingReviewItems
-} from "./app-helpers.js?v=20261216a";
-import { createPosterCustomizer } from "./poster-editor.js?v=20261216a";
-import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261216a";
+} from "./app-helpers.js?v=20261219a";
+import { createPosterCustomizer } from "./poster-editor.js?v=20261219a";
+import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261219a";
 import {
   isEn,
   bi,
   getUiLanguage,
   setUiLanguage,
   applyStaticDomTranslations
-} from "./i18n.js?v=20261216a";
+} from "./i18n.js?v=20261219a";
 
 applyStaticDomTranslations();
 
@@ -169,7 +169,7 @@ let roomSceneModulePromise = null;
 async function getRoomSceneModule() {
   if (roomSceneModuleCache) return roomSceneModuleCache;
   if (roomSceneModulePromise) return roomSceneModulePromise;
-  roomSceneModulePromise = import("./room-scene.js?v=20261216a")
+  roomSceneModulePromise = import("./room-scene.js?v=20261219a")
     .then(mod => {
       roomSceneModuleCache = mod;
       return mod;
@@ -227,7 +227,7 @@ let authSessionNonce = 0;
 
 const LIVE_SHEETS_MODE_STORAGE_KEY = "studio_admin_live_sheets_v1";
 let curriculumSourceKind = "cdn"; // "cdn" | "live_sheets"
-let curriculumManifestHash = "20261216a";
+let curriculumManifestHash = "20261219a";
 const studentLessonDetailCache = new Map();
 const studentLessonDetailPromiseCache = new Map();
 
@@ -326,7 +326,7 @@ function setIeltsTestSyncStatus(testId, status) {
 
 async function getIeltsModule() {
   if (!ieltsModuleCache) {
-    ieltsModuleCache = await import("./ielts-exam.js?v=20261216a");
+    ieltsModuleCache = await import("./ielts-exam.js?v=20261219a");
   }
   return ieltsModuleCache;
 }
@@ -2508,7 +2508,7 @@ function updateLiveSheetsToggleButton() {
 
 function applyCurriculumManifest(manifestData) {
   const rawLessons = Array.isArray(manifestData?.lessons) ? manifestData.lessons : [];
-  curriculumManifestHash = String(manifestData?.hash || "20261216a");
+  curriculumManifestHash = String(manifestData?.hash || "20261219a");
   db.lessons = [...rawLessons].sort((a, b) => String(a.Date || "").localeCompare(String(b.Date || "")));
 }
 
@@ -2581,7 +2581,7 @@ export async function ensureStudentLessonDetailLoaded(dateStr, { force = false }
   }
 
   const unitMeta = db.lessons.find(l => l.Date === cleanDate);
-  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261216a");
+  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261219a");
   const p = (async () => {
     const unitUrl = new URL(
       `./data/curriculum/units/${encodeURIComponent(cleanDate)}.json?v=${encodeURIComponent(unitHash)}`,
@@ -4097,7 +4097,6 @@ async function renderLesson(dateStr) {
       });
     });
   } else {
-    if (sectionedEl) sectionedEl.classList.add("hidden");
     splitDefaultEl?.classList.remove("hidden");
     document.getElementById("reading-title").textContent = lesson.Reading_Title || "Reading Passage";
     renderInteractiveReadingPassage({
@@ -4110,9 +4109,47 @@ async function renderLesson(dateStr) {
       dateStr
     });
 
+    const nativeExprRe = /^【(?:道地慣用語|道地口語|母語者道地口語)[^】]*】/;
+    const primaryEntries = [];
+    const extraExprEntries = [];
     lessonQuiz.forEach((q, idx) => {
+      if (nativeExprRe.test(String(q.Question || "").trim())) {
+        extraExprEntries.push({ q, idx });
+      } else {
+        primaryEntries.push({ q, idx });
+      }
+    });
+
+    primaryEntries.forEach(({ q, idx }) => {
       quizContainer.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
     });
+
+    if (extraExprEntries.length > 0 && sectionedEl) {
+      sectionedEl.classList.remove("hidden");
+      const exprBlock = document.createElement("section");
+      exprBlock.className = "quiz-section-block";
+      exprBlock.style.marginTop = "28px";
+
+      const exprHeading = document.createElement("h3");
+      exprHeading.className = "quiz-section-heading";
+      exprHeading.textContent = bi(
+        "💬 延伸練習：母語者道地口語表達（Everyday Native Expressions）",
+        "💬 Extension: Everyday Native Expressions"
+      );
+      exprBlock.appendChild(exprHeading);
+
+      const exprGrid = document.createElement("div");
+      exprGrid.style.display = "grid";
+      exprGrid.style.gridTemplateColumns = "repeat(auto-fit, minmax(340px, 1fr))";
+      exprGrid.style.gap = "16px";
+      extraExprEntries.forEach(({ q, idx }) => {
+        exprGrid.appendChild(createLessonQuestionCard(q, idx, dateStr, lessonQuiz));
+      });
+      exprBlock.appendChild(exprGrid);
+      sectionedEl.appendChild(exprBlock);
+    } else if (sectionedEl) {
+      sectionedEl.classList.add("hidden");
+    }
   }
 
   // Hydrate previously selected quiz answers without triggering confetti bursts
@@ -5869,7 +5906,7 @@ function createShopItemCard(item, ctx) {
   previewBox.className = "shop-item-preview";
   if (item.previewImage) {
     const img = document.createElement("img");
-    img.src = `${item.previewImage}?v=20261216a`;
+    img.src = `${item.previewImage}?v=20261219a`;
     img.alt = getShopItemName(item);
     img.width = 240;
     img.height = 180;
@@ -9424,7 +9461,7 @@ initNetworkStatusMonitor();
 
 if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
   const registerSw = () => {
-    navigator.serviceWorker.register("./sw.js?v=20261216a").catch(err => {
+    navigator.serviceWorker.register("./sw.js?v=20261219a").catch(err => {
       console.warn("Service worker registration skipped:", err?.message || err);
     });
   };
