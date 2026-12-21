@@ -258,6 +258,16 @@ for (const testMeta of ieltsIndex.tests) {
       }
     }
 
+    const combinedPrompt = `${q.Question || ""} ${q.Group_Prompt || ""}`;
+    assert.ok(
+      !/\(([A-M](?:\s*[,/&]\s*[A-M])+[^)]*)\)|\[([A-M](?:\s*[,/&]\s*[A-M])+[^\]]*)\]/.test(combinedPrompt),
+      `${slug} Q${q.Q_Num} prompt leaks answer letter list: ${combinedPrompt}`
+    );
+    assert.ok(
+      !/\b(note:|official key|optional modifier|spoiler)\b/i.test(combinedPrompt),
+      `${slug} Q${q.Q_Num} prompt contains meta-commentary: ${combinedPrompt}`
+    );
+
     const og = String(q.Order_Group || "").trim();
     if (og) {
       const pos = orderGroupCursor.get(og) || 0;
