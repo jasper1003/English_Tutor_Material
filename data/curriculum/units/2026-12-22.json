@@ -1,0 +1,380 @@
+{
+  "exportedAt": "2026-12-22T04:56:21.073900+00:00",
+  "hash": "5191eb46ac",
+  "date": "2026-12-22",
+  "lesson": {
+    "Date": "2026-12-22",
+    "Title": "Unit 6 對話與閱讀：購物結帳・快時尚與環保",
+    "Grammar_Focus": "1. 詢問看法：What do you think of...? ＝ How do you like...?；2. 時間副詞子句現在代未來：when/before/after 子句用現在簡單式（如 when she wears it / after the boss leaves）；3. 結帳與付款：What's the total? / It's ... in total / I'll take two pairs / 付款介系詞 in cash vs. by card (by debit card / by credit card / by gift card / by mobile payment)；4. 句型整合：thanks to + N（多虧有…）、at low/good/high price(s)、to V 表目的放句首加逗號、keep (+ O) + adj、what's more（補充）vs. however（轉折）、in the end（最後）、by + V-ing 與虛主詞 It 切換、spend + 節日（度過）",
+    "Reading_Title": "Stylish and Green: Rethinking Fast Fashion",
+    "Reading_Passage": "Today, thanks to fast fashion, people can buy new clothes with nice designs at low prices. For example, last weekend, Ken and Amy went shopping at a big department store across from the metro station. Ken wanted to find a scary costume for a club party, and Amy wanted a stylish sweater for Thanksgiving. When they stopped at the checkout, the clerk said, \"The total is eight hundred NT dollars. How would you like to pay, in cash or by card?\" Ken used his mobile payment, and Amy paid with a gift card from her boss. In the end, they both saved money and felt happy!<br><br>However, Amy stopped for a second and remembered an online article by a reporter. In that article, a worker at a clothing factory in India talked about the ugly truth behind fast fashion. To keep prices low, many companies pay workers very little money and use polyester to make cheap clothes in a short time. When people wash polyester clothes, tiny pieces come off little by little and go into the sea. It hurts the environment and makes life hard for fishermen.<br><br>After Amy read a fashion blogger's post tonight, she found a better way. Instead of buying lots of new clothes, the blogger chooses to rent a stylish coat or a funny party costume for a few days and give it back later. By renting clothes instead, people don't need to spend that much money, and we can keep the earth clean and green!",
+    "XP": "40"
+  },
+  "vocab": [
+    {
+      "Date": "2026-12-22",
+      "Word": "in cash",
+      "POS": "phr.",
+      "Meaning": "用現金（支付）",
+      "Example": "The clerk asked if Dad would like to pay in cash or by card.",
+      "Image_URL": "images/vocab/2026-12-22/in_cash.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "by card",
+      "POS": "phr.",
+      "Meaning": "用卡片（刷卡支付）",
+      "Example": "Excuse me. Can I pay by card at this checkout?",
+      "Image_URL": "images/vocab/2026-12-22/by_card.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "debit card",
+      "POS": "n.",
+      "Meaning": "簽帳金融卡",
+      "Example": "My sister paid for her warm sweater with a debit card at the department store.",
+      "Image_URL": "images/vocab/2026-12-22/debit_card.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "credit card",
+      "POS": "n.",
+      "Meaning": "信用卡",
+      "Example": "Mom spent too much money with her credit card when those coats were on sale.",
+      "Image_URL": "images/vocab/2026-12-22/credit_card.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "gift card",
+      "POS": "n.",
+      "Meaning": "禮物卡",
+      "Example": "My boss gave everyone a gift card for the bookstore across from the bank.",
+      "Image_URL": "images/vocab/2026-12-22/gift_card.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "mobile payment",
+      "POS": "n.",
+      "Meaning": "行動支付",
+      "Example": "Mobile payment is fast and easy when you buy coffee or afternoon tea.",
+      "Image_URL": "images/vocab/2026-12-22/mobile_payment.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "costume",
+      "POS": "n.",
+      "Meaning": "戲服；派對裝扮",
+      "Example": "Will you wear a funny hat with your costume at the club party?",
+      "Image_URL": "images/vocab/2026-12-22/costume.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "scary",
+      "POS": "adj.",
+      "Meaning": "嚇人的；恐怖的",
+      "Example": "Watching a scary movie at night made my little brother nervous.",
+      "Image_URL": "images/vocab/2026-12-22/scary.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "Thanksgiving",
+      "POS": "n.",
+      "Meaning": "感恩節",
+      "Example": "The Browns are going to spend Thanksgiving together in Boston.",
+      "Image_URL": "images/vocab/2026-12-22/thanksgiving.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "fast fashion",
+      "POS": "n.",
+      "Meaning": "快時尚",
+      "Example": "Fast fashion lets people buy new clothes at low prices; however, it hurts our earth.",
+      "Image_URL": "images/vocab/2026-12-22/fast_fashion.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "design",
+      "POS": "n./v.",
+      "Meaning": "設計；圖案",
+      "Example": "This T-shirt has a simple design, and its price is cheap.",
+      "Image_URL": "images/vocab/2026-12-22/design.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "polyester",
+      "POS": "n.",
+      "Meaning": "聚酯纖維",
+      "Example": "Most clothing factories use polyester because it doesn't cost much money.",
+      "Image_URL": "images/vocab/2026-12-22/polyester.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "thanks to",
+      "POS": "phr.",
+      "Meaning": "多虧有…；因為…（置句首須加逗號）",
+      "Example": "Thanks to the metro, it only takes ten minutes to get to Green Park.",
+      "Image_URL": "images/vocab/2026-12-22/thanks_to.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "little by little",
+      "POS": "phr.",
+      "Meaning": "一點一滴地；逐漸地",
+      "Example": "Little by little, plastic waste in the sea is hurting fishermen and sea life.",
+      "Image_URL": "images/vocab/2026-12-22/little_by_little.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "in the end",
+      "POS": "phr.",
+      "Meaning": "最後；終於",
+      "Example": "We waited at the bus stop for half an hour, and in the end, we went on foot.",
+      "Image_URL": "images/vocab/2026-12-22/in_the_end.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "in a short time",
+      "POS": "phr.",
+      "Meaning": "在很短的時間內",
+      "Example": "The engineer fixed the system in a short time, thanks to her smart idea.",
+      "Image_URL": "images/vocab/2026-12-22/in_a_short_time.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "stop for a second",
+      "POS": "phr.",
+      "Meaning": "停下來想一想；停一下",
+      "Example": "Before you buy another pair of jeans, stop for a second and think.",
+      "Image_URL": "images/vocab/2026-12-22/stop_for_a_second.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "instead",
+      "POS": "adv.",
+      "Meaning": "反而；作為替代",
+      "Example": "That hotel was too expensive, so we stayed at a cheap place instead.",
+      "Image_URL": "images/vocab/2026-12-22/instead.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "rent",
+      "POS": "v./n.",
+      "Meaning": "租借；租金",
+      "Example": "The salesman decided to rent a small room near the post office.",
+      "Image_URL": "images/vocab/2026-12-22/rent.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "stylish",
+      "POS": "adj.",
+      "Meaning": "時尚的；有型的",
+      "Example": "Wearing a bright tie makes the lawyer look stylish at work.",
+      "Image_URL": "images/vocab/2026-12-22/stylish.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "blogger",
+      "POS": "n.",
+      "Meaning": "部落客",
+      "Example": "The fashion blogger is busy posting articles and photos online.",
+      "Image_URL": "images/vocab/2026-12-22/blogger.webp"
+    },
+    {
+      "Date": "2026-12-22",
+      "Word": "title",
+      "POS": "n.",
+      "Meaning": "標題",
+      "Example": "Let's take a look at the title of the article before we read it.",
+      "Image_URL": "images/vocab/2026-12-22/title.webp"
+    }
+  ],
+  "quiz": [
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "Cindy will clean her room and do the dishes after her mom ______ home tonight.",
+      "Option_A": "gets",
+      "Option_B": "will get",
+      "Option_C": "is going to get",
+      "Option_D": "got",
+      "Answer": "A",
+      "Explanation": "主句使用未來式 will clean，但由 after / when / before 引導的時間副詞子句必須以「現在簡單式」代替未來式；主詞 her mom 為第三人稱單數，動詞須加 -s，故選 (A) gets。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "Clerk: \"The total is NT$480. How would you like to pay?\" / Amy: \"I don't have enough cash, so I'll pay ______ credit card.\"",
+      "Option_A": "in",
+      "Option_B": "on",
+      "Option_C": "by",
+      "Option_D": "for",
+      "Answer": "C",
+      "Explanation": "付款方式介系詞：現金固定用 in cash，而卡片或行動支付工具（card, debit card, credit card, gift card, mobile payment）一律搭配介系詞 by，故選 (C) by。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "Customer: \"______ the total for these two pairs of socks?\" / Clerk: \"It's 120 NT dollars.\"",
+      "Option_A": "How's",
+      "Option_B": "What's",
+      "Option_C": "How much",
+      "Option_D": "How many",
+      "Answer": "B",
+      "Explanation": "主動詢問「總金額是多少」的固定問句為 What is the total?（或 What's the total?），選項 (C) 缺少 be 動詞 is，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "My whole family is going to ______ Thanksgiving together at my grandpa's house next Thursday.",
+      "Option_A": "cost",
+      "Option_B": "take",
+      "Option_C": "pay",
+      "Option_D": "spend",
+      "Answer": "D",
+      "Explanation": "spend 除了「花費（時間／金錢）」之外，也可以表示「度過（節日、週末或假期）」，如 spend Thanksgiving / spend Christmas，故選 (D)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "______ our environment clean, we shouldn't throw plastic waste into the sea.",
+      "Option_A": "Keep",
+      "Option_B": "Keeping",
+      "Option_C": "To keep",
+      "Option_D": "Kept",
+      "Answer": "C",
+      "Explanation": "本句開頭表達「為了維持環境乾淨…」（表目的），不定詞片語 To V 移到句首時，後方加逗號再接主要子句，故選 (C) To keep。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "That coat is on sale and looks very stylish; ______, it is only 300 NT dollars!",
+      "Option_A": "however",
+      "Option_B": "what's more",
+      "Option_C": "in the end",
+      "Option_D": "instead",
+      "Answer": "B",
+      "Explanation": "前後兩句都在稱讚這件外套的優點（特價又有型，而且只要 300 元），屬於同方向資訊補充，須選「而且；更重要的是」what's more，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "Mr. Brown bought an old coat ______ four pockets ______ a low price yesterday.",
+      "Option_A": "in; at",
+      "Option_B": "with; in",
+      "Option_C": "with; at",
+      "Option_D": "by; on",
+      "Answer": "C",
+      "Explanation": "第一格用 with 表「有著、帶有」某特徵；第二格 price 搭配「以…的價格」固定用介系詞 at（at a low/good/high price），故選 (C)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "______ the metro instead of a taxi, we can save money and get to the department store in a short time.",
+      "Option_A": "By taking",
+      "Option_B": "Take",
+      "Option_C": "By take",
+      "Option_D": "To taking",
+      "Answer": "A",
+      "Explanation": "表「藉由…方式」使用介系詞 by + 動名詞 V-ing（By taking...），逗號後面再接主要子句 we can save money...，故選 (A)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "【對話情境】Ken: \"What do you think ______ this scary costume?\" / Tina: \"Hmm, it's too funny, and the price is high.\"",
+      "Option_A": "in",
+      "Option_B": "on",
+      "Option_C": "of",
+      "Option_D": "with",
+      "Answer": "C",
+      "Explanation": "詢問別人對某人或某物的看法，固定搭配片語為 What do you think of...?（相當於 How do you like...?），故選 (C)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "【對話情境】Clerk: \"Would you like a pair of white gloves or black socks?\" / Customer: \"The black socks look nice. I'll ______ two pairs, please.\"",
+      "Option_A": "cost",
+      "Option_B": "take",
+      "Option_C": "spend",
+      "Option_D": "keep",
+      "Answer": "B",
+      "Explanation": "在購物對話中，決定購買某樣物品常用 I'll take...（＝ buy / get），後方講過的名詞可省略只保留量詞 two pairs，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "【對話情境】Clerk: \"Here is your change and gift card. Have a nice day!\" / Customer: \"______\"",
+      "Option_A": "How much is the total?",
+      "Option_B": "You too!",
+      "Option_C": "I spent an hour here.",
+      "Option_D": "Don't spend that much money.",
+      "Answer": "B",
+      "Explanation": "當店員祝賀 Have a nice day!（祝您有美好的一天）時，禮貌且自然的回應為 You too!（您也是！），故選 (B)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "【閱讀理解】What is the best title for the reading passage?",
+      "Option_A": "How to Pay With a Credit Card at a Department Store",
+      "Option_B": "Scary Costumes for a Thanksgiving Club Party",
+      "Option_C": "How to Stay Stylish Without Hurting the Environment",
+      "Option_D": "Why Everyone Should Work in a Factory in India",
+      "Answer": "C",
+      "Explanation": "文章從購物體驗帶出快時尚背後的勞工與聚酯纖維汙染問題，最後介紹透過租借衣服達到兼顧時尚與不傷害環境的做法，故最適合的標題 (title) 為 (C)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "MC",
+      "Question": "【閱讀理解】In the last paragraph, what does the word \"rent\" mean?",
+      "Option_A": "To throw away old clothes into the sea.",
+      "Option_B": "To pay money to use something for a short time and give it back later.",
+      "Option_C": "To make cheap clothes in a factory.",
+      "Option_D": "To give a gift card to your boss.",
+      "Answer": "B",
+      "Explanation": "最後一段明確指出：the blogger chooses to rent a stylish coat or a funny party costume for a few days and give it back later，可見 rent 的意思是「花錢短暫租借使用並於事後歸還」，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "TFNG",
+      "Question": "Ken paid for his costume at the checkout in cash.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "FALSE",
+      "Explanation": "第一段清楚寫道 Ken used his mobile payment，而不是用現金（in cash）付款，故選 FALSE。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "TFNG",
+      "Question": "Many fast fashion companies use polyester because it helps keep prices low.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "TRUE",
+      "Explanation": "第二段指出 To keep prices low, many companies pay workers very little money and use polyester to make cheap clothes in a short time，與題意相符，故選 TRUE。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "TFNG",
+      "Question": "Tiny pieces of polyester come off clothes when people wash them and hurt the sea environment.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "TRUE",
+      "Explanation": "第二段說明洗滌聚酯纖維衣物時，微小纖維會一點一滴脫落（come off little by little）並流入海中傷害環境，與題意完全一致，故選 TRUE。"
+    },
+    {
+      "Date": "2026-12-22",
+      "Type": "TFNG",
+      "Question": "The fashion blogger pays five hundred NT dollars every week to rent a winter coat.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "NOT GIVEN",
+      "Explanation": "文章最後一段只提到這位部落客選擇租外套或派對服幾天並歸還，完全沒有提及「每週花五百元新台幣」的金額細節，故選 NOT GIVEN。"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-19T09:44:20.527652+00:00",
-  "hash": "fdc3add10a",
-  "lessonCount": 31,
+  "exportedAt": "2026-12-22T04:56:21.073900+00:00",
+  "hash": "1e2a0b9955",
+  "lessonCount": 32,
   "lessons": [
     {
       "Date": "2026-06-30",
@@ -312,6 +312,16 @@
       "vocabCount": 37,
       "quizCount": 19,
       "hash": "2e67cb28f3"
+    },
+    {
+      "Date": "2026-12-22",
+      "Title": "Unit 6 對話與閱讀：購物結帳・快時尚與環保",
+      "Grammar_Focus": "1. 詢問看法：What do you think of...? ＝ How do you like...?；2. 時間副詞子句現在代未來：when/before/after 子句用現在簡單式（如 when she wears it / after the boss leaves）；3. 結帳與付款：What's the total? / It's ... in total / I'll take two pairs / 付款介系詞 in cash vs. by card (by debit card / by credit card / by gift card / by mobile payment)；4. 句型整合：thanks to + N（多虧有…）、at low/good/high price(s)、to V 表目的放句首加逗號、keep (+ O) + adj、what's more（補充）vs. however（轉折）、in the end（最後）、by + V-ing 與虛主詞 It 切換、spend + 節日（度過）",
+      "Reading_Title": "Stylish and Green: Rethinking Fast Fashion",
+      "XP": "40",
+      "vocabCount": 22,
+      "quizCount": 17,
+      "hash": "5191eb46ac"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-19T09:44:20.527652+00:00",
-  "totalLessons": 31,
-  "totalVocab": 437,
+  "exportedAt": "2026-12-22T04:56:21.073900+00:00",
+  "totalLessons": 32,
+  "totalVocab": 459,
   "lessons": [
     {
       "date": "2026-06-30",
@@ -686,6 +686,36 @@
         "truth",
         "fashion",
         "environment"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Unit 6 對話與閱讀：購物結帳・快時尚與環保",
+      "grammar": "1. 詢問看法：What do you think of...? ＝ How do you like...?；2. 時間副詞子句現在代未來：when/before/after 子句用現在簡單式（如 when she wears it / after the boss leaves）；3. 結帳與付款：What's the total? / It's ... in total / I'll take two pairs / 付款介系詞 in cash vs. by card (by debit card / by credit card / by gift card / by mobile payment)；4. 句型整合：thanks to + N（多虧有…）、at low/good/high price(s)、to V 表目的放句首加逗號、keep (+ O) + adj、what's more（補充）vs. however（轉折）、in the end（最後）、by + V-ing 與虛主詞 It 切換、spend + 節日（度過）",
+      "readingTitle": "Stylish and Green: Rethinking Fast Fashion",
+      "words": [
+        "in cash",
+        "by card",
+        "debit card",
+        "credit card",
+        "gift card",
+        "mobile payment",
+        "costume",
+        "scary",
+        "Thanksgiving",
+        "fast fashion",
+        "design",
+        "polyester",
+        "thanks to",
+        "little by little",
+        "in the end",
+        "in a short time",
+        "stop for a second",
+        "instead",
+        "rent",
+        "stylish",
+        "blogger",
+        "title"
       ]
     }
   ],
@@ -3311,6 +3341,138 @@
       "pos": "n.",
       "meaning": "環境",
       "date": "2026-12-15"
+    },
+    {
+      "word": "in cash",
+      "pos": "phr.",
+      "meaning": "用現金（支付）",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "by card",
+      "pos": "phr.",
+      "meaning": "用卡片（刷卡支付）",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "debit card",
+      "pos": "n.",
+      "meaning": "簽帳金融卡",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "credit card",
+      "pos": "n.",
+      "meaning": "信用卡",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "gift card",
+      "pos": "n.",
+      "meaning": "禮物卡",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "mobile payment",
+      "pos": "n.",
+      "meaning": "行動支付",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "costume",
+      "pos": "n.",
+      "meaning": "戲服；派對裝扮",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "scary",
+      "pos": "adj.",
+      "meaning": "嚇人的；恐怖的",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "Thanksgiving",
+      "pos": "n.",
+      "meaning": "感恩節",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "fast fashion",
+      "pos": "n.",
+      "meaning": "快時尚",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "design",
+      "pos": "n./v.",
+      "meaning": "設計；圖案",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "polyester",
+      "pos": "n.",
+      "meaning": "聚酯纖維",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "thanks to",
+      "pos": "phr.",
+      "meaning": "多虧有…；因為…（置句首須加逗號）",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "little by little",
+      "pos": "phr.",
+      "meaning": "一點一滴地；逐漸地",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "in the end",
+      "pos": "phr.",
+      "meaning": "最後；終於",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "in a short time",
+      "pos": "phr.",
+      "meaning": "在很短的時間內",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "stop for a second",
+      "pos": "phr.",
+      "meaning": "停下來想一想；停一下",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "instead",
+      "pos": "adv.",
+      "meaning": "反而；作為替代",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "rent",
+      "pos": "v./n.",
+      "meaning": "租借；租金",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "stylish",
+      "pos": "adj.",
+      "meaning": "時尚的；有型的",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "blogger",
+      "pos": "n.",
+      "meaning": "部落客",
+      "date": "2026-12-22"
+    },
+    {
+      "word": "title",
+      "pos": "n.",
+      "meaning": "標題",
+      "date": "2026-12-22"
     }
   ]
 }
