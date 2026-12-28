@@ -8,18 +8,18 @@ import {
   buildIeltsWrongOnlyGeminiPrompt,
   buildIeltsScoreSheetRowTsv,
   buildIeltsStructuredReviewRequest
-} from "./app-helpers.js?v=20261221b";
+} from "./app-helpers.js?v=20261228a";
 import {
   renderInteractiveReadingPassage,
   getReadingMarksStorageKey,
   loadReadingMarks,
   saveReadingMarks
-} from "./reading-scaffold.js?v=20261221b";
-import { bi } from "./i18n.js?v=20261221b";
+} from "./reading-scaffold.js?v=20261228a";
+import { bi } from "./i18n.js?v=20261228a";
 
 export const DEFAULT_IELTS_SHEET_ID = "";
 export const IELTS_SHEET_ID_STORAGE_KEY = "ielts_custom_sheet_id_v1";
-const IELTS_DATA_VERSION = "20261221b";
+const IELTS_DATA_VERSION = "20261228a";
 const IELTS_FONT_SCALE_STORAGE_KEY = "ielts_reading_font_scale_v1";
 const IELTS_FONT_SCALE_MIN = 75;
 const IELTS_FONT_SCALE_MAX = 160;
@@ -990,10 +990,21 @@ function renderIeltsQuestionCard({
     pillRow.className = "ielts-choice-pills";
     const isMulti2 = qType === "MULTI2";
 
+    const parsePillOption = (rawOpt) => {
+      const s = String(rawOpt || "").trim();
+      if (!s.includes("::")) return { optKey: s, optLabel: s };
+      const idxColon = s.indexOf("::");
+      const optKey = s.slice(0, idxColon).trim();
+      const optText = s.slice(idxColon + 2).trim();
+      return {
+        optKey,
+        optLabel: optText ? `${optKey} · ${optText}` : optKey
+      };
+    };
+
     const getSelectedTokens = (raw) => String(raw || "")
-      .toUpperCase()
       .split(",")
-      .map(s => s.trim())
+      .map(s => s.split("::")[0].trim().toUpperCase())
       .filter(Boolean);
 
     let selectedSet = new Set(getSelectedTokens(savedValue));
@@ -1007,13 +1018,14 @@ function renderIeltsQuestionCard({
       });
     };
 
-    opts.forEach(opt => {
-      const tok = opt.toUpperCase();
+    opts.forEach(rawOpt => {
+      const { optKey, optLabel } = parsePillOption(rawOpt);
+      const tok = optKey.toUpperCase();
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "ielts-pill-btn";
-      btn.dataset.val = opt;
-      btn.textContent = opt;
+      btn.dataset.val = optKey;
+      btn.textContent = optLabel;
       btn.disabled = disabled;
       if (selectedSet.has(tok)) btn.classList.add("is-selected");
       btn.setAttribute("aria-pressed", String(selectedSet.has(tok)));
@@ -1038,7 +1050,7 @@ function renderIeltsQuestionCard({
             selectedSet = new Set([tok]);
             card.classList.add("has-draft");
             refreshPills();
-            onChange(idx, opt);
+            onChange(idx, optKey);
           }
         });
       }

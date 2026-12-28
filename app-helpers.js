@@ -1249,8 +1249,16 @@ export function gradeIeltsExam(questions = [], userAnswersMap = {}) {
 
   list.forEach((q, idx) => {
     const key = String(idx);
-    const rawUser = String(answers[key] || "").trim();
+    const rawStoredUser = String(answers[key] || "").trim();
     const qType = String(q?.Type || "").trim().toUpperCase();
+    // Defensively normalize legacy saved choice values like "C::USA" -> "C"
+    const rawUser = (qType === "CHOICE_PILLS" || qType === "MULTI2" || qType === "MC")
+      ? rawStoredUser
+          .split(",")
+          .map(part => part.split("::")[0].trim())
+          .filter(Boolean)
+          .join(qType === "MULTI2" ? "," : "")
+      : rawStoredUser;
     const acceptedRawList = String(q?.Answer || "")
       .split("|")
       .map(s => s.trim())

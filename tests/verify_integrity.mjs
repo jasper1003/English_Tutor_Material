@@ -242,13 +242,19 @@ for (const testMeta of ieltsIndex.tests) {
       }
       for (const c of cands) assert.ok(keys.has(c.toUpperCase()), `${slug} Q${q.Q_Num} MC answer ${c} not in options`);
     } else if (qType === "MULTI2") {
-      const validKeys = new Set(String(q.Options || "").split("|").map((s) => s.split("::")[0].trim().toUpperCase()).filter(Boolean));
+      assert.ok(!String(q.Options || "").includes("::"), `${slug} Q${q.Q_Num} MULTI2 Options must not contain '::' labels`);
+      const validKeys = new Set(String(q.Options || "").split("|").map((s) => s.trim().toUpperCase()).filter(Boolean));
       for (const c of cands) {
         const parts = c.split(",").map((p) => p.trim().toUpperCase()).filter(Boolean);
         assert.equal(parts.length, 2, `${slug} Q${q.Q_Num} MULTI2 must have 2 letters: ${c}`);
         assert.notEqual(parts[0], parts[1], `${slug} Q${q.Q_Num} MULTI2 duplicate letter: ${c}`);
         for (const pt of parts) assert.ok(validKeys.has(pt), `${slug} Q${q.Q_Num} MULTI2 key ${pt} not in options`);
       }
+    } else if (qType === "CHOICE_PILLS") {
+      assert.ok(!String(q.Options || "").includes("::"), `${slug} Q${q.Q_Num} CHOICE_PILLS Options must not contain '::' labels`);
+      const validKeys = new Set(String(q.Options || "").split("|").map((s) => s.trim().toUpperCase()).filter(Boolean));
+      assert.ok(validKeys.size >= 2, `${slug} Q${q.Q_Num} CHOICE_PILLS must define at least 2 options`);
+      for (const c of cands) assert.ok(validKeys.has(c.toUpperCase()), `${slug} Q${q.Q_Num} CHOICE_PILLS answer ${c} not in options`);
     } else if (qType === "FILL" || qType === "SHORT") {
       const lim = parseIeltsWordLimit(activeGroupPrompt);
       if (lim && !String(q.Audit_Note || "").trim()) {
@@ -331,6 +337,13 @@ const merged = helpers.buildMergedPendingReviewItems(
   [{ uid: "u1", email: "a@x.com", submittedLessons: { "2026-11-24": true }, approvedLessons: { "2026-11-24": true } }]
 );
 assert.equal(merged.length, 0, "Approved submissions must not appear in pending queue");
+
+const legacyPillGraded = helpers.gradeIeltsExam(
+  [{ Q_Num: 37, Type: "CHOICE_PILLS", Answer: "C", Options: "A|B|C" }],
+  { "0": "C::USA" }
+);
+assert.equal(legacyPillGraded.correctCount, 1, "Legacy 'KEY::Label' choice values must still grade cleanly");
+assert.equal(legacyPillGraded.results[0].userAnswer, "C");
 
 const walkPath = grid.findShortestWalkPath({ x: -1.8, z: -1.8 }, { x: 1.8, z: 1.8 }, [{ minX: -0.4, maxX: 0.4, minZ: -0.4, maxZ: 0.4 }]);
 assert.ok(walkPath.length >= 2, "Room walk pathfinder must steer around obstacle");
