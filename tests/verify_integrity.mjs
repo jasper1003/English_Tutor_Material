@@ -60,6 +60,7 @@ const curriculumIndex = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "data/cur
 const learnedIndex = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "data/curriculum/learned_index.json"), "utf8"));
 const appConfig = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "data/config/app-config.json"), "utf8"));
 const ieltsIndex = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "data/ielts/index.json"), "utf8"));
+const helpers = await import(path.join(ROOT_DIR, "app-helpers.js"));
 
 assert.ok(Array.isArray(curriculumIndex.lessons) && curriculumIndex.lessons.length >= 28, "Expected >= 28 student lessons in curriculum index");
 assert.ok(curriculumIndex.lessons.length < 450, `Lesson count (${curriculumIndex.lessons.length}) approaching 500 Firestore map ceiling; shard user progress maps`);
@@ -113,6 +114,14 @@ for (const entry of curriculumIndex.lessons) {
       assert.ok(diskPath.startsWith(ROOT_DIR) && fs.existsSync(diskPath), `Missing vocab image for ${entry.Date}/${v.Word}: ${imgRel}`);
       checkedVocabImgCount += 1;
     }
+    if (entry.Date === "2026-12-30") {
+      const pSent = String(v.Practice_Sentence || "").trim();
+      const pAns = String(v.Practice_Answer || "").trim();
+      assert.ok(/_{3,}|\{\{BLANK\}\}/.test(pSent), `Unit 2026-12-30 vocab '${v.Word}' missing Practice_Sentence blank`);
+      assert.ok(pAns.length > 0, `Unit 2026-12-30 vocab '${v.Word}' missing Practice_Answer`);
+      const pGrade = helpers.gradeVocabPracticeAnswer(pAns.split("|")[0], pAns);
+      assert.equal(pGrade.isCorrect, true, `Unit 2026-12-30 vocab '${v.Word}' Practice_Answer failed self-grade`);
+    }
   }
 
   const passage = String(unitData.lesson?.Reading_Passage || "");
@@ -151,8 +160,6 @@ for (const row of appConfig.shopRows) {
 assert.ok(Array.isArray(appConfig.settingRows) && appConfig.settingRows.length >= 5, "app-config.json missing settingRows");
 assert.ok(Array.isArray(appConfig.tvRows) && appConfig.tvRows.length >= 10, "app-config.json missing tvRows");
 assert.ok(Array.isArray(appConfig.thoughtRows) && appConfig.thoughtRows.length >= 100, "app-config.json missing thoughtRows");
-
-const helpers = await import(path.join(ROOT_DIR, "app-helpers.js"));
 
 function parseIeltsWordLimit(groupPrompt) {
   const u = String(groupPrompt || "").toUpperCase();
@@ -344,6 +351,12 @@ const legacyPillGraded = helpers.gradeIeltsExam(
 );
 assert.equal(legacyPillGraded.correctCount, 1, "Legacy 'KEY::Label' choice values must still grade cleanly");
 assert.equal(legacyPillGraded.results[0].userAnswer, "C");
+
+assert.equal(helpers.gradeVocabPracticeAnswer("", "came out").submitted, false, "Empty input must not count as submitted");
+assert.equal(helpers.gradeVocabPracticeAnswer("came out", "came out").isCorrect, true);
+assert.equal(helpers.gradeVocabPracticeAnswer("  CAME   out. ", "came out").isCorrect, true);
+assert.equal(helpers.gradeVocabPracticeAnswer("come out", "came out").isCorrect, false, "Wrong tense must be rejected");
+assert.equal(helpers.gradeVocabPracticeAnswer("'d better", "had better|'d better").isCorrect, true);
 
 const walkPath = grid.findShortestWalkPath({ x: -1.8, z: -1.8 }, { x: 1.8, z: 1.8 }, [{ minX: -0.4, maxX: 0.4, minZ: -0.4, maxZ: 0.4 }]);
 assert.ok(walkPath.length >= 2, "Room walk pathfinder must steer around obstacle");

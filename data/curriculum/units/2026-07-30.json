@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "a0938a5f8e",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "90104001da",
   "date": "2026-07-30",
   "lesson": {
     "Date": "2026-07-30",
@@ -17,7 +17,9 @@
       "POS": "adj.",
       "Meaning": "安全的",
       "Example": "Wearing a helmet makes riding a bicycle along the river path much safer.",
-      "Image_URL": "images/vocab/2026-07-30/safe.webp"
+      "Image_URL": "images/vocab/2026-07-30/safe.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -25,7 +27,9 @@
       "POS": "adj.",
       "Meaning": "忙碌的",
       "Example": "Night markets are always busier on Saturday evenings than on Tuesday mornings.",
-      "Image_URL": "images/vocab/2026-07-30/busy.webp"
+      "Image_URL": "images/vocab/2026-07-30/busy.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -33,7 +37,9 @@
       "POS": "adj.",
       "Meaning": "容易的；簡單的",
       "Example": "Learning new words with picture cards is much easier than memorizing a dry list.",
-      "Image_URL": "images/vocab/2026-07-30/easy.webp"
+      "Image_URL": "images/vocab/2026-07-30/easy.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -41,7 +47,9 @@
       "POS": "adj.",
       "Meaning": "聰明的；明智的",
       "Example": "Taking short five-minute breaks is a smart way to keep your mind fresh.",
-      "Image_URL": "images/vocab/2026-07-30/smart.webp"
+      "Image_URL": "images/vocab/2026-07-30/smart.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -49,7 +57,9 @@
       "POS": "adj.",
       "Meaning": "令人興奮的",
       "Example": "The science fair this year is even more exciting than last year's event.",
-      "Image_URL": "images/vocab/2026-07-30/exciting.webp"
+      "Image_URL": "images/vocab/2026-07-30/exciting.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -57,7 +67,9 @@
       "POS": "adj.",
       "Meaning": "重要的",
       "Example": "Getting enough sleep before a big exam is more important than staying up late.",
-      "Image_URL": "images/vocab/2026-07-30/important.webp"
+      "Image_URL": "images/vocab/2026-07-30/important.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -65,7 +77,9 @@
       "POS": "adj./adv.",
       "Meaning": "更好的（good/well 比較級）",
       "Example": "Speaking English out loud helps your pronunciation get much better over time.",
-      "Image_URL": "images/vocab/2026-07-30/better.webp"
+      "Image_URL": "images/vocab/2026-07-30/better.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -73,7 +87,9 @@
       "POS": "adj./adv.",
       "Meaning": "更糟的（bad/badly 比較級）",
       "Example": "Skipping breakfast makes my focus much worse during the first two morning classes.",
-      "Image_URL": "images/vocab/2026-07-30/worse.webp"
+      "Image_URL": "images/vocab/2026-07-30/worse.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -81,7 +97,9 @@
       "POS": "adj./adv.",
       "Meaning": "更少的（little 比較級）",
       "Example": "Using a reusable bottle helps our class produce less plastic waste every week.",
-      "Image_URL": "images/vocab/2026-07-30/less.webp"
+      "Image_URL": "images/vocab/2026-07-30/less.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -89,7 +107,9 @@
       "POS": "adj.",
       "Meaning": "獨特的",
       "Example": "Every student has a unique learning style that works best for their memory.",
-      "Image_URL": "images/vocab/2026-07-30/unique.webp"
+      "Image_URL": "images/vocab/2026-07-30/unique.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-30",
@@ -97,7 +117,9 @@
       "POS": "adv.",
       "Meaning": "規律地；定期地",
       "Example": "If you review old notes regularly, you will forget far fewer words.",
-      "Image_URL": "images/vocab/2026-07-30/regularly.webp"
+      "Image_URL": "images/vocab/2026-07-30/regularly.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     }
   ],
   "quiz": [

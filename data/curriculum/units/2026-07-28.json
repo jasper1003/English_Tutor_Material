@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "d0b1d84c7c",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "78867a5fe2",
   "date": "2026-07-28",
   "lesson": {
     "Date": "2026-07-28",
@@ -17,7 +17,9 @@
       "POS": "n.",
       "Meaning": "會計師",
       "Example": "My aunt works as an accountant and helps small shops organize their tax records.",
-      "Image_URL": "images/vocab/2026-07-28/accountant.webp"
+      "Image_URL": "images/vocab/2026-07-28/accountant.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -25,7 +27,9 @@
       "POS": "n.",
       "Meaning": "攝影師",
       "Example": "A wildlife photographer waited quietly for hours to take a clear photo of the eagle.",
-      "Image_URL": "images/vocab/2026-07-28/photographer.webp"
+      "Image_URL": "images/vocab/2026-07-28/photographer.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -33,7 +37,9 @@
       "POS": "n.",
       "Meaning": "音樂家；樂手",
       "Example": "The street musician played cheerful violin melodies near the subway exit.",
-      "Image_URL": "images/vocab/2026-07-28/musician.webp"
+      "Image_URL": "images/vocab/2026-07-28/musician.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -41,7 +47,9 @@
       "POS": "n.",
       "Meaning": "牙醫",
       "Example": "Visiting a dentist every six months keeps your teeth healthy and strong.",
-      "Image_URL": "images/vocab/2026-07-28/dentist.webp"
+      "Image_URL": "images/vocab/2026-07-28/dentist.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -49,7 +57,9 @@
       "POS": "n.",
       "Meaning": "飛行員",
       "Example": "The experienced pilot landed the airplane smoothly despite the strong wind.",
-      "Image_URL": "images/vocab/2026-07-28/pilot.webp"
+      "Image_URL": "images/vocab/2026-07-28/pilot.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -57,7 +67,9 @@
       "POS": "n.",
       "Meaning": "空服員",
       "Example": "A polite flight attendant offered warm blankets to passengers on the night flight.",
-      "Image_URL": "images/vocab/2026-07-28/flight_attendant.webp"
+      "Image_URL": "images/vocab/2026-07-28/flight_attendant.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -65,7 +77,9 @@
       "POS": "n.",
       "Meaning": "郵差",
       "Example": "Our neighborhood postman always greets everyone with a big smile when delivering letters.",
-      "Image_URL": "images/vocab/2026-07-28/postman.webp"
+      "Image_URL": "images/vocab/2026-07-28/postman.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -73,7 +87,9 @@
       "POS": "n.",
       "Meaning": "美髮師；理髮師",
       "Example": "Leo asked his hairdresser for a neat, short haircut before school picture day.",
-      "Image_URL": "images/vocab/2026-07-28/hairdresser.webp"
+      "Image_URL": "images/vocab/2026-07-28/hairdresser.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -81,7 +97,9 @@
       "POS": "n.",
       "Meaning": "消防員",
       "Example": "Every firefighter wears heavy heatproof gear before entering a burning house.",
-      "Image_URL": "images/vocab/2026-07-28/firefighter.webp"
+      "Image_URL": "images/vocab/2026-07-28/firefighter.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -89,7 +107,9 @@
       "POS": "n.",
       "Meaning": "清潔管理員；工友",
       "Example": "The school janitor checks all classroom doors and turns off lights every evening.",
-      "Image_URL": "images/vocab/2026-07-28/janitor.webp"
+      "Image_URL": "images/vocab/2026-07-28/janitor.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -97,7 +117,9 @@
       "POS": "n.",
       "Meaning": "技師；技工",
       "Example": "The bike mechanic fixed my flat tire and oiled the chain in ten minutes.",
-      "Image_URL": "images/vocab/2026-07-28/mechanic.webp"
+      "Image_URL": "images/vocab/2026-07-28/mechanic.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-07-28",
@@ -105,7 +127,9 @@
       "POS": "n.",
       "Meaning": "建築師",
       "Example": "A creative architect designed our new library with huge windows for natural sunlight.",
-      "Image_URL": "images/vocab/2026-07-28/architect.webp"
+      "Image_URL": "images/vocab/2026-07-28/architect.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     }
   ],
   "quiz": [

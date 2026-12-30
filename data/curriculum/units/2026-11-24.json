@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "03b5d6e2ae",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "b0249f5e00",
   "date": "2026-11-24",
   "lesson": {
     "Date": "2026-11-24",
@@ -17,7 +17,9 @@
       "POS": "phr.",
       "Meaning": "洗碗盤",
       "Example": "My sister and I take turns helping Mom do the dishes right after dinner.",
-      "Image_URL": "images/vocab/2026-10-21/do_the_dishes.webp"
+      "Image_URL": "images/vocab/2026-10-21/do_the_dishes.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -25,7 +27,9 @@
       "POS": "n.",
       "Meaning": "一半；二分之一（搭配 half past）",
       "Example": "Our soccer practice ends at half past five, so I will be home by six.",
-      "Image_URL": "images/vocab/2026-10-21/half.webp"
+      "Image_URL": "images/vocab/2026-10-21/half.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -33,7 +37,9 @@
       "POS": "n.",
       "Meaning": "十五分鐘；四分之一",
       "Example": "The school bus leaves the corner stop at a quarter to seven every morning.",
-      "Image_URL": "images/vocab/2026-10-21/quarter.webp"
+      "Image_URL": "images/vocab/2026-10-21/quarter.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -41,7 +47,9 @@
       "POS": "prep.",
       "Meaning": "過（幾點鐘幾分）；經過",
       "Example": "It is already ten past nine, so let's hurry into the science classroom.",
-      "Image_URL": "images/vocab/2026-10-21/past.webp"
+      "Image_URL": "images/vocab/2026-10-21/past.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -49,7 +57,9 @@
       "POS": "v.",
       "Meaning": "離開；出發",
       "Example": "Check that you packed your student ID card before you leave the house.",
-      "Image_URL": "images/vocab/2026-10-21/leave.webp"
+      "Image_URL": "images/vocab/2026-10-21/leave.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -57,7 +67,9 @@
       "POS": "v.",
       "Meaning": "記得",
       "Example": "Please remember to lock the balcony window before going to sleep tonight.",
-      "Image_URL": "images/vocab/2026-10-21/remember.webp"
+      "Image_URL": "images/vocab/2026-10-21/remember.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -65,7 +77,9 @@
       "POS": "phr.",
       "Meaning": "放輕鬆；別緊張",
       "Example": "Take it easy and read each test question slowly before choosing your answer.",
-      "Image_URL": "images/vocab/2026-10-21/take_it_easy.webp"
+      "Image_URL": "images/vocab/2026-10-21/take_it_easy.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -73,7 +87,9 @@
       "POS": "phr.",
       "Meaning": "冷靜一下；降溫",
       "Example": "Drink a glass of water and cool down for five minutes after running laps.",
-      "Image_URL": "images/vocab/2026-10-21/cool_down.webp"
+      "Image_URL": "images/vocab/2026-10-21/cool_down.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -81,7 +97,9 @@
       "POS": "v.",
       "Meaning": "餵養",
       "Example": "Every morning at seven, Kevin fills the metal bowl to feed his golden retriever.",
-      "Image_URL": "images/vocab/2026-10-21/feed.webp"
+      "Image_URL": "images/vocab/2026-10-21/feed.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -89,7 +107,9 @@
       "POS": "v.",
       "Meaning": "打掃；掃地",
       "Example": "Two students stay after school to sweep dry leaves off the classroom balcony.",
-      "Image_URL": "images/vocab/2026-10-21/sweep.webp"
+      "Image_URL": "images/vocab/2026-10-21/sweep.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -97,7 +117,9 @@
       "POS": "n.",
       "Meaning": "地板；樓層",
       "Example": "Our school library sits on the third floor right beside the computer lab.",
-      "Image_URL": "images/vocab/2026-10-21/floor.webp"
+      "Image_URL": "images/vocab/2026-10-21/floor.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -105,7 +127,9 @@
       "POS": "v.",
       "Meaning": "修理；解決",
       "Example": "My uncle used a screwdriver to fix the loose leg on our kitchen chair.",
-      "Image_URL": "images/vocab/2026-10-21/fix.webp"
+      "Image_URL": "images/vocab/2026-10-21/fix.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -113,7 +137,9 @@
       "POS": "n.",
       "Meaning": "抽屜",
       "Example": "Keep spare batteries and scissors neatly inside the top desk drawer.",
-      "Image_URL": "images/vocab/2026-10-21/drawer.webp"
+      "Image_URL": "images/vocab/2026-10-21/drawer.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -121,7 +147,9 @@
       "POS": "v./n.",
       "Meaning": "拖地；拖把",
       "Example": "After rainy sports day, everyone grabbed a mop to dry the wet hallway.",
-      "Image_URL": "images/vocab/2026-10-21/mop.webp"
+      "Image_URL": "images/vocab/2026-10-21/mop.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -129,7 +157,9 @@
       "POS": "v.",
       "Meaning": "擦拭",
       "Example": "Use a clean damp cloth to wipe dust off your computer keyboard once a week.",
-      "Image_URL": "images/vocab/2026-10-21/wipe.webp"
+      "Image_URL": "images/vocab/2026-10-21/wipe.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -137,7 +167,9 @@
       "POS": "v.",
       "Meaning": "吊；掛",
       "Example": "Please hang your wet raincoat on the wooden hook near the front door.",
-      "Image_URL": "images/vocab/2026-10-21/hang.webp"
+      "Image_URL": "images/vocab/2026-10-21/hang.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -145,7 +177,9 @@
       "POS": "v.",
       "Meaning": "夢遊",
       "Example": "My cousin told a funny story about trying to sleepwalk into the kitchen at age six.",
-      "Image_URL": "images/vocab/2026-10-21/sleepwalk.webp"
+      "Image_URL": "images/vocab/2026-10-21/sleepwalk.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -153,7 +187,9 @@
       "POS": "phr.",
       "Meaning": "將……從……拯救出來",
       "Example": "The doctor saved the little boy from serious illness.",
-      "Image_URL": "images/vocab/2026-10-28/save_from.webp"
+      "Image_URL": "images/vocab/2026-10-28/save_from.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -161,7 +197,9 @@
       "POS": "adv.",
       "Meaning": "然而；不過",
       "Example": "Her parents gave her some advice; however, nothing worked.",
-      "Image_URL": "images/vocab/2026-10-28/however.webp"
+      "Image_URL": "images/vocab/2026-10-28/however.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -169,7 +207,9 @@
       "POS": "n.",
       "Meaning": "業務員",
       "Example": "The hardworking salesman plans to meet the branch manager before noon to show the new digital products.",
-      "Image_URL": "images/vocab/2026-11-04/salesman.webp"
+      "Image_URL": "images/vocab/2026-11-04/salesman.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -177,7 +217,9 @@
       "POS": "n.",
       "Meaning": "老闆",
       "Example": "The tech company boss told the software engineer not to turn off the main system during office hours.",
-      "Image_URL": "images/vocab/2026-11-04/boss.webp"
+      "Image_URL": "images/vocab/2026-11-04/boss.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -185,7 +227,9 @@
       "POS": "n.",
       "Meaning": "士兵",
       "Example": "After crossing the broken bridge, the brave soldiers stopped to rescue the scared travelers from the falling rocks.",
-      "Image_URL": "images/vocab/2026-11-04/soldier.webp"
+      "Image_URL": "images/vocab/2026-11-04/soldier.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -193,7 +237,9 @@
       "POS": "n.",
       "Meaning": "農夫",
       "Example": "The Colombian coffee farmer hopes to harvest all the crops before the heavy rainy season arrives.",
-      "Image_URL": "images/vocab/2026-11-04/farmer.webp"
+      "Image_URL": "images/vocab/2026-11-04/farmer.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -201,7 +247,9 @@
       "POS": "n.",
       "Meaning": "漁夫",
       "Example": "When the weather screen showed a warning, the experienced fisherman decided not to sail into the dangerous storm.",
-      "Image_URL": "images/vocab/2026-11-04/fisherman.webp"
+      "Image_URL": "images/vocab/2026-11-04/fisherman.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -209,7 +257,9 @@
       "POS": "n.",
       "Meaning": "親戚",
       "Example": "During his summer vacation in Canada, Kevin enjoyed visiting his distant relatives in Montreal.",
-      "Image_URL": "images/vocab/2026-11-04/relative.webp"
+      "Image_URL": "images/vocab/2026-11-04/relative.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -217,7 +267,9 @@
       "POS": "n.",
       "Meaning": "工廠",
       "Example": "The skilled mechanic finished inspecting every machine in the car factory before the workers went home.",
-      "Image_URL": "images/vocab/2026-11-04/factory.webp"
+      "Image_URL": "images/vocab/2026-11-04/factory.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -225,7 +277,9 @@
       "POS": "n.",
       "Meaning": "卡車司機",
       "Example": "It is very exhausting for the truck driver to transport fresh food across the high mountains all night.",
-      "Image_URL": "images/vocab/2026-11-04/truck_driver.webp"
+      "Image_URL": "images/vocab/2026-11-04/truck_driver.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -233,7 +287,9 @@
       "POS": "v.",
       "Meaning": "相信",
       "Example": "Some leaders refused to believe the climate report until the scientists showed the rising temperature data.",
-      "Image_URL": "images/vocab/2026-11-04/believe.webp"
+      "Image_URL": "images/vocab/2026-11-04/believe.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -241,7 +297,9 @@
       "POS": "v.",
       "Meaning": "表演；行動",
       "Example": "Although the young actor was nervous, he remembered to speak clearly after his teacher whispered, \"Break a leg!\"",
-      "Image_URL": "images/vocab/2026-11-04/act.webp"
+      "Image_URL": "images/vocab/2026-11-04/act.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -249,7 +307,9 @@
       "POS": "phr.",
       "Meaning": "放棄",
       "Example": "Zac made up his mind not to give up learning computer programming even though the subject was tough.",
-      "Image_URL": "images/vocab/2026-11-04/give_up.webp"
+      "Image_URL": "images/vocab/2026-11-04/give_up.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -257,7 +317,9 @@
       "POS": "phr.",
       "Meaning": "取笑；嘲弄",
       "Example": "It is not kind of you to make fun of Lucas just because he feels nervous on stage.",
-      "Image_URL": "images/vocab/2026-11-04/make_fun_of.webp"
+      "Image_URL": "images/vocab/2026-11-04/make_fun_of.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -265,7 +327,9 @@
       "POS": "n.",
       "Meaning": "職業生涯；事業",
       "Example": "After updating his resume, Charles decided to start a new career in digital media.",
-      "Image_URL": "images/vocab/2026-11-04/career.webp"
+      "Image_URL": "images/vocab/2026-11-04/career.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -273,7 +337,9 @@
       "POS": "n.",
       "Meaning": "試鏡；試音",
       "Example": "The young musician kept practicing the violin pieces all night to prepare for tomorrow's big audition.",
-      "Image_URL": "images/vocab/2026-11-04/audition.webp"
+      "Image_URL": "images/vocab/2026-11-04/audition.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -281,7 +347,9 @@
       "POS": "v.",
       "Meaning": "投遞；運送",
       "Example": "The delivery man stopped to check the fragile antique box to make sure it was still in good condition.",
-      "Image_URL": "images/vocab/2026-11-04/deliver.webp"
+      "Image_URL": "images/vocab/2026-11-04/deliver.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -289,7 +357,9 @@
       "POS": "phr.",
       "Meaning": "製作/拍攝影片",
       "Example": "The software engineer decided to make a video to teach people how to protect their passwords from cyber attacks.",
-      "Image_URL": "images/vocab/2026-11-11/make_a_video.webp"
+      "Image_URL": "images/vocab/2026-11-11/make_a_video.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -297,7 +367,9 @@
       "POS": "phr.",
       "Meaning": "為……爭取權益",
       "Example": "The brave lawyer went to court to fight for the rights of the factory workers after the terrible accident.",
-      "Image_URL": "images/vocab/2026-11-11/fight_for_one_s_rights.webp"
+      "Image_URL": "images/vocab/2026-11-11/fight_for_one_s_rights.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -305,7 +377,9 @@
       "POS": "phr.",
       "Meaning": "感到心神不寧；非常緊張",
       "Example": "Although the young pilot was well-trained, he still got butterflies in his stomach before flying through the heavy storm.",
-      "Image_URL": "images/vocab/2026-11-11/get_butterflies_in_one_s_stomach.webp"
+      "Image_URL": "images/vocab/2026-11-11/get_butterflies_in_one_s_stomach.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -313,7 +387,9 @@
       "POS": "phr.",
       "Meaning": "好主意；好辦法",
       "Example": "It sounds like a good idea to order two cups of hot chocolate in Montreal during freezing cold winter.",
-      "Image_URL": "images/vocab/2026-11-11/a_good_idea.webp"
+      "Image_URL": "images/vocab/2026-11-11/a_good_idea.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -321,7 +397,9 @@
       "POS": "n.",
       "Meaning": "陌生人",
       "Example": "The polite receptionist told the new employee not to open the security door for any strangers.",
-      "Image_URL": "images/vocab/2026-11-11/stranger.webp"
+      "Image_URL": "images/vocab/2026-11-11/stranger.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -329,7 +407,9 @@
       "POS": "n.",
       "Meaning": "意見；評論",
       "Example": "After the software engineer posted the new app online, he received many useful comments from users.",
-      "Image_URL": "images/vocab/2026-11-11/comment.webp"
+      "Image_URL": "images/vocab/2026-11-11/comment.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -337,7 +417,9 @@
       "POS": "n.",
       "Meaning": "交談",
       "Example": "Having a short conversation with local people is a great way to learn about the culture during a vacation.",
-      "Image_URL": "images/vocab/2026-11-11/conversation.webp"
+      "Image_URL": "images/vocab/2026-11-11/conversation.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -345,7 +427,9 @@
       "POS": "adj.",
       "Meaning": "常見的",
       "Example": "It is very common for pilots to check the weather screen carefully before flying into heavy rain.",
-      "Image_URL": "images/vocab/2026-11-11/common.webp"
+      "Image_URL": "images/vocab/2026-11-11/common.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -353,7 +437,9 @@
       "POS": "v.",
       "Meaning": "比較",
       "Example": "If you always compare your life with others on social media, you will feel anxious and unhappy.",
-      "Image_URL": "images/vocab/2026-11-11/compare.webp"
+      "Image_URL": "images/vocab/2026-11-11/compare.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-11-24",
@@ -361,7 +447,9 @@
       "POS": "adj.",
       "Meaning": "全部的；整體的",
       "Example": "The tired firefighter slept for the whole afternoon after saving the family from the burning house.",
-      "Image_URL": "images/vocab/2026-11-11/whole.webp"
+      "Image_URL": "images/vocab/2026-11-11/whole.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     }
   ],
   "quiz": [

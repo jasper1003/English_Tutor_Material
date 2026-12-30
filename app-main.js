@@ -47,7 +47,7 @@ import {
   HAIR_COLORS,
   OUTFIT_COLORS,
   DEFAULT_AVATAR
-} from "./avatar-presets.js?v=20261230a";
+} from "./avatar-presets.js?v=20261230b";
 import {
   SHOP_CATEGORIES,
   SHOP_CATALOG,
@@ -72,7 +72,7 @@ import {
   isSellableShopItem,
   getBlockingDependentOwnedItems,
   normalizeOwnedItems
-} from "./shop-catalog.js?v=20261230a";
+} from "./shop-catalog.js?v=20261230b";
 import {
   PLACEABLE_FURNITURE_META,
   getCompanionPlaceableIds,
@@ -80,7 +80,7 @@ import {
   computeRoomGridStats,
   checkShopItemGridAvailability,
   normalizePendingParcels
-} from "./room-grid.js?v=20261230a";
+} from "./room-grid.js?v=20261230b";
 import {
   DEFAULT_TV_CHANNEL_VIDEOS,
   XP_RANK_LADDER,
@@ -107,21 +107,22 @@ import {
   evaluateSubmissionMetrics,
   formatExamDuration,
   gradeIeltsExam,
+  gradeVocabPracticeAnswer,
   isSafeCurriculumUnitId,
   toReviewQueueDocId,
   normalizeEmailSearchPrefix,
   mergeStudentRecordsByUid,
   buildMergedPendingReviewItems
-} from "./app-helpers.js?v=20261230a";
-import { createPosterCustomizer } from "./poster-editor.js?v=20261230a";
-import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261230a";
+} from "./app-helpers.js?v=20261230b";
+import { createPosterCustomizer } from "./poster-editor.js?v=20261230b";
+import { renderInteractiveReadingPassage, clearReadingScaffold } from "./reading-scaffold.js?v=20261230b";
 import {
   isEn,
   bi,
   getUiLanguage,
   setUiLanguage,
   applyStaticDomTranslations
-} from "./i18n.js?v=20261230a";
+} from "./i18n.js?v=20261230b";
 
 applyStaticDomTranslations();
 
@@ -169,7 +170,7 @@ let roomSceneModulePromise = null;
 async function getRoomSceneModule() {
   if (roomSceneModuleCache) return roomSceneModuleCache;
   if (roomSceneModulePromise) return roomSceneModulePromise;
-  roomSceneModulePromise = import("./room-scene.js?v=20261230a")
+  roomSceneModulePromise = import("./room-scene.js?v=20261230b")
     .then(mod => {
       roomSceneModuleCache = mod;
       return mod;
@@ -227,7 +228,7 @@ let authSessionNonce = 0;
 
 const LIVE_SHEETS_MODE_STORAGE_KEY = "studio_admin_live_sheets_v1";
 let curriculumSourceKind = "cdn"; // "cdn" | "live_sheets"
-let curriculumManifestHash = "20261230a";
+let curriculumManifestHash = "20261230b";
 const studentLessonDetailCache = new Map();
 const studentLessonDetailPromiseCache = new Map();
 
@@ -326,7 +327,7 @@ function setIeltsTestSyncStatus(testId, status) {
 
 async function getIeltsModule() {
   if (!ieltsModuleCache) {
-    ieltsModuleCache = await import("./ielts-exam.js?v=20261230a");
+    ieltsModuleCache = await import("./ielts-exam.js?v=20261230b");
   }
   return ieltsModuleCache;
 }
@@ -2508,7 +2509,7 @@ function updateLiveSheetsToggleButton() {
 
 function applyCurriculumManifest(manifestData) {
   const rawLessons = Array.isArray(manifestData?.lessons) ? manifestData.lessons : [];
-  curriculumManifestHash = String(manifestData?.hash || "20261230a");
+  curriculumManifestHash = String(manifestData?.hash || "20261230b");
   db.lessons = [...rawLessons].sort((a, b) => String(a.Date || "").localeCompare(String(b.Date || "")));
 }
 
@@ -2581,7 +2582,7 @@ export async function ensureStudentLessonDetailLoaded(dateStr, { force = false }
   }
 
   const unitMeta = db.lessons.find(l => l.Date === cleanDate);
-  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261230a");
+  const unitHash = String(unitMeta?.hash || curriculumManifestHash || "20261230b");
   const p = (async () => {
     const unitUrl = new URL(
       `./data/curriculum/units/${encodeURIComponent(cleanDate)}.json?v=${encodeURIComponent(unitHash)}`,
@@ -3836,17 +3837,21 @@ async function renderLesson(dateStr) {
     vocabSection.classList.add("hidden");
   } else {
     vocabSection.classList.remove("hidden");
-    lessonVocab.forEach(v => {
+    lessonVocab.forEach((v, vIdx) => {
       const rawImgUrl = isSafeImageUrl(v.Image_URL) ? v.Image_URL.trim() : "";
       const imgUrl = rawImgUrl && !/^https?:|^data:/i.test(rawImgUrl) && !rawImgUrl.includes("?")
         ? `${rawImgUrl}?v=20261216a`
         : rawImgUrl;
       const hasImage = Boolean(imgUrl);
 
-      const card = document.createElement("button");
-      card.type = "button";
+      const practiceSentence = String(v.Practice_Sentence || "").trim();
+      const practiceAnswer = String(v.Practice_Answer || "").trim();
+      const blankMatch = practiceSentence.match(/_{3,}|\{\{BLANK\}\}/);
+      const hasPractice = Boolean(hasImage ? (blankMatch && practiceAnswer) : false);
+      const practiceId = `vocab_practice_${dateStr}_${vIdx}`;
+
+      const card = document.createElement("article");
       card.className = hasImage ? "flashcard has-image" : "flashcard";
-      card.setAttribute("aria-pressed", "false");
 
       const frontImgHtml = hasImage
         ? `<img class="flashcard-img" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(v.Word)}" width="320" height="200" loading="lazy" decoding="async" />`
@@ -3854,10 +3859,51 @@ async function renderLesson(dateStr) {
       const backImgHtml = hasImage
         ? `<img class="flashcard-img" src="${escapeHtml(imgUrl)}" alt="" width="320" height="160" loading="lazy" decoding="async" fetchpriority="low" />`
         : "";
+      const backMediaHtml = hasImage
+        ? (hasPractice
+          ? `<div class="flashcard-back-media">
+              ${backImgHtml}
+              <button type="button" class="flashcard-practice-btn" aria-pressed="false" aria-expanded="false" aria-controls="${escapeHtml(practiceId)}" aria-label="${escapeHtml(bi(`切換「${v.Word}」第二例句填空練習`, `Toggle second sentence practice for ${v.Word}`))}" title="${escapeHtml(bi("第二例句填空練習", "Sentence 2 practice"))}">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                <span class="practice-btn-label">${escapeHtml(bi("例句 2", "Ex. 2"))}</span>
+              </button>
+            </div>`
+          : backImgHtml)
+        : "";
+
+      let practiceBoxHtml = "";
+      if (hasPractice && blankMatch) {
+        const idx = blankMatch.index;
+        const beforeBlank = practiceSentence.slice(0, idx);
+        const afterBlank = practiceSentence.slice(idx + blankMatch[0].length);
+        practiceBoxHtml = `
+          <div class="flashcard-practice-box hidden" id="${escapeHtml(practiceId)}">
+            <form class="flashcard-practice-form" novalidate>
+              <p class="flashcard-practice-sentence">
+                <span>${escapeHtml(beforeBlank)}</span>
+                <input
+                  type="text"
+                  class="flashcard-practice-input"
+                  name="practice_blank"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="done"
+                  aria-label="${escapeHtml(bi(`填入「${v.Word}」正確詞形與時態後按 Enter 送出`, `Type the right form or tense for ${v.Word} and press Enter`))}"
+                  placeholder="______"
+                />
+                <span>${escapeHtml(afterBlank)}</span>
+              </p>
+            </form>
+          </div>
+        `;
+      }
 
       card.innerHTML = `
         <div class="flashcard-inner">
           <div class="flashcard-front">
+            <button type="button" class="flashcard-flip-overlay" aria-pressed="false" aria-label="${escapeHtml(bi(`翻轉「${v.Word}」單字卡查看釋義`, `Flip ${v.Word} flashcard`))}" ></button>
             ${frontImgHtml}
             <div class="flashcard-front-text">
               <div class="flashcard-word-row">
@@ -3869,11 +3915,13 @@ async function renderLesson(dateStr) {
               ${v.POS ? `<div class="flashcard-pos">(${escapeHtml(v.POS)})</div>` : ""}
             </div>
           </div>
-          <div class="flashcard-back">
-            ${backImgHtml}
+          <div class="flashcard-back" inert>
+            <button type="button" class="flashcard-flip-overlay" aria-pressed="false" aria-label="${escapeHtml(bi(`翻回「${v.Word}」單字正面`, `Flip ${v.Word} flashcard to front`))}" ></button>
+            ${backMediaHtml}
             <div class="flashcard-back-body">
               <div class="flashcard-meaning">${escapeHtml(v.Meaning)}</div>
               <div class="flashcard-example">${escapeHtml(v.Example)}</div>
+              ${practiceBoxHtml}
             </div>
           </div>
         </div>
@@ -3884,6 +3932,7 @@ async function renderLesson(dateStr) {
         imgs.forEach(img => {
           img.addEventListener("error", () => {
             imgs.forEach(el => el.remove());
+            card.querySelector(".flashcard-back-media")?.classList.add("no-image");
             card.classList.remove("has-image");
           }, { once: true });
         });
@@ -3897,10 +3946,74 @@ async function renderLesson(dateStr) {
         });
       }
 
+      const practiceBtn = card.querySelector(".flashcard-practice-btn");
+      const exampleEl = card.querySelector(".flashcard-example");
+      const practiceBox = card.querySelector(".flashcard-practice-box");
+      const practiceForm = card.querySelector(".flashcard-practice-form");
+      const practiceInput = card.querySelector(".flashcard-practice-input");
+      const practiceBtnLabel = card.querySelector(".practice-btn-label");
+
+      if (practiceBtn && exampleEl && practiceBox && practiceForm && practiceInput) {
+        practiceBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const showPractice = practiceBox.classList.contains("hidden");
+          exampleEl.classList.toggle("hidden", showPractice);
+          practiceBox.classList.toggle("hidden", !showPractice);
+          practiceBtn.setAttribute("aria-pressed", String(showPractice));
+          practiceBtn.setAttribute("aria-expanded", String(showPractice));
+          if (practiceBtnLabel) {
+            practiceBtnLabel.textContent = showPractice ? bi("例句 1", "Ex. 1") : bi("例句 2", "Ex. 2");
+          }
+          if (showPractice) {
+            requestAnimationFrame(() => practiceInput.focus());
+          }
+        });
+
+        let isComposing = false;
+        practiceInput.addEventListener("compositionstart", () => { isComposing = true; });
+        practiceInput.addEventListener("compositionend", () => { isComposing = false; });
+        practiceInput.addEventListener("click", (e) => e.stopPropagation());
+        practiceInput.addEventListener("keydown", (e) => {
+          e.stopPropagation();
+          if (e.key === "Enter" && (e.isComposing || isComposing)) {
+            e.preventDefault();
+          }
+        });
+        practiceInput.addEventListener("input", () => {
+          practiceBox.classList.remove("is-correct", "is-incorrect");
+          practiceInput.removeAttribute("aria-invalid");
+        });
+        practiceForm.addEventListener("click", (e) => e.stopPropagation());
+        practiceForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          if (isComposing) return;
+          const result = gradeVocabPracticeAnswer(practiceInput.value, practiceAnswer);
+          if (!result.submitted) return;
+          practiceBox.classList.toggle("is-correct", result.isCorrect);
+          practiceBox.classList.toggle("is-incorrect", !result.isCorrect);
+          practiceInput.setAttribute("aria-invalid", result.isCorrect ? "false" : "true");
+          if (result.isCorrect) {
+            const rect = card.getBoundingClientRect();
+            launchConfetti(rect.left + rect.width / 2, rect.top + 30, 26);
+          }
+        });
+      }
+
+      const frontFace = card.querySelector(".flashcard-front");
+      const backFace = card.querySelector(".flashcard-back");
+      const flipOverlays = card.querySelectorAll(".flashcard-flip-overlay");
       card.addEventListener("click", (e) => {
-        if (e.target.closest(".pronounce-btn")) return;
+        if (e.target.closest(".pronounce-btn, .flashcard-practice-btn, .flashcard-practice-box, input, form")) return;
+        const wasFocusedInside = card.contains(document.activeElement);
         const flipped = card.classList.toggle("flipped");
-        card.setAttribute("aria-pressed", String(flipped));
+        if (frontFace) frontFace.inert = flipped;
+        if (backFace) backFace.inert = !flipped;
+        flipOverlays.forEach(btn => btn.setAttribute("aria-pressed", String(flipped)));
+        if (wasFocusedInside) {
+          const nextTrigger = (flipped ? backFace : frontFace)?.querySelector(".flashcard-flip-overlay");
+          nextTrigger?.focus({ preventScroll: true });
+        }
       });
       vocabGrid.appendChild(card);
     });
@@ -5906,7 +6019,7 @@ function createShopItemCard(item, ctx) {
   previewBox.className = "shop-item-preview";
   if (item.previewImage) {
     const img = document.createElement("img");
-    img.src = `${item.previewImage}?v=20261230a`;
+    img.src = `${item.previewImage}?v=20261230b`;
     img.alt = getShopItemName(item);
     img.width = 240;
     img.height = 180;
@@ -9461,7 +9574,7 @@ initNetworkStatusMonitor();
 
 if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
   const registerSw = () => {
-    navigator.serviceWorker.register("./sw.js?v=20261230a").catch(err => {
+    navigator.serviceWorker.register("./sw.js?v=20261230b").catch(err => {
       console.warn("Service worker registration skipped:", err?.message || err);
     });
   };

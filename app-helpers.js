@@ -1671,3 +1671,27 @@ export function buildMergedPendingReviewItems(queueItems = [], loadedStudents = 
   merged.sort((a, b) => (b.submittedAt || 0) - (a.submittedAt || 0));
   return merged;
 }
+
+/**
+ * Grade a flashcard second-sentence fill-in-the-blank submission.
+ * Enforces exact tense/inflection while normalizing outer whitespace, trailing punctuation, and casing.
+ */
+export function gradeVocabPracticeAnswer(userInput, acceptedAnswer) {
+  const cleanUser = String(userInput ?? "")
+    .trim()
+    .replace(/\s+/g, " ")
+    .replace(/[.,!?;:]+$/, "")
+    .toLowerCase();
+  if (!cleanUser) {
+    return { submitted: false, isCorrect: false, userAnswer: "" };
+  }
+  const acceptedVariants = String(acceptedAnswer ?? "")
+    .split("|")
+    .map(s => s.trim().replace(/\s+/g, " ").replace(/[.,!?;:]+$/, "").toLowerCase())
+    .filter(Boolean);
+  return {
+    submitted: true,
+    isCorrect: acceptedVariants.includes(cleanUser),
+    userAnswer: cleanUser
+  };
+}

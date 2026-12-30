@@ -650,9 +650,8 @@ main {
   min-height: 25rem;
 }
 
-.flashcard:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 3px;
+.flashcard:focus-within {
+  outline: none;
 }
 
 .flashcard-inner {
@@ -668,9 +667,15 @@ main {
   transform: rotateY(180deg);
 }
 
+.flashcard:not(.flipped) .flashcard-back,
+.flashcard.flipped .flashcard-front {
+  pointer-events: none;
+}
+
 .flashcard-front,
 .flashcard-back {
   grid-area: 1 / 1;
+  position: relative;
   width: 100%;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
@@ -680,6 +685,22 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+.flashcard-flip-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  border-radius: inherit;
+  cursor: pointer;
+}
+
+.flashcard-flip-overlay:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
 .flashcard-front {
@@ -732,6 +753,8 @@ main {
 
 /* 小巧低調的發音按鍵：保持老師主導權，不喧賓奪主 */
 .pronounce-btn {
+  position: relative;
+  z-index: 2;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -786,6 +809,63 @@ main {
   aspect-ratio: 16 / 8.5;
 }
 
+.flashcard-back-media {
+  position: relative;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.flashcard-back-media.no-image {
+  min-height: 2.25rem;
+}
+
+.flashcard-practice-btn {
+  position: absolute;
+  right: 0.45rem;
+  bottom: 0.45rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.28rem 0.62rem;
+  min-height: 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(15, 23, 42, 0.78);
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.flashcard-practice-btn:hover {
+  background: rgba(15, 23, 42, 0.92);
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.flashcard-practice-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.flashcard-practice-btn[aria-pressed="true"] {
+  background: var(--primary);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+}
+
+.flashcard-practice-btn svg {
+  width: 12px;
+  height: 12px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 .flashcard-back-body {
   display: flex;
   flex-direction: column;
@@ -805,6 +885,76 @@ main {
   font-size: 1.08rem;
   color: var(--text-secondary);
   line-height: 1.6;
+}
+
+.flashcard-practice-box {
+  position: relative;
+  z-index: 2;
+  padding: 0.65rem 0.78rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.flashcard-practice-box.is-correct {
+  border-color: var(--success-border);
+  background: var(--success-bg);
+}
+
+.flashcard-practice-box.is-incorrect {
+  border-color: var(--error-border);
+  background: var(--error-bg);
+}
+
+.flashcard-practice-sentence {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.flashcard-practice-box.is-correct .flashcard-practice-sentence {
+  color: var(--success);
+}
+
+.flashcard-practice-box.is-incorrect .flashcard-practice-sentence {
+  color: var(--error);
+}
+
+.flashcard-practice-input {
+  display: inline-block;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.3;
+  width: min(100%, 12.5rem);
+  min-width: 7rem;
+  padding: 0.2rem 0.5rem;
+  margin: 0.1rem 0.2rem;
+  border: 1px solid var(--border-strong);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-weight: 600;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.flashcard-practice-input:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.flashcard-practice-box.is-correct .flashcard-practice-input {
+  border-color: var(--success-border);
+  background: var(--surface);
+  color: var(--success);
+}
+
+.flashcard-practice-box.is-incorrect .flashcard-practice-input {
+  border-color: var(--error-border);
+  background: var(--surface);
+  color: var(--error);
 }
 
 /* Reading & Quiz Split Layout */

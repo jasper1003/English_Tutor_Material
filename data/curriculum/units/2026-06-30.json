@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "426e6798c1",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "a6666dd5a8",
   "date": "2026-06-30",
   "lesson": {
     "Date": "2026-06-30",
@@ -17,7 +17,9 @@
       "POS": "n.",
       "Meaning": "颱風",
       "Example": "Our school canceled all outdoor clubs because a strong typhoon was coming.",
-      "Image_URL": "images/vocab/2026-06-30/typhoon.webp"
+      "Image_URL": "images/vocab/2026-06-30/typhoon.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -25,7 +27,9 @@
       "POS": "n.",
       "Meaning": "地震",
       "Example": "Every student practiced hiding under a desk during the earthquake drill.",
-      "Image_URL": "images/vocab/2026-06-30/earthquake.webp"
+      "Image_URL": "images/vocab/2026-06-30/earthquake.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -33,7 +37,9 @@
       "POS": "v./n.",
       "Meaning": "救援；營救",
       "Example": "Firefighters arrived quickly to rescue the lost hiker from the mountain.",
-      "Image_URL": "images/vocab/2026-06-30/rescue.webp"
+      "Image_URL": "images/vocab/2026-06-30/rescue.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -41,7 +47,9 @@
       "POS": "adv.",
       "Meaning": "突然地",
       "Example": "We were walking to the bus stop when it suddenly started to rain heavily.",
-      "Image_URL": "images/vocab/2026-06-30/suddenly.webp"
+      "Image_URL": "images/vocab/2026-06-30/suddenly.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -49,7 +57,9 @@
       "POS": "v.",
       "Meaning": "發生",
       "Example": "Please tell the teacher right away if anything unusual happens in the science lab.",
-      "Image_URL": "images/vocab/2026-06-30/happen.webp"
+      "Image_URL": "images/vocab/2026-06-30/happen.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -57,7 +67,9 @@
       "POS": "v.",
       "Meaning": "搖晃；震動",
       "Example": "The windows began to shake when the heavy truck drove past our house.",
-      "Image_URL": "images/vocab/2026-06-30/shake.webp"
+      "Image_URL": "images/vocab/2026-06-30/shake.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -65,7 +77,9 @@
       "POS": "n.",
       "Meaning": "地面；土地",
       "Example": "After the autumn storm, colorful leaves covered the wet ground in the park.",
-      "Image_URL": "images/vocab/2026-06-30/ground.webp"
+      "Image_URL": "images/vocab/2026-06-30/ground.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -73,7 +87,9 @@
       "POS": "v.",
       "Meaning": "破壞；摧毀",
       "Example": "The strong river flood destroyed the old wooden bridge near the village.",
-      "Image_URL": "images/vocab/2026-06-30/destroy.webp"
+      "Image_URL": "images/vocab/2026-06-30/destroy.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -81,7 +97,9 @@
       "POS": "adj.",
       "Meaning": "可怕的；糟糕的",
       "Example": "Ben missed the school trip because he caught a terrible cold on Friday.",
-      "Image_URL": "images/vocab/2026-06-30/terrible.webp"
+      "Image_URL": "images/vocab/2026-06-30/terrible.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-06-30",
@@ -89,7 +107,9 @@
       "POS": "adj.",
       "Meaning": "危險的",
       "Example": "Swimming alone in a deep river after heavy rain is very dangerous.",
-      "Image_URL": "images/vocab/2026-06-30/dangerous.webp"
+      "Image_URL": "images/vocab/2026-06-30/dangerous.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     }
   ],
   "quiz": [

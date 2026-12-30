@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "fd26947c4e",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "c7f060736d",
   "date": "2026-10-28",
   "lesson": {
     "Date": "2026-10-28",
@@ -17,7 +17,9 @@
       "POS": "phr.",
       "Meaning": "將……從……拯救出來",
       "Example": "The doctor saved the little boy from serious illness.",
-      "Image_URL": "images/vocab/2026-10-28/save_from.webp"
+      "Image_URL": "images/vocab/2026-10-28/save_from.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     },
     {
       "Date": "2026-10-28",
@@ -25,7 +27,9 @@
       "POS": "adv.",
       "Meaning": "然而；不過",
       "Example": "Her parents gave her some advice; however, nothing worked.",
-      "Image_URL": "images/vocab/2026-10-28/however.webp"
+      "Image_URL": "images/vocab/2026-10-28/however.webp",
+      "Practice_Sentence": "",
+      "Practice_Answer": ""
     }
   ],
   "quiz": [

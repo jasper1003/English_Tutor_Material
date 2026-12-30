@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
-  "hash": "e4764baeaa",
+  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
+  "hash": "fedb513f28",
   "lessonCount": 33,
   "lessons": [
     {
@@ -11,7 +11,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "426e6798c1"
+      "hash": "a6666dd5a8"
     },
     {
       "Date": "2026-07-08",
@@ -21,7 +21,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "2b86859f80"
+      "hash": "7039586460"
     },
     {
       "Date": "2026-07-14",
@@ -31,7 +31,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "8b31395064"
+      "hash": "9cbb62b288"
     },
     {
       "Date": "2026-07-21",
@@ -41,7 +41,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "1b4b6f6065"
+      "hash": "5cff5fff92"
     },
     {
       "Date": "2026-07-23",
@@ -51,7 +51,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "35ac84705c"
+      "hash": "d74c2e285d"
     },
     {
       "Date": "2026-07-28",
@@ -61,7 +61,7 @@
       "XP": "40",
       "vocabCount": 12,
       "quizCount": 5,
-      "hash": "d0b1d84c7c"
+      "hash": "78867a5fe2"
     },
     {
       "Date": "2026-07-30",
@@ -71,7 +71,7 @@
       "XP": "40",
       "vocabCount": 11,
       "quizCount": 5,
-      "hash": "a0938a5f8e"
+      "hash": "90104001da"
     },
     {
       "Date": "2026-08-04",
@@ -81,7 +81,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "081d928660"
+      "hash": "de127125c1"
     },
     {
       "Date": "2026-08-06",
@@ -91,7 +91,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "32c4ec95fc"
+      "hash": "5ea0cdc615"
     },
     {
       "Date": "2026-08-11",
@@ -101,7 +101,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "c1fa6ee4f8"
+      "hash": "3aeda3cbfb"
     },
     {
       "Date": "2026-08-13",
@@ -111,7 +111,7 @@
       "XP": "40",
       "vocabCount": 12,
       "quizCount": 5,
-      "hash": "f3844ed4ba"
+      "hash": "56e55bdcbf"
     },
     {
       "Date": "2026-08-18",
@@ -121,7 +121,7 @@
       "XP": "40",
       "vocabCount": 11,
       "quizCount": 5,
-      "hash": "1a759d3dcf"
+      "hash": "df94172d4b"
     },
     {
       "Date": "2026-08-20",
@@ -131,7 +131,7 @@
       "XP": "40",
       "vocabCount": 9,
       "quizCount": 5,
-      "hash": "47c207b2d6"
+      "hash": "6993055eeb"
     },
     {
       "Date": "2026-08-25",
@@ -141,7 +141,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "b6ab43e809"
+      "hash": "4a8a491290"
     },
     {
       "Date": "2026-08-27",
@@ -151,7 +151,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "19b0c52f39"
+      "hash": "78dfa25caa"
     },
     {
       "Date": "2026-09-01",
@@ -161,7 +161,7 @@
       "XP": "40",
       "vocabCount": 6,
       "quizCount": 5,
-      "hash": "4d08a8162b"
+      "hash": "e8a3ea9a34"
     },
     {
       "Date": "2026-09-03",
@@ -171,7 +171,7 @@
       "XP": "40",
       "vocabCount": 7,
       "quizCount": 5,
-      "hash": "963841bb17"
+      "hash": "0818a8f79d"
     },
     {
       "Date": "2026-09-08",
@@ -181,7 +181,7 @@
       "XP": "40",
       "vocabCount": 14,
       "quizCount": 5,
-      "hash": "70824513b2"
+      "hash": "c306ff5f35"
     },
     {
       "Date": "2026-09-16",
@@ -191,7 +191,7 @@
       "XP": "40",
       "vocabCount": 8,
       "quizCount": 5,
-      "hash": "14dd720725"
+      "hash": "484ca0ba90"
     },
     {
       "Date": "2026-09-23",
@@ -201,7 +201,7 @@
       "XP": "40",
       "vocabCount": 13,
       "quizCount": 5,
-      "hash": "cc29e53496"
+      "hash": "90afa8caa6"
     },
     {
       "Date": "2026-09-30",
@@ -211,7 +211,7 @@
       "XP": "40",
       "vocabCount": 12,
       "quizCount": 5,
-      "hash": "f7866cc693"
+      "hash": "4b3df9794a"
     },
     {
       "Date": "2026-10-07",
@@ -221,7 +221,7 @@
       "XP": "40",
       "vocabCount": 18,
       "quizCount": 5,
-      "hash": "bf8a713ada"
+      "hash": "3a4cf37e74"
     },
     {
       "Date": "2026-10-13",
@@ -231,7 +231,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 5,
-      "hash": "a7bc21737a"
+      "hash": "22e7836ff2"
     },
     {
       "Date": "2026-10-21",
@@ -241,7 +241,7 @@
       "XP": "40",
       "vocabCount": 17,
       "quizCount": 5,
-      "hash": "323a86ecec"
+      "hash": "1535969bb1"
     },
     {
       "Date": "2026-10-28",
@@ -251,7 +251,7 @@
       "XP": "40",
       "vocabCount": 2,
       "quizCount": 3,
-      "hash": "fd26947c4e"
+      "hash": "c7f060736d"
     },
     {
       "Date": "2026-11-04",
@@ -261,7 +261,7 @@
       "XP": "40",
       "vocabCount": 15,
       "quizCount": 5,
-      "hash": "dd962f4b64"
+      "hash": "fcdb141e0d"
     },
     {
       "Date": "2026-11-11",
@@ -271,7 +271,7 @@
       "XP": "40",
       "vocabCount": 10,
       "quizCount": 7,
-      "hash": "e3921134f4"
+      "hash": "aeeedd7c74"
     },
     {
       "Date": "2026-11-24",
@@ -281,7 +281,7 @@
       "XP": "60",
       "vocabCount": 44,
       "quizCount": 48,
-      "hash": "03b5d6e2ae"
+      "hash": "b0249f5e00"
     },
     {
       "Date": "2026-12-02",
@@ -291,7 +291,7 @@
       "XP": "40",
       "vocabCount": 36,
       "quizCount": 12,
-      "hash": "5b2901f84d"
+      "hash": "521bdc818d"
     },
     {
       "Date": "2026-12-09",
@@ -301,7 +301,7 @@
       "XP": "40",
       "vocabCount": 13,
       "quizCount": 10,
-      "hash": "c711b28dc1"
+      "hash": "4ae04e89e3"
     },
     {
       "Date": "2026-12-15",
@@ -311,7 +311,7 @@
       "XP": "40",
       "vocabCount": 37,
       "quizCount": 19,
-      "hash": "2e67cb28f3"
+      "hash": "aa52e8cdd8"
     },
     {
       "Date": "2026-12-22",
@@ -321,7 +321,7 @@
       "XP": "40",
       "vocabCount": 22,
       "quizCount": 17,
-      "hash": "5191eb46ac"
+      "hash": "74b6f9f0b2"
     },
     {
       "Date": "2026-12-30",
@@ -331,7 +331,7 @@
       "XP": "50",
       "vocabCount": 25,
       "quizCount": 14,
-      "hash": "e169cc1185"
+      "hash": "d481080edc"
     }
   ]
 }
