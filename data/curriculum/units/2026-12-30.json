@@ -1,0 +1,371 @@
+{
+  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
+  "hash": "e169cc1185",
+  "date": "2026-12-30",
+  "lesson": {
+    "Date": "2026-12-30",
+    "Title": "12 月雜誌精讀：布克獎・科摩多龍・狄金生與進階句型",
+    "Grammar_Focus": "1. 構詞與片語：動詞 + -er 表人（writer / traveler / swimmer）、take place（發生）、speak highly of（高度讚揚）；2. not quite、coat A with B（用 B 覆蓋 A）、had better (+ not) + 原形 V；3. 非限定關係子句：逗號 + who/which（不可用 that）補述整句或特定名詞；4. 原級比較 as adj. as ＋ 代名詞 that 避免單數／不可數名詞重複（如 that of venomous snakes）；5. 關係子句簡化成分詞片語：主動改 V-ing（The man wearing...），被動改 p.p.（Babies born this way...）；6. N after N（單數不加冠詞，如 poem after poem）與 come out（問世）；7. by + 基準（by size）、stand out（出眾）、read between the lines（讀懂言外之意）",
+    "Reading_Title": "Book Club Meets Science Club",
+    "Reading_Passage": "Yesterday, a special sharing activity took place on the ground floor of our school club room. Beyond normal homework help, the Literature Club invited a smart traveler and writer named Claire to share a famous novel from Taiwan. The novel came out years ago, and thanks to a wonderful English translation, it won a big international prize! Claire said the judges spoke highly of the book's warm storytelling and colorful Taiwanese dishes. When asked why the book stands out, Claire smiled and said readers can always read between the lines to feel the deep friendship between the characters.<br><br>Next, Ben from the Biology Club gave a talk about Komodo dragons—the world's largest living lizards, which are reptiles from Indonesia. Look at their teeth: the edges are coated with iron! Even more surprising, their bites are dangerous not just because of bacteria. Their venom (poison liquid) is as strong as that of some venomous snakes, and it stops blood from clotting (turning thick to stop bleeding). Komodo dragons also use their forked tongues to collect smells in the air, which helps them hunt animals. You had better stay away if you ever see one! Ben added that sometimes female dragons can even reproduce (have babies) without a male one, and babies born this way are always male. Sadly, climate change and illegal hunting are hurting these rare animals.<br><br>Before the club ended, Mia talked about Emily Dickinson, a great American poet who lived a quiet life in the 1800s. Day after day, she wrote poem after poem in a unique form with dashes (—) and capital letters. However, only about ten of her poems came out while she was alive. In the end, her sister found her works and helped publish them later. By reading her short but deep lines, Mia hopes we will all look closely at life—just like scientists studying lizards and readers enjoying stories.",
+    "XP": "50"
+  },
+  "vocab": [
+    {
+      "Date": "2026-12-30",
+      "Word": "novel",
+      "POS": "n.",
+      "Meaning": "（長篇）小說",
+      "Example": "My Literature teacher loves reading long novels on weekends.",
+      "Image_URL": "images/vocab/2026-12-30/novel.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "dish",
+      "POS": "n.",
+      "Meaning": "菜餚（區分片語 do the dishes 洗碗）",
+      "Example": "That restaurant across from the bank is famous for its local dishes.",
+      "Image_URL": "images/vocab/2026-12-30/dish.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "beyond",
+      "POS": "prep.",
+      "Meaning": "除了…之外（還…）；超越",
+      "Example": "Beyond winning the game, the coach wants students to help each other.",
+      "Image_URL": "images/vocab/2026-12-30/beyond.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "judge",
+      "POS": "n.",
+      "Meaning": "（比賽的）評審；裁判",
+      "Example": "All the judges were happy with the musician's wonderful show.",
+      "Image_URL": "images/vocab/2026-12-30/judge.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "take place",
+      "POS": "phr.",
+      "Meaning": "發生；舉行（三態 take-took-taken）",
+      "Example": "The club's Thanksgiving party will take place on the ground floor.",
+      "Image_URL": "images/vocab/2026-12-30/take_place.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "speak highly of",
+      "POS": "phr.",
+      "Meaning": "對…高度讚揚",
+      "Example": "Readers speak highly of this blogger's articles because they are clear and smart.",
+      "Image_URL": "images/vocab/2026-12-30/speak_highly_of.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "breathe",
+      "POS": "v.",
+      "Meaning": "呼出；呼吸",
+      "Example": "When the weather is freezing, we can see warm air when people breathe.",
+      "Image_URL": "images/vocab/2026-12-30/breathe.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "edge",
+      "POS": "n.",
+      "Meaning": "邊緣",
+      "Example": "Don't put your glasses on the edge of the desk; they might fall and break.",
+      "Image_URL": "images/vocab/2026-12-30/edge.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "tongue",
+      "POS": "n.",
+      "Meaning": "舌頭",
+      "Example": "Our tongue has tiny sense parts to detect bitterness and sweet tastes.",
+      "Image_URL": "images/vocab/2026-12-30/tongue.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "not quite",
+      "POS": "phr.",
+      "Meaning": "不盡然；不完全是",
+      "Example": "A: Is this costume on sale? / B: Not quite. Only the coats are cheap today.",
+      "Image_URL": "images/vocab/2026-12-30/not_quite.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "coat",
+      "POS": "v.",
+      "Meaning": "（使）覆蓋上一層（coat A with B；第二義動詞）",
+      "Example": "First, coat the cakes with warm chocolate, then let them cool down.",
+      "Image_URL": "images/vocab/2026-12-30/coat.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "had better",
+      "POS": "phr.",
+      "Meaning": "最好…（後接原形動詞，否定為 had better not V）",
+      "Example": "It looks cloudy and windy; you'd better take a coat instead of a T-shirt.",
+      "Image_URL": "images/vocab/2026-12-30/had_better.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "bacteria",
+      "POS": "n. (pl.)",
+      "Meaning": "細菌（複數形）",
+      "Example": "Remember to wash your hands regularly with soap so bacteria won't hurt you.",
+      "Image_URL": "images/vocab/2026-12-30/bacteria.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "blood",
+      "POS": "n.",
+      "Meaning": "血液（動詞形為 bleed 流血）",
+      "Example": "Be careful not to hurt your hand, or blood may come out.",
+      "Image_URL": "images/vocab/2026-12-30/blood.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "female",
+      "POS": "n./adj.",
+      "Meaning": "雌性（的）；女性（的）",
+      "Example": "Sometimes a female lizard can lay eggs without a male one.",
+      "Image_URL": "images/vocab/2026-12-30/female.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "male",
+      "POS": "n./adj.",
+      "Meaning": "雄性（的）；男性（的）",
+      "Example": "Babies born this way are always male according to the Biology article.",
+      "Image_URL": "images/vocab/2026-12-30/male.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "climate change",
+      "POS": "n.",
+      "Meaning": "氣候變遷",
+      "Example": "Climate change is hurting our environment little by little, so we must protect it.",
+      "Image_URL": "images/vocab/2026-12-30/climate_change.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "poem",
+      "POS": "n.",
+      "Meaning": "詩",
+      "Example": "In Literature class, the teacher asked each student to write a short poem.",
+      "Image_URL": "images/vocab/2026-12-30/poem.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "style",
+      "POS": "n.",
+      "Meaning": "風格",
+      "Example": "How unique this fashion designer's style is! It is stylish and simple.",
+      "Image_URL": "images/vocab/2026-12-30/style.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "great",
+      "POS": "adj.",
+      "Meaning": "傑出的；偉大的",
+      "Example": "Italy has many historic places and great artists from the past.",
+      "Image_URL": "images/vocab/2026-12-30/great.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "form",
+      "POS": "n.",
+      "Meaning": "形式；格式",
+      "Example": "That song has a simple form; the same lines repeat three times.",
+      "Image_URL": "images/vocab/2026-12-30/form.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "deep",
+      "POS": "adj.",
+      "Meaning": "深奧的；深刻的；深的",
+      "Example": "Although the poem is short, its ideas are deep and worth thinking about.",
+      "Image_URL": "images/vocab/2026-12-30/deep.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "come out",
+      "POS": "phr.",
+      "Meaning": "問世；出版；發行",
+      "Example": "The writer's new novel will come out next spring at the bookstore.",
+      "Image_URL": "images/vocab/2026-12-30/come_out.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "stand out",
+      "POS": "phr.",
+      "Meaning": "出眾；顯眼；與眾不同（三態 stand-stood-stood）",
+      "Example": "Thanks to her unique style, Emily's poems stand out from all the rest.",
+      "Image_URL": "images/vocab/2026-12-30/stand_out.webp"
+    },
+    {
+      "Date": "2026-12-30",
+      "Word": "read between the lines",
+      "POS": "phr.",
+      "Meaning": "讀懂言外之意；體會真實含義",
+      "Example": "When my boss said, \"The trash is full,\" I read between the lines and took it out.",
+      "Image_URL": "images/vocab/2026-12-30/read_between_the_lines.webp"
+    }
+  ],
+  "quiz": [
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "Look! The girl ______ a stylish yellow coat across from the bookstore is my sister's friend.",
+      "Option_A": "wore",
+      "Option_B": "wears",
+      "Option_C": "wearing",
+      "Option_D": "worn",
+      "Answer": "C",
+      "Explanation": "原句為 The girl who is wearing / who wears a stylish yellow coat is my sister's friend。將主動關係子句簡化為分詞片語時，省略關代 who 與 be 動詞，保留現在分詞 wearing 修飾前面的 The girl，故選 (C)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "The novel ______ by a Taiwanese writer won an important prize and became famous around the world.",
+      "Option_A": "wrote",
+      "Option_B": "writing",
+      "Option_C": "was written",
+      "Option_D": "written",
+      "Answer": "D",
+      "Explanation": "原句為 The novel which was written by a Taiwanese writer won...。將被動關係子句簡化成分詞片語時，省略關代與 be 動詞，保留過去分詞 written，故選 (D)。選項 (C) 多了 was 會與主要動詞 won 衝突。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "Komodo dragons collect smells with their forked tongues, ______ helps them find animals nearby.",
+      "Option_A": "which",
+      "Option_B": "that",
+      "Option_C": "what",
+      "Option_D": "who",
+      "Answer": "A",
+      "Explanation": "逗號後面的「非限定關係子句」用來補充說明前面整件事實，關係代名詞必須用 which，絕對不可使用 that（也不適用 what 或指人的 who），故選 (A)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "The venom of a Komodo dragon is just as dangerous as ______ of some scary snakes.",
+      "Option_A": "it",
+      "Option_B": "that",
+      "Option_C": "those",
+      "Option_D": "them",
+      "Answer": "B",
+      "Explanation": "比較級與原級比較句型（as adj. as）中，為避免重複前面出現過的單數／不可數名詞（此處指 the venom），須用代名詞 that 代替；若為複數名詞才用 those，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "Jason made ______ on the math test, so his score was very low.",
+      "Option_A": "mistake after mistake",
+      "Option_B": "mistakes after mistakes",
+      "Option_C": "a mistake after a mistake",
+      "Option_D": "the mistake after mistake",
+      "Answer": "A",
+      "Explanation": "「N after N」表示連續不斷或一個接一個，規定前後兩個名詞都必須是「單數形」且「不可加上冠詞（a / an / the）」，故選 (A) mistake after mistake。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "It is starting to rain outside; you had better ______ an umbrella with you before leaving.",
+      "Option_A": "to take",
+      "Option_B": "taking",
+      "Option_C": "take",
+      "Option_D": "took",
+      "Answer": "C",
+      "Explanation": "had better（常縮寫為 'd better）後方規定一律接「原形動詞」，表示「最好…」，故選 (C) take。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "First, ______ the strawberries ______ warm sweet cream, and they will taste wonderful!",
+      "Option_A": "coat; with",
+      "Option_B": "coat; by",
+      "Option_C": "judge; with",
+      "Option_D": "breathe; for",
+      "Answer": "A",
+      "Explanation": "coat A with B 為固定搭配，表示「在 A 的表面覆蓋／裹上一層 B」，故選 (A)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "Because the clerk arranges all the T-shirts ______ size, customers can find the right one in a short time.",
+      "Option_A": "beyond",
+      "Option_B": "by",
+      "Option_C": "with",
+      "Option_D": "for",
+      "Answer": "B",
+      "Explanation": "介系詞 by 除了「搭乘」和「藉由」之外，在本課補充指「依據；按照某個標準」，by size 即「按照尺寸」，故選 (B)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "When Mom said, \"Your shoes look very dirty and smell terrible,\" Tom ______ and washed them right away.",
+      "Option_A": "took place",
+      "Option_B": "came out",
+      "Option_C": "read between the lines",
+      "Option_D": "not quite",
+      "Answer": "C",
+      "Explanation": "媽媽看似只在描述鞋子髒臭，其實是在暗示 Tom 該洗鞋了；read between the lines 意為「讀懂言外之意；領會真實含意」，最符合語境，故選 (C)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【閱讀理解】According to Ben's talk in paragraph 2, why are Komodo dragons' bites so dangerous?",
+      "Option_A": "They breathe fire from their mouths just like dragons in old stories.",
+      "Option_B": "They carry dangerous bacteria, and their strong venom stops blood from clotting.",
+      "Option_C": "Their bodies are covered with colorful feathers that hurt animals.",
+      "Option_D": "They only live on the ground floor of school clubs in Indonesia.",
+      "Answer": "B",
+      "Explanation": "第二段明確提到科摩多龍咬傷危險不只是因為細菌（bacteria），牠們的毒液（venom）也很強且會阻止血液凝結（stops blood from clotting），故選 (B)。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "TFNG",
+      "Question": "The sharing activity between the Literature Club and the Biology Club took place on the ground floor.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "TRUE",
+      "Explanation": "第一段開頭明確寫出 a special sharing activity took place on the ground floor of our school club room，與題意相符，故選 TRUE。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "TFNG",
+      "Question": "The judges spoke highly of the Taiwanese novel only because of its seafood dishes.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "FALSE",
+      "Explanation": "第一段指出評審高度讚揚該書的溫暖敘事手法（warm storytelling）以及多彩的臺灣菜餚（colorful Taiwanese dishes），且開頭也提及 Beyond...，並非「僅因海鮮菜餚（only because of its seafood dishes）」，故選 FALSE。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "TFNG",
+      "Question": "When a female Komodo dragon has babies without a male one, the baby dragons are always male.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "TRUE",
+      "Explanation": "第二段末明確說明 sometimes female dragons can even reproduce without a male one, and babies born this way are always male，與題意完全一致，故選 TRUE。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "TFNG",
+      "Question": "Emily Dickinson's sister sold over one thousand copies of her poems in Indonesia.",
+      "Option_A": "TRUE",
+      "Option_B": "FALSE",
+      "Option_C": "NOT GIVEN",
+      "Option_D": "-",
+      "Answer": "NOT GIVEN",
+      "Explanation": "第三段只提到狄金生過世後她的妹妹找到作品並幫忙出版（helped publish them later），並未提及「賣出超過一千本」或「在印尼販售」，故選 NOT GIVEN。"
+    }
+  ]
+}

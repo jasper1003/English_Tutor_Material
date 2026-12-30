@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-22T04:56:21.073900+00:00",
-  "hash": "1e2a0b9955",
-  "lessonCount": 32,
+  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
+  "hash": "e4764baeaa",
+  "lessonCount": 33,
   "lessons": [
     {
       "Date": "2026-06-30",
@@ -322,6 +322,16 @@
       "vocabCount": 22,
       "quizCount": 17,
       "hash": "5191eb46ac"
+    },
+    {
+      "Date": "2026-12-30",
+      "Title": "12 月雜誌精讀：布克獎・科摩多龍・狄金生與進階句型",
+      "Grammar_Focus": "1. 構詞與片語：動詞 + -er 表人（writer / traveler / swimmer）、take place（發生）、speak highly of（高度讚揚）；2. not quite、coat A with B（用 B 覆蓋 A）、had better (+ not) + 原形 V；3. 非限定關係子句：逗號 + who/which（不可用 that）補述整句或特定名詞；4. 原級比較 as adj. as ＋ 代名詞 that 避免單數／不可數名詞重複（如 that of venomous snakes）；5. 關係子句簡化成分詞片語：主動改 V-ing（The man wearing...），被動改 p.p.（Babies born this way...）；6. N after N（單數不加冠詞，如 poem after poem）與 come out（問世）；7. by + 基準（by size）、stand out（出眾）、read between the lines（讀懂言外之意）",
+      "Reading_Title": "Book Club Meets Science Club",
+      "XP": "50",
+      "vocabCount": 25,
+      "quizCount": 14,
+      "hash": "e169cc1185"
     }
   ]
 }

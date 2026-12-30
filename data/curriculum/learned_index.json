@@ -1,7 +1,7 @@
 {
-  "exportedAt": "2026-12-22T04:56:21.073900+00:00",
-  "totalLessons": 32,
-  "totalVocab": 459,
+  "exportedAt": "2026-12-30T06:10:57.633816+00:00",
+  "totalLessons": 33,
+  "totalVocab": 484,
   "lessons": [
     {
       "date": "2026-06-30",
@@ -716,6 +716,39 @@
         "stylish",
         "blogger",
         "title"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "12 月雜誌精讀：布克獎・科摩多龍・狄金生與進階句型",
+      "grammar": "1. 構詞與片語：動詞 + -er 表人（writer / traveler / swimmer）、take place（發生）、speak highly of（高度讚揚）；2. not quite、coat A with B（用 B 覆蓋 A）、had better (+ not) + 原形 V；3. 非限定關係子句：逗號 + who/which（不可用 that）補述整句或特定名詞；4. 原級比較 as adj. as ＋ 代名詞 that 避免單數／不可數名詞重複（如 that of venomous snakes）；5. 關係子句簡化成分詞片語：主動改 V-ing（The man wearing...），被動改 p.p.（Babies born this way...）；6. N after N（單數不加冠詞，如 poem after poem）與 come out（問世）；7. by + 基準（by size）、stand out（出眾）、read between the lines（讀懂言外之意）",
+      "readingTitle": "Book Club Meets Science Club",
+      "words": [
+        "novel",
+        "dish",
+        "beyond",
+        "judge",
+        "take place",
+        "speak highly of",
+        "breathe",
+        "edge",
+        "tongue",
+        "not quite",
+        "coat",
+        "had better",
+        "bacteria",
+        "blood",
+        "female",
+        "male",
+        "climate change",
+        "poem",
+        "style",
+        "great",
+        "form",
+        "deep",
+        "come out",
+        "stand out",
+        "read between the lines"
       ]
     }
   ],
@@ -3473,6 +3506,156 @@
       "pos": "n.",
       "meaning": "標題",
       "date": "2026-12-22"
+    },
+    {
+      "word": "novel",
+      "pos": "n.",
+      "meaning": "（長篇）小說",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "dish",
+      "pos": "n.",
+      "meaning": "菜餚（區分片語 do the dishes 洗碗）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "beyond",
+      "pos": "prep.",
+      "meaning": "除了…之外（還…）；超越",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "judge",
+      "pos": "n.",
+      "meaning": "（比賽的）評審；裁判",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "take place",
+      "pos": "phr.",
+      "meaning": "發生；舉行（三態 take-took-taken）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "speak highly of",
+      "pos": "phr.",
+      "meaning": "對…高度讚揚",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "breathe",
+      "pos": "v.",
+      "meaning": "呼出；呼吸",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "edge",
+      "pos": "n.",
+      "meaning": "邊緣",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "tongue",
+      "pos": "n.",
+      "meaning": "舌頭",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "not quite",
+      "pos": "phr.",
+      "meaning": "不盡然；不完全是",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "coat",
+      "pos": "v.",
+      "meaning": "（使）覆蓋上一層（coat A with B；第二義動詞）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "had better",
+      "pos": "phr.",
+      "meaning": "最好…（後接原形動詞，否定為 had better not V）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "bacteria",
+      "pos": "n. (pl.)",
+      "meaning": "細菌（複數形）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "blood",
+      "pos": "n.",
+      "meaning": "血液（動詞形為 bleed 流血）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "female",
+      "pos": "n./adj.",
+      "meaning": "雌性（的）；女性（的）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "male",
+      "pos": "n./adj.",
+      "meaning": "雄性（的）；男性（的）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "climate change",
+      "pos": "n.",
+      "meaning": "氣候變遷",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "poem",
+      "pos": "n.",
+      "meaning": "詩",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "style",
+      "pos": "n.",
+      "meaning": "風格",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "great",
+      "pos": "adj.",
+      "meaning": "傑出的；偉大的",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "form",
+      "pos": "n.",
+      "meaning": "形式；格式",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "deep",
+      "pos": "adj.",
+      "meaning": "深奧的；深刻的；深的",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "come out",
+      "pos": "phr.",
+      "meaning": "問世；出版；發行",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "stand out",
+      "pos": "phr.",
+      "meaning": "出眾；顯眼；與眾不同（三態 stand-stood-stood）",
+      "date": "2026-12-30"
+    },
+    {
+      "word": "read between the lines",
+      "pos": "phr.",
+      "meaning": "讀懂言外之意；體會真實含義",
+      "date": "2026-12-30"
     }
   ]
 }
