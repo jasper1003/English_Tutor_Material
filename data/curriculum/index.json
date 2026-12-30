@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
-  "hash": "fedb513f28",
+  "exportedAt": "2026-12-30T11:28:36.848246+00:00",
+  "hash": "a4079a73ec",
   "lessonCount": 33,
   "lessons": [
     {
@@ -330,8 +330,8 @@
       "Reading_Title": "Book Club Meets Science Club",
       "XP": "50",
       "vocabCount": 25,
-      "quizCount": 14,
-      "hash": "d481080edc"
+      "quizCount": 24,
+      "hash": "959d87e024"
     }
   ]
 }

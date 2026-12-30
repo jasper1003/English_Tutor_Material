@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-30T10:59:16.337785+00:00",
-  "hash": "d481080edc",
+  "exportedAt": "2026-12-30T11:28:36.848246+00:00",
+  "hash": "959d87e024",
   "date": "2026-12-30",
   "lesson": {
     "Date": "2026-12-30",
@@ -416,6 +416,116 @@
       "Option_D": "-",
       "Answer": "NOT GIVEN",
       "Explanation": "第三段只提到狄金生過世後她的妹妹找到作品並幫忙出版（helped publish them later），並未提及「賣出超過一千本」或「在印尼販售」，故選 NOT GIVEN。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 1/10】Claire: \"Our book club activity will take place tomorrow, and the teacher asked me to put all the novels by size before lunch.\" / Ben: \"Don't worry! ______ Let's move them together right now.\"",
+      "Option_A": "What am I, chopped liver?",
+      "Option_B": "It is what it is.",
+      "Option_C": "You can count on me.",
+      "Option_D": "The ball's in your court.",
+      "Answer": "C",
+      "Explanation": "You can count on me. 意為「你可以信賴我／包在我身上」，符合 Ben 主動安慰並協助整理書本的情境（複習第 33 回 take place、novel、by size）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 2/10】Mia: \"Look at the rain outside! Our afternoon tea picnic can't take place at the park today.\" / Leo: \"Yes, and you spent an hour making those dishes, too. Still, we can't change the weather—______ Let's eat them in the living room instead.\"",
+      "Option_A": "It is what it is.",
+      "Option_B": "I'll be back in a jiffy.",
+      "Option_C": "What am I, chopped liver?",
+      "Option_D": "The ball's in your court.",
+      "Answer": "A",
+      "Explanation": "It is what it is. 意為「事情就是這樣（無法改變，只能接受現況）」，呼應「我們無法改變天氣」並改在客廳享用的語境（複習 afternoon tea、take place、spend、dish、instead）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 3/10】Tom: \"Mom spoke highly of your poem and my sister's novel at dinner, and even gave you both a gift card!\" / Amy: \"Really?\" / Tom: \"Hey! I also wrote poem after poem and helped coat the cookies! ______\"",
+      "Option_A": "I'll be back in a jiffy.",
+      "Option_B": "You can count on me.",
+      "Option_C": "It is what it is.",
+      "Option_D": "What am I, chopped liver?",
+      "Answer": "D",
+      "Explanation": "What am I, chopped liver? 為美式幽默口語，意為「難道我是透明人／微不足道嗎？」，用來表達付出努力卻被忽略時的不滿或抗議（複習 speak highly of、poem、novel、gift card、poem after poem、coat）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 4/10】Mom: \"Dinner is almost here, and everyone is waiting to try this warm fish dish! Wait—where are you going?\" / Dad: \"I left my coat on the edge of the desk on the second floor. ______\"",
+      "Option_A": "The ball's in your court.",
+      "Option_B": "I'll be back in a jiffy.",
+      "Option_C": "What am I, chopped liver?",
+      "Option_D": "You can count on me.",
+      "Answer": "B",
+      "Explanation": "I'll be back in a jiffy. 意為「我馬上就回來／一會兒就好」，符合開飯前趕快上二樓拿東西馬上回桌的情境（複習 dish、coat、edge、second floor）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 5/10】Lucy: \"I found two novels with great writing styles for our Literature report, and I already wrote down all the good ideas. Which one should we pick?\" / Eric: \"You did the hard part! Now you get to choose the best book. ______\"",
+      "Option_A": "It is what it is.",
+      "Option_B": "What am I, chopped liver?",
+      "Option_C": "I'll be back in a jiffy.",
+      "Option_D": "The ball's in your court.",
+      "Answer": "D",
+      "Explanation": "The ball's in your court. 原意為「球在你那邊的球場」，引申為「接下來輪到你做決定／看你的了」，完全符合 Eric 請 Lucy 決定最後選書的對話（複習 novel、great、style、good ideas）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 6/10】Sam: \"Every judge at the audition said Lisa's costume really stood out, and everyone is making a video of her.\" / Ben: \"Excuse me? I practiced my lines day after day, and my deep voice in the play was great too! ______\"",
+      "Option_A": "What am I, chopped liver?",
+      "Option_B": "You can count on me.",
+      "Option_C": "The ball's in your court.",
+      "Option_D": "It is what it is.",
+      "Answer": "A",
+      "Explanation": "What am I, chopped liver? 意為「那我算什麼，透明人嗎？」，用於抱怨自己同樣認真排練、表現優異卻完全被眾人忽略（複習 judge、audition、costume、stand out、make a video、day after day、deep、play、great）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 7/10】Boss: \"The factory's big fashion coat order has to go out this Friday, and we must make sure not one button comes off!\" / Worker: \"______ I will check every coat carefully before the truck driver delivers them.\"",
+      "Option_A": "It is what it is.",
+      "Option_B": "You can count on me.",
+      "Option_C": "What am I, chopped liver?",
+      "Option_D": "I'll be back in a jiffy.",
+      "Answer": "B",
+      "Explanation": "You can count on me. 意為「你可以放心交給我／沒問題」，呼應員工承諾會在貨車司機送貨前仔細檢查每件外套（複習 boss、factory、fashion、coat、come off、truck driver、deliver）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 8/10】Salesman: \"You compared both stylish sweaters and checked their prices. Both are on sale today, and neither has any polyester. What do you think?\" / Customer: \"Hmm, let me think for a second.\" / Salesman: \"No problem—______\"",
+      "Option_A": "What am I, chopped liver?",
+      "Option_B": "I'll be back in a jiffy.",
+      "Option_C": "The ball's in your court.",
+      "Option_D": "You can count on me.",
+      "Answer": "C",
+      "Explanation": "The ball's in your court. 意為「現在看你的決定了／決定權在你手上」，適合業務員介紹完兩件毛衣價格與材質後，把決定權交給顧客的情境（複習 salesman、compare、stylish、sweater、price、on sale、polyester、for a second）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 9/10】Tina: \"Oh no! I hurt my hand on the edge of the paper, and a little blood is coming out!\" / Mom: \"Don't move! You had better sit right here while I go get clean water and a towel so bacteria won't hurt you. ______\"",
+      "Option_A": "I'll be back in a jiffy.",
+      "Option_B": "It is what it is.",
+      "Option_C": "The ball's in your court.",
+      "Option_D": "You can count on me.",
+      "Answer": "A",
+      "Explanation": "I'll be back in a jiffy. 意為「我馬上就回來」，符合媽媽叮囑先坐著別動、去拿清水和毛巾馬上回來的急迫情境（複習 hurt、edge、blood、come out、had better、bacteria）。"
+    },
+    {
+      "Date": "2026-12-30",
+      "Type": "MC",
+      "Question": "【道地口語 10/10】Kevin: \"Did you read between the lines of Mia's message? She said her week is full, so she probably can't join our climate change club project.\" / Chloe: \"Not quite what we wanted, right? Maybe she is just busy studying for her math test. ______ We can still do a great job ourselves.\"",
+      "Option_A": "What am I, chopped liver?",
+      "Option_B": "You can count on me.",
+      "Option_C": "I'll be back in a jiffy.",
+      "Option_D": "It is what it is.",
+      "Answer": "D",
+      "Explanation": "It is what it is. 意為「情況就是這樣了（既已成定局就接受它）」，呼應接受夥伴無法參與並繼續把報告做好的正面語氣（複習 read between the lines、climate change、Not quite、be busy V-ing、great）。"
     }
   ]
 }
