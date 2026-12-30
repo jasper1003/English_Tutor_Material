@@ -1,4 +1,4 @@
-const CACHE_VERSION = "20261230c";
+const CACHE_VERSION = "20261230d";
 const STATIC_CACHE_NAME = `studio-static-${CACHE_VERSION}`;
 const SHELL_CACHE_NAME = `studio-shell-${CACHE_VERSION}`;
 const MAX_STATIC_CACHE_ENTRIES = 260;
